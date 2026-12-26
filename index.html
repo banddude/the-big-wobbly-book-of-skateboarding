@@ -6,20 +6,16 @@
   <meta name="author" content="Mike Shaffer">
   <meta name="theme-color" content="#e7ded2">
   <title>The Big Wobbly Book of Skateboarding</title>
-  <link rel="stylesheet" href="styles.css?v=6">
-  <script defer src="content-data.js?v=6"></script>
-  <script defer src="renderer.js?v=6"></script>
+  <link rel="stylesheet" href="styles.css?v=7">
+  <script defer src="content-data.js?v=7"></script>
+  <script defer src="renderer.js?v=7"></script>
 </head>
 <body>
-  <!-- The spot art was drawn on white, the cover and dedication on ivory.
-       Mask only their light paper tones. Leave the ink and source files intact. -->
+  <!-- Let the one paper color show through the unpainted white in JPEGs. -->
   <svg width="0" height="0" aria-hidden="true" style="position:absolute">
     <defs>
       <filter id="white-paper" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
         <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -6 -12 -18 35 0"/>
-      </filter>
-      <filter id="ivory-paper" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-        <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -6 -12 -18 33 0"/>
       </filter>
     </defs>
   </svg>
@@ -31,5 +27,9 @@
     <a href="?wrap" id="wrap-link">Jacket</a>
   </nav>
   <main class="book" id="book"><noscript>Enable JavaScript to read this book.</noscript></main>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog"><strong id="detail-title"></strong><button autofocus>Close</button></form>
+    <div></div>
+  </dialog>
 </body>
 </html>

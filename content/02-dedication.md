@@ -3,8 +3,8 @@ label: Dedication
 page: 2
 id: dedication
 type: dedication
-img: assets/dedication.jpg
-alt: Bunny rests quietly on a skateboard.
+img: assets/illustrations/rest.jpg
+alt: Bunny rests on her skateboard with her eyes closed.
 ---
 
 *For everyone who ever fell down*

@@ -28,4 +28,4 @@ Read this with a grown-up. A parent, a cool aunt, a slightly nervous grandfather
 
 Especially that first little bit. It goes by awfully fast.
 
-> Grown-ups, children under five should wait to ride. For ages five through ten, stay close and watch every ride. Start with the gear, even on grass. For first aid, turn to [page 34](#urgent).
+> Grown-ups, children under five should wait to ride. For ages five through ten, stay close and watch every ride. Start with the gear, even on grass. For first aid, turn to [page 36](#urgent).

@@ -5,7 +5,7 @@ id: crew
 img: assets/illustrations/crew.jpg
 alt: From left to right, Duck, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.
 art: center
-width: 69
+width: 87
 density: roomy
 ---
 

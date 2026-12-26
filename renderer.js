@@ -17,7 +17,8 @@ function inline(s) {
 }
 
 function art(page, kind = page.art) {
-  return '<img class="art ' + kind + '" src="' + escapeHTML(page.img) +
+  const ink = page.img.endsWith('.jpg') ? ' spot' : '';
+  return '<img class="art ' + kind + ink + '" src="' + escapeHTML(page.img) + '?v=7' +
     '" alt="' + escapeHTML(page.alt) + '" style="--size:' + (Number(page.width) || 100) + '%">';
 }
 
@@ -48,7 +49,13 @@ function compose(page) {
     prefix.push('<h2>' + inline(blocks.shift().slice(1, -1)) + '</h2>');
   }
   const body = blocks.map((block, index) => {
-    if (block === '![art]') return art(page);
+    if (block === '![art]') {
+      if (page.type === 'chart') {
+        return '<button type="button" aria-haspopup="dialog" aria-label="Enlarge ' +
+          escapeHTML(page.label) + '">' + art(page) + '</button>';
+      }
+      return art(page);
+    }
     if (block === '[sketch]') return '<div class="sketch" aria-hidden="true"></div>';
     if (block.startsWith('> ')) return '<aside>' + inline(block.slice(2)) + '</aside>';
     if (block.startsWith('~~ ')) return '<p class="pull">' + inline(block.slice(3)) + '</p>';
@@ -104,6 +111,19 @@ if (jacket) {
   const interior = leaves.slice(1, -1);
   for (let i = 0; i < interior.length; i += 2) spread(...interior.slice(i, i + 2).map(leaf));
   spread(leaf(leaves.at(-1)));
+}
+// Zoom the original lettering without sending the reader away from the chapter.
+const detail = document.getElementById('detail');
+for (const button of book.querySelectorAll('.chart button')) {
+  button.addEventListener('click', () => {
+    detail.querySelector('strong').textContent = button.closest('.chart').querySelector('h2').textContent;
+    const pane = detail.querySelector('div');
+    const img = button.querySelector('img').cloneNode();
+    img.removeAttribute('class');
+    pane.replaceChildren(img);
+    detail.showModal();
+    pane.scrollTo(0, 0);
+  });
 }
 // Re-align a deep link after artwork and local fonts have established their final sizes.
 const initialHash = location.hash;

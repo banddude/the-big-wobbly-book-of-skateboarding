@@ -4,7 +4,7 @@ page: 1
 id: cover
 type: cover
 img: assets/cover.jpg
-alt: Baby Skate Bunny and five friends skate together in helmets and pads.
+alt: Bunny leads Kitty, Squirrel, Turtle and Duck on skateboards. Jay flies alongside them.
 ---
 
 The Big Wobbly Book of Skateboarding
