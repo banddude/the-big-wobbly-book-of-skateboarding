@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 122" role="img" aria-labelledby="t d">
+  <title id="t">Your skateboard, seen from the side</title>
+  <desc id="d">Tail on the left, nose on the right. A thin layer of grip tape covers the deck. Two trucks below the deck support the wheels.</desc>
+  <defs>
+    <g id="truck" stroke="#412c23" stroke-width="2.8" stroke-linejoin="round">
+      <path fill="#b0c7bd" d="M-31 0h65v8H21l-9 21H-8L-23 9h-8z"/>
+      <circle r="19" cy="28" fill="#f7d48b"/>
+      <circle r="8" cy="28" fill="#fefaf0"/>
+      <circle r="3.5" cy="28" fill="#517771" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <g fill="#412c23" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold">
+    <text x="31" y="17">Tail</text><text x="167" y="17">Grip tape</text>
+    <text x="311" y="17">Deck</text><text x="442" y="17">Nose</text>
+    <text x="59" y="105">Wheel</text><text x="240" y="106">Trucks</text>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#truck" x="121" y="52"/>
+    <use xlink:href="#truck" x="354" y="52" transform="translate(708 0) scale(-1 1)"/>
+    <path d="M25 30q24 14 53 14h315q30 0 61-18l2 8q-30 19-63 19H78q-31 0-55-15z" fill="#eaa66c" stroke="#412c23" stroke-width="2.5"/>
+    <path d="M25 30q24 14 53 14h315q30 0 61-18" stroke="#412c23" fill="none" stroke-width="5"/>
+    <path fill="none" stroke="#a84130" stroke-width="2.2" d="M34 22v5m404-5v5M166 22v15m142-15-15 26M82 92l15-8m60-22 46 37h4m65 0h4l41-36"/>
+  </g>
+</svg>

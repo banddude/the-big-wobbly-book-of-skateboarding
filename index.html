@@ -1,14 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Big Wobbly Book of Skateboarding</title>
-<link rel="stylesheet" href="styles.css?v=4">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Mike Shaffer">
+  <meta name="theme-color" content="#e7ded2">
+  <title>The Big Wobbly Book of Skateboarding</title>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script defer src="content-data.js?v=5"></script>
+  <script defer src="renderer.js?v=5"></script>
 </head>
 <body>
-<div class="book" id="book"></div>
-<script src="content-data.js?v=3"></script>
-<script src="renderer.js?v=3"></script>
+  <nav aria-label="Book shortcuts" class="shortcuts">
+    <a href="#cover">Cover</a>
+    <a href="#contents">Contents</a>
+    <a href="#urgent">First aid</a>
+    <a href="#practice">Practice</a>
+    <a href="?wrap" id="wrap-link">Jacket</a>
+  </nav>
+  <main class="book" id="book"><noscript>Enable JavaScript to read this book.</noscript></main>
 </body>
 </html>
