@@ -3,7 +3,7 @@ label: The shorter fall
 page: 20
 id: duck
 type: poem
-img: assets/illustrations/duck.jpg
+img: assets/illustrations/duck.svg
 alt: Duck crouches so low his belly touches the grass. Bunny giggles.
 art: center
 width: 55

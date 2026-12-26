@@ -24,6 +24,8 @@ for (const file of manifest) {
     throw Error('Incorrect page number in ' + file);
   if (meta.img && (!meta.alt || !fs.existsSync(path.join(__dirname, meta.img))))
     throw Error('Check image and alt text in ' + file);
+  if (meta.img && !meta.img.endsWith('.svg'))
+    throw Error('Use the editable SVG illustration in ' + file);
   if ((body.match(/!\[art\]/g) || []).length !== Number(Boolean(meta.art)) || (meta.art && !meta.img))
     throw Error('Check art placement in ' + file);
   if (/\[TBD\]|\*\[|<br\b/i.test(body)) throw Error('Unfinished text in ' + file);

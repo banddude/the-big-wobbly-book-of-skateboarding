@@ -2,7 +2,7 @@
 label: Meet your board
 page: 7
 id: parts
-img: assets/illustrations/04-turtle.png
+img: assets/illustrations/04-turtle.svg
 alt: Turtle leans in for a nose-to-nose meeting with the skateboard.
 art: side
 width: 40

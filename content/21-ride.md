@@ -3,7 +3,7 @@ label: Your first ride
 page: 21
 id: ride
 toc: yes
-img: assets/illustrations/push.jpg
+img: assets/illustrations/push.svg
 alt: Bunny rolls to the right with one foot on the board and the other pushing.
 art: side
 width: 30

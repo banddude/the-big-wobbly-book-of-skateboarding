@@ -3,7 +3,7 @@ label: Your first trip to the skatepark
 page: 28
 id: park
 toc: yes
-img: assets/illustrations/watch.jpg
+img: assets/illustrations/watch.svg
 alt: Bunny and Duck watch Squirrel from a bench.
 art: center
 width: 49

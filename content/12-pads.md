@@ -2,7 +2,7 @@
 label: Pads and shoes
 page: 12
 id: pads
-img: assets/illustrations/shoes.jpg
+img: assets/illustrations/shoes.svg
 alt: Flat skate shoes, pads and a water bottle.
 art: side
 width: 39

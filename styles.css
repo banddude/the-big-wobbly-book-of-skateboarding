@@ -61,7 +61,6 @@ footer {position:absolute; bottom:2.2cqi; left:7.6cqi; font:bold max(.86rem,2.5c
 .leaf:last-child footer {left:auto; right:7.6cqi}
 footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .art {display:block; width:var(--size); height:auto; max-width:100%}
-.art.spot {filter:url(#white-paper)}
 .side {float:right; margin:.15em 0 .42em .95em}
 .center {margin:.75em auto}
 /* The illustration on each of the opening pages has its own unlettered area. */

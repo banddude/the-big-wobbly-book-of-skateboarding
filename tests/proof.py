@@ -7,16 +7,56 @@ import subprocess
 import re
 from collections import Counter
 import unicodedata
+import xml.etree.ElementTree as ET
 import pymupdf
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 URL = (ROOT / 'index.html').as_uri()
-# These are the two original diagram assets from wobbly-art-update-20260712.
+# The original artwork remains available beside the vector redraws.
 CHARTS = {
-    'anatomy': ('chart-board.png', 900, 622, 'b8578b95e8674a606ce167d45662e8ce8aebffd4d050202f9b3f640fbccb5b85'),
-    'truck': ('chart-truck.png', 881, 900, '8cc195d67ce4fed11fbf030b3793994363cd07bfc1727f52c46586ada14e5783'),
+    'anatomy': ('chart-board.svg', 900, 622, 'b8578b95e8674a606ce167d45662e8ce8aebffd4d050202f9b3f640fbccb5b85'),
+    'truck': ('chart-truck.svg', 881, 900, '8cc195d67ce4fed11fbf030b3793994363cd07bfc1727f52c46586ada14e5783'),
 }
+LABELS = {
+    'chart-board.svg': 'Hardware Griptape Deck Riser-Pad Wheel Truck Bearing',
+    'chart-truck.svg': ('Kingpin-nut Top-washer Top-bushing Axle Axle-nut Hanger '
+                        'Bottom-bushing Bottom-washer Kingpin Baseplate'),
+}
+
+
+def check_vectors(tab):
+    paths = tab.locator('.leaf img').evaluate_all(
+        "images => images.map(img => img.getAttribute('src').split('?')[0])")
+    assert len(paths) == len(set(paths)) == 38
+    for path in paths:
+        asset = ROOT / path
+        assert asset.suffix == '.svg', path
+        svg = ET.parse(asset).getroot()
+        assert svg.get('viewBox') and svg.find('{*}title') is not None, path
+        ids = [el.get('id') for el in svg.iter() if el.get('id')]
+        assert len(ids) == len(set(ids)), (path, 'duplicate ID')
+        assert svg.findall('.//{*}path'), path
+        for el in svg.iter():
+            tag = el.tag.split('}')[-1]
+            assert tag not in ('image', 'feImage', 'filter', 'foreignObject',
+                               'script', 'style', 'text'), (path, tag)
+            for attr, value in el.attrib.items():
+                if attr.split('}')[-1] == 'href':
+                    assert value.startswith('#') and value[1:] in ids, (path, value)
+                for ref in re.findall(r'url\(([^)]+)\)', value):
+                    assert ref.startswith('#') and ref[1:] in ids, (path, ref)
+        for label in LABELS.get(asset.name, '').split():
+            for suffix in ('', '-pointer'):
+                ident = f'letter-{label}{suffix}'
+                mark = svg.find(f'.//{{*}}path[@id="{ident}"]')
+                assert mark is not None and mark.get('d'), (path, ident)
+    original = ROOT / 'assets/illustrations/04-turtle.png'
+    assert sha256(original.read_bytes()).hexdigest() == (
+        '72d1c1ebf8b55e18b675b233e03c569b177c43d962d352d301938da424beea48')
+    print('All 38 standalone SVGs and both sets of lettering and arrows passed.')
+
+
 VIEWPORTS = [(320, 640), (360, 800), (375, 812), (390, 844), (430, 932),
              (560, 800), (561, 800), (568, 320), (1023, 768),
              (667, 375), (768, 1024), (844, 390), (1024, 768), (1180, 820),
@@ -86,11 +126,8 @@ def check_paper(page, entry, paper):
     edge = [(x, 0) for x in range(w)]
     edge.extend((x, h - 1) for x in range(w))
     edge.extend((x, y) for y in range(h) for x in (0, w - 1))
-    if entry['paperArt']:
-        # The top two corners of these illustrations contain unpainted paper.
-        images = page.get_image_info()
-        assert images, entry['id']
-        x0, y0, x1, _ = map(round, images[0]['bbox'])
+    if entry.get('art') and entry['id'] not in CHARTS and entry['id'] != 'parts':
+        x0, y0, x1, _ = map(round, entry['art'])
         edge.extend([(x0 + 3, y0 + 3), (x1 - 4, y0 + 3)])
     for x, y in edge:
         color = pix.pixel(x, y)
@@ -104,11 +141,15 @@ def check_pdf(tab):
     assert not (problems := tab.evaluate(MEASURE)), problems
     paper = tab.evaluate("getComputedStyle(document.body).getPropertyValue('--paper').trim()")
     rgb = tuple(bytes.fromhex(paper.removeprefix('#')))
-    expected = tab.locator('.leaf').evaluate_all(r"""els => els.map(el => ({
-        paperArt: !!el.querySelector('img.spot'),
+    expected = tab.locator('.leaf').evaluate_all(r"""els => els.map(el => {
+        const box = el.getBoundingClientRect();
+        const art = el.querySelector('img')?.getBoundingClientRect();
+        return {
+        art: art && [art.left-box.left, art.top-box.top, art.right-box.left, art.bottom-box.top]
+          .map(n => n * 72/96),
         text: el.innerText, label: el.getAttribute('aria-label').replace(/^\d+\. /, ''),
         id: el.id, links: [...el.querySelectorAll('a')].map(a => a.hash.slice(1))
-    }))""")
+    }})""")
     data = tab.pdf(prefer_css_page_size=True, print_background=True, tagged=True)
     pdf = pymupdf.open(stream=data, filetype='pdf')
     assert len(pdf) == len(expected) == 42
@@ -117,13 +158,26 @@ def check_pdf(tab):
     bookmarks = []
     for i, (page, exp) in enumerate(zip(pdf, expected)):
         assert page.rect.width == page.rect.height == 612
+        # get_image_info() includes synthetic samples of PDF gradient shadings.
+        # Inspect actual image resources and drawing operators, including inline images.
+        assert not page.get_images(full=True), (exp['id'], 'bitmap object in the PDF')
+        ops = Counter(item[0] for item in page.get_bboxlog())
+        assert not ops['fill-image'], (exp['id'], 'bitmap painted in the PDF')
+        if exp.get('art'):
+            assert ops['fill-shade'], (exp['id'], 'missing vector shading')
+            rect = pymupdf.Rect(exp['art'])
+            curves = [obj for obj in page.get_cdrawings()
+                      if rect.intersects(obj['rect'])
+                      and any(item[0] == 'c' for item in obj['items'])]
+            assert len(curves) >= 15, (exp['id'], 'missing vector curves', len(curves))
         if exp['id'] in CHARTS:
             _, w, h, _ = CHARTS[exp['id']]
-            img, = page.get_image_info()
-            assert (img['width'], img['height']) == (w, h)
-            rect = pymupdf.Rect(img['bbox'])
             assert page.rect.contains(rect) and rect.width >= 0.62 * page.rect.width
             assert abs(rect.width / rect.height - w / h) < 0.005
+            bounds = pymupdf.Rect()
+            for obj in curves:
+                bounds |= pymupdf.Rect(obj['rect'])
+            assert bounds.width > rect.width * .94 and bounds.height > rect.height * .94
         check_paper(page, exp, rgb)
         missing = words(exp['text']) - words(page.get_text(flags=pymupdf.TEXT_INHIBIT_SPACES))
         assert not missing, (exp['id'], 'missing text', missing)
@@ -137,14 +191,17 @@ def check_pdf(tab):
         pdf.save(sys.argv[1], garbage=3, deflate=True)
         with pymupdf.open(sys.argv[1]) as saved:
             assert len(saved) == len(saved.get_toc()) == 42
+            assert all(saved.xref_get_key(i, 'Subtype')[1] != '/Image'
+                       for i in range(1, saved.xref_length()))
             assert all(0 <= link['page'] < len(saved) for p in saved for link in p.get_links())
-    print('PDF passed. All 42 pages, original charts, paper colors, text, sizes and destinations checked.')
+    print('PDF passed. All 42 pages, vector art, paper colors, text, sizes and destinations checked.')
 
 
 def main():
     subprocess.run(['node', 'build-content-data.js', '--check'], cwd=ROOT, check=True)
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM'))
+        browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM'),
+                                     args=['--disable-gpu'])
         tab = browser.new_page(offline=True)
         errors = []
         tab.on('pageerror', lambda exc: errors.append(str(exc)))
@@ -159,6 +216,7 @@ def main():
             if mode:
                 assert tab.locator('.spine').count() == 1
         assert tab.locator('.leaf').count() == 42
+        check_vectors(tab)
         assert tab.locator('.poem').count() == 5
         assert tab.locator('.stanza span').count() == sum(
             len(re.findall(r'^\*[^*]+\*$', f.read_text(), re.M))
@@ -167,7 +225,10 @@ def main():
         tab.set_viewport_size({'width': 375, 'height': 812})
         assert tab.locator('#anatomy + #truck').count() == 1
         for key, (name, w, h, digest) in CHARTS.items():
-            assert sha256((ROOT / 'assets/illustrations' / name).read_bytes()).hexdigest() == digest
+            source = (ROOT / 'assets/illustrations' / name).with_suffix('.png')
+            assert sha256(source.read_bytes()).hexdigest() == digest
+            img = tab.locator(f'#{key} img')
+            assert img.evaluate('el => [el.naturalWidth, el.naturalHeight]') == [w, h]
             tab.locator(f'.contents a[href="#{key}"]').click()
             tab.locator(f'#{key} button').click()
             zoom = tab.locator('#detail img')

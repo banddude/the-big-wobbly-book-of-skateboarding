@@ -3,7 +3,7 @@ label: The skateboard
 page: 6
 id: board
 toc: yes
-img: assets/illustrations/classroom.jpg
+img: assets/illustrations/classroom.svg
 alt: Bunny and Squirrel teach the class about the parts of a skateboard.
 art: center
 width: 84

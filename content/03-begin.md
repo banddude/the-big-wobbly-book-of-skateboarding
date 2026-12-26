@@ -2,7 +2,7 @@
 label: A note before we begin
 page: 3
 id: begin
-img: assets/illustrations/pebble.jpg
+img: assets/illustrations/pebble.svg
 alt: Duck eyes a small rock suspiciously.
 art: side
 width: 25

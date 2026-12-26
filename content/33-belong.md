@@ -3,7 +3,7 @@ label: However wobbly, you belong
 page: 33
 id: belong
 type: poem
-img: assets/illustrations/together.jpg
+img: assets/illustrations/together.svg
 alt: Bunny and Squirrel roll past two daisies on the grass where they sat after the fall.
 art: center
 width: 47

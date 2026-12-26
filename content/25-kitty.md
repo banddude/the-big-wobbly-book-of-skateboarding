@@ -2,7 +2,7 @@
 label: One whole Kitty
 page: 25
 id: kitty
-img: assets/illustrations/measure.jpg
+img: assets/illustrations/measure.svg
 alt: Kitty stretches from whiskers to tail to see how far she’s gone.
 art: side
 width: 48

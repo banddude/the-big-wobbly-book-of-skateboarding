@@ -2,7 +2,7 @@
 label: Remember Kitty?
 page: 31
 id: nice
-img: assets/illustrations/kitty.jpg
+img: assets/illustrations/kitty.svg
 alt: Kitty rides through her turn. Bunny cheers from the side.
 art: center
 width: 70

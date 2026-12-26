@@ -3,7 +3,7 @@ label: The hard parts
 page: 24
 id: hard
 toc: yes
-img: assets/illustrations/paw.jpg
+img: assets/illustrations/paw.svg
 alt: Bunny holds Squirrel’s paw on the grass.
 art: side
 width: 33

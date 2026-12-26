@@ -2,7 +2,7 @@
 label: Roll call
 page: 5
 id: crew
-img: assets/illustrations/crew.jpg
+img: assets/illustrations/crew.svg
 alt: From left to right, Duck, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.
 art: center
 width: 87

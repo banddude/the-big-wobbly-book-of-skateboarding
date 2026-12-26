@@ -4,7 +4,7 @@ page: 38
 id: practice
 toc: yes
 density: compact
-img: assets/illustrations/water.jpg
+img: assets/illustrations/water.svg
 alt: Squirrel stops for a drink.
 art: side
 width: 19

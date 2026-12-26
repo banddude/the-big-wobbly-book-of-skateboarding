@@ -2,7 +2,7 @@
 label: Six unwritten rules
 page: 29
 id: rules
-img: assets/illustrations/jay.jpg
+img: assets/illustrations/jay.svg
 alt: Jay calls out a warning as a loose board rolls away.
 art: side
 width: 34

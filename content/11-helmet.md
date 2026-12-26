@@ -3,7 +3,7 @@ label: Helmets and wrist guards
 page: 11
 id: helmet
 density: compact
-img: assets/illustrations/guards.jpg
+img: assets/illustrations/guards.svg
 alt: A skate helmet with a buckled strap and a pair of wrist guards.
 art: side
 width: 37

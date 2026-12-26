@@ -3,7 +3,7 @@ label: The fear
 page: 26
 id: fear
 density: roomy
-img: assets/illustrations/ready.jpg
+img: assets/illustrations/ready.svg
 alt: Bunny waits while Kitty hugs her skateboard and thinks it over.
 art: side
 width: 43

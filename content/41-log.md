@@ -4,7 +4,7 @@ page: 41
 id: log
 type: journal
 toc: yes
-img: assets/illustrations/plan.jpg
+img: assets/illustrations/plan.svg
 alt: Duck studies a clipboard with a pencil tucked beside his helmet.
 art: side
 width: 14

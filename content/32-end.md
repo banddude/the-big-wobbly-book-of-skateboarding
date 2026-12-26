@@ -3,7 +3,7 @@ label: The end, more or less
 page: 32
 id: end
 toc: yes
-img: assets/illustrations/coast.jpg
+img: assets/illustrations/coast.svg
 alt: Bunny beams as she rolls along.
 art: side
 width: 40

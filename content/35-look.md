@@ -3,7 +3,7 @@ label: Look at their face
 page: 35
 id: look
 type: poem
-img: assets/illustrations/smile.jpg
+img: assets/illustrations/smile.svg
 alt: Bunny stops beside her board and looks right at you with a huge grin.
 art: center
 width: 53

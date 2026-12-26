@@ -2,7 +2,7 @@
 label: Getting off
 page: 16
 id: step
-img: assets/illustrations/grass.jpg
+img: assets/illustrations/grass.svg
 alt: An earthworm peeks out from under the board on the grass.
 art: side
 width: 53

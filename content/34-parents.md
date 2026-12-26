@@ -3,7 +3,7 @@ label: For the grown-ups
 page: 34
 id: parents
 toc: yes
-img: assets/illustrations/parent.jpg
+img: assets/illustrations/parent.svg
 alt: A grown-up Turtle tries very hard to look calm while little Turtle rolls by.
 art: side
 width: 42

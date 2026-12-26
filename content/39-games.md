@@ -3,7 +3,7 @@ label: Parking and new tricks
 page: 39
 id: games
 density: compact
-img: assets/illustrations/chalk.jpg
+img: assets/illustrations/chalk.svg
 alt: Turtle draws a big parking space in chalk.
 art: side
 width: 29

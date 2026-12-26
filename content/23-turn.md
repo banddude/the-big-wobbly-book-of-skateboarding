@@ -2,7 +2,7 @@
 label: Turning
 page: 23
 id: turn
-img: assets/illustrations/carve.jpg
+img: assets/illustrations/carve.svg
 alt: Turtle carves an S between two cones.
 art: side
 width: 48

@@ -3,7 +3,7 @@ label: Back cover
 page: 42
 id: back
 type: back-cover
-img: assets/illustrations/sunset.jpg
+img: assets/illustrations/sunset.svg
 alt: Bunny, Squirrel and Kitty sit on the grass watching the sunset.
 art: center
 width: 90

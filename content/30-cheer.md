@@ -3,7 +3,7 @@ label: Room for everyone
 page: 30
 id: cheer
 density: roomy
-img: assets/illustrations/shirts.jpg
+img: assets/illustrations/shirts.svg
 alt: Duck staggers under two sweatshirts and a water bottle.
 art: side
 width: 31

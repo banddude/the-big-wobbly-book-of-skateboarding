@@ -2,7 +2,7 @@
 label: Standing on the board
 page: 15
 id: stand
-img: assets/illustrations/steady.jpg
+img: assets/illustrations/steady.svg
 alt: Kitty tries standing on the grass. Bunny gives her a thumbs-up.
 art: side
 width: 44

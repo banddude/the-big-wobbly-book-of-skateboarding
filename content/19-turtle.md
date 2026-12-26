@@ -3,7 +3,7 @@ label: The Turtle game
 page: 19
 id: turtle
 density: compact
-img: assets/illustrations/turnip.jpg
+img: assets/illustrations/turnip.svg
 alt: Turtle tries to blend in between a lettuce and a turnip.
 art: side
 width: 48

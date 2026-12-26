@@ -17,8 +17,7 @@ function inline(s) {
 }
 
 function art(page, kind = page.art) {
-  const ink = page.img.endsWith('.jpg') ? ' spot' : '';
-  return '<img class="art ' + kind + ink + '" src="' + escapeHTML(page.img) + '?v=7' +
+  return '<img class="art ' + kind + '" src="' + escapeHTML(page.img) + '?v=8' +
     '" alt="' + escapeHTML(page.alt) + '" style="--size:' + (Number(page.width) || 100) + '%">';
 }
 

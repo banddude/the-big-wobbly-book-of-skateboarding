@@ -3,7 +3,7 @@ label: Dedication
 page: 2
 id: dedication
 type: dedication
-img: assets/illustrations/rest.jpg
+img: assets/illustrations/rest.svg
 alt: Bunny rests on her skateboard with her eyes closed.
 ---
 

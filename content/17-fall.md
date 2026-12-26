@@ -3,7 +3,7 @@ label: How to fall
 page: 17
 id: fall
 toc: yes
-img: assets/illustrations/turtle.jpg
+img: assets/illustrations/turtle.svg
 alt: Bunny and Turtle bend their knees and practice getting low on the grass.
 art: side
 width: 38

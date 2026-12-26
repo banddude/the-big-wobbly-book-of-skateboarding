@@ -3,7 +3,7 @@ label: What we brought
 page: 13
 id: helmet-poem
 type: poem
-img: assets/illustrations/lunch.jpg
+img: assets/illustrations/lunch.svg
 alt: Bunny and Duck have their helmets on. Bunny carries their lunch and Duck holds the water bottle.
 art: center
 width: 42
