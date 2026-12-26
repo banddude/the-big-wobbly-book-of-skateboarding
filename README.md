@@ -21,9 +21,12 @@ All 38 illustrations are standalone SVGs in [assets/illustrations](assets/illust
 
 The [original art branch](https://github.com/banddude/the-big-wobbly-book-of-skateboarding/tree/eeac765cda22419a6f2d1ab94aa20b3eb965d5d6/assets/illustrations) supplies the references for [Turtle](assets/illustrations/04-turtle.svg) on page 7 and the [skateboard](assets/illustrations/chart-board.svg) and [truck](assets/illustrations/chart-truck.svg) on facing pages 8 and 9. The three source PNGs are unchanged. The hardware was redrawn in named groups. The original lettering and arrows were traced as separate curves. Find them in the `original-lettering` group. Select either chart in the reader to enlarge it.
 
-The character scenes were traced from the full-resolution artwork into Bézier paths with editable gradients. The groups separate highlights, color, shadow and ink. Keep Bunny in rose, Kitty in lilac, Squirrel in blue, Turtle in teal and Duck in apricot. The stance and braking diagrams include outlined letters, so platform fonts cannot change foot labels.
+The [drawing source](art/) builds 34 illustrations from original paths and gradients. It reads no reference images. The characters share recurring features and equipment, with individual poses, expressions and props. For the casts on pages 1 and 5, each character has its own group. Keep Bunny in rose, Kitty in lilac, Squirrel in blue, Turtle in teal and Duck in apricot.
 
-Run `node export-art.js Wobbly-Illustrations.svg` to make a sheet with one named layer per illustration in reading order. Each layer starts with the book page number. Make lasting edits to the individual SVGs and regenerate the sheet.
+- Edit expressions in [bunny.js](art/bunny.js), [friends.js](art/friends.js), [birds.js](art/birds.js) and [turtle.js](art/turtle.js). [players.js](art/players.js) poses Bunny, Kitty and Squirrel. [gear.js](art/gear.js) supplies the shared board, shoes and pads.
+- Adjust placement in [scenes.js](art/scenes.js). Each entry in [frames.json](art/frames.json) gives the page illustration’s width and height followed by the drawing’s left, top, width and height. Run `node art/draw.js --fit` with Inkscape installed to remeasure after a change to the silhouette.
+- Run `node art/draw.js` to regenerate the 34 scenes from source. This overwrites edits made directly to those SVGs. Run `node art/draw.js --check` to verify the checked-in copies without changing them. The anatomy, stance and braking diagrams are edited directly as SVGs. Their lettering is made of paths so the labels are independent of installed fonts.
+- Run `node export-art.js Wobbly-Illustrations.svg` to make a sheet with one named layer per illustration in reading order. Each layer starts with the book page number.
 
 ## Checking the reader and making a PDF
 

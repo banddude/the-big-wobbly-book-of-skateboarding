@@ -24,6 +24,14 @@ const rows = [4, 4, 4, 3, 5, 4, 4, 5, 5];
 if (figures.length !== rows.reduce((a, b) => a + b)) throw Error('Update the art sheet layout');
 const width = 4400, gap = 54, margin = 18;
 const layers = [];
+// Inkscape displays these labels in its Layers and Objects panel.
+function partLabel(part) {
+  const cast = { B: 'Bunny', S: 'Squirrel', K: 'Kitty' };
+  const duck = ['ride', 'stand', 'pebble', 'watch', 'lunch', 'low', 'shirts', 'plan', 'class'];
+  if (duck.includes(part)) return 'Duck ' + part;
+  return part.replace(/^([BSK])-/, (_, code) => cast[code] + ' ')
+    .replaceAll('-', ' ').replace(/^./, c => c.toUpperCase());
+}
 let top = 0;
 for (const size of rows) {
   const row = figures.splice(0, size);
@@ -37,7 +45,9 @@ for (const size of rows) {
     // Localize paint servers, reusable parts and their references across pages.
     const content = f.body.replace(/\bid="([^"]+)"/g, 'id="' + prefix + '-$1"')
       .replace(/url\(#/g, 'url(#' + prefix + '-')
-      .replace(/href="#/g, 'href="#' + prefix + '-');
+      .replace(/href="#/g, 'href="#' + prefix + '-')
+      .replace(/<g data-part="([^"]+)"/g, (tag, part) =>
+        tag + ' inkscape:label="' + escape(partLabel(part)) + '"');
     layers.push('  <g id="art-' + prefix + '" inkscape:groupmode="layer" inkscape:label="' +
       title + '" transform="translate(' + (left + margin) + ' ' + (top + margin) + ') scale(' +
       scale + ')"' + (f.evenOdd ? ' fill-rule="evenodd"' : '') +

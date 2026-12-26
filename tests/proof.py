@@ -199,6 +199,7 @@ def check_pdf(tab):
 
 def main():
     subprocess.run(['node', 'build-content-data.js', '--check'], cwd=ROOT, check=True)
+    subprocess.run(['node', 'art/draw.js', '--check'], cwd=ROOT, check=True)
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM'),
                                      args=['--disable-gpu'])

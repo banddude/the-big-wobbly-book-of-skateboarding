@@ -17,7 +17,7 @@ function inline(s) {
 }
 
 function art(page, kind = page.art) {
-  return '<img class="art ' + kind + '" src="' + escapeHTML(page.img) + '?v=8' +
+  return '<img class="art ' + kind + '" src="' + escapeHTML(page.img) + '?v=9' +
     '" alt="' + escapeHTML(page.alt) + '" style="--size:' + (Number(page.width) || 100) + '%">';
 }
 
