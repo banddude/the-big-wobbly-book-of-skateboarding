@@ -8,7 +8,7 @@ id: protect
 
 If you’re going down, keep your chin tucked a little. Stay loose. Try to land on the soft side of your thigh and let yourself roll with the fall. That way, one little wrist doesn’t have to do a whole body’s worth of work.
 
-Save shoulder rolls and knee slides for a lesson with a skate coach who can show you in person. Please leave the somersaults out of it.
+Save shoulder rolls and knee slides for a lesson with a skate coach who can show you in person. No somersaults, please.
 
 **4. Step off if you can**
 

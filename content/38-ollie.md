@@ -5,7 +5,7 @@ id: ollie
 img: assets/illustrations/ollie.jpg
 alt: Bunny and her skateboard are both in the air.
 art: side
-width: 24
+width: 32
 density: compact
 ---
 

@@ -8,16 +8,16 @@
 @font-face {font-family:Nunito;src:url(assets/fonts/Nunito_700Bold_Italic.woff);font-style:italic;font-weight:700}
 
 :root {
-  --ink:#382821; --paper:#fff9eb; --pine:#22645d; --clay:#a63f28; --plum:#6a4260;
+  --desk:#e7ded2; --ink:#382821; --paper:#fff9eb; --pine:#22645d; --clay:#a63f28; --plum:#6a4260;
   --serif:Fraunces,Georgia,serif; --sans:Nunito,system-ui,sans-serif;
 }
 * {box-sizing:border-box}
 html {scroll-padding-top:4.2rem}
-body {margin:0; color:var(--ink); background:#e7ded2; font-family:var(--sans)}
+body {margin:0; color:var(--ink); background:var(--desk); font-family:var(--sans)}
 a {color:inherit; text-underline-offset:.16em}
 a:focus-visible {outline:3px solid var(--clay); outline-offset:2px}
 .shortcuts {
-  position:sticky; top:0; z-index:3; background:#e7ded2f5; display:flex; flex-wrap:wrap;
+  position:sticky; top:0; z-index:3; background:var(--desk); display:flex; flex-wrap:wrap;
   justify-content:center; align-items:center; gap:0 clamp(5px,2vw,30px); padding:.25rem;
 }
 .shortcuts a {font-weight:bold; font-size:clamp(13px,3vw,16px); text-decoration:none; padding:12px 3px}
@@ -29,45 +29,45 @@ a:focus-visible {outline:3px solid var(--clay); outline-offset:2px}
 }
 .single {grid-template-columns:100%; width:50%}
 .leaf {container-type:inline-size; min-width:0; position:relative; isolation:isolate}
-.spread:not(.single) .leaf::after {
-  content:''; position:absolute; inset:0; pointer-events:none;
-  background:linear-gradient(to left,#62381910,transparent 5%);
-}
-.spread:not(.single) .leaf:last-child::after {transform:rotate(180deg)}
+
 /* One page is one size container. Text can extend either page of a spread. */
 .pg {
-  background:var(--paper); min-height:100cqi; height:100%; padding:5.95cqi 7.2cqi 7.7cqi;
-  display:flex; flex-direction:column; justify-content:center;
+  background:var(--paper); min-height:100cqi; height:100%; padding:7cqi 7.2cqi 7.5cqi;
+  display:flex; flex-direction:column;
   font-size:max(1rem,2.82cqi); line-height:1.35; --space:.47em;
 }
+.poem,.dedication,.back-cover {justify-content:center}
 .copy {display:flow-root; width:100%; overflow-wrap:break-word}
 .copy > :first-child {margin-top:0}
 .copy > :last-child {margin-bottom:0}
 .compact {font-size:max(1rem,2.61cqi);line-height:1.33;--space:.43em}
 .roomy {font-size:max(1rem,2.91cqi)}
 p,ul,h1,h2,h3 {margin:0}
-p,ul {margin-bottom:var(--space); text-wrap:pretty}
+p,ul,aside {margin-bottom:var(--space); text-wrap:pretty}
 ul {padding-left:1.25em}
 li {padding-left:.16em; margin-bottom:.25em}
 li::marker {color:var(--clay)}
 .copy a {text-decoration-color:var(--clay); text-decoration-thickness:.08em}
 h2,h3,.pull {font-family:var(--serif); text-wrap:balance}
 h2 {font-size:max(1.66rem,5.3cqi); line-height:1.06; letter-spacing:-.03em; margin-bottom:.4em}
-h3 {font-size:1.21em; color:var(--pine); line-height:1.15; margin:.58em 0 .23em}
+h3 {font-size:max(1.21rem,3.43cqi); color:var(--pine); line-height:1.15; margin:.58em 0 .23em}
 .kicker,.finish {color:var(--clay); font:bold max(.85rem,2.33cqi)/1.25 var(--sans); letter-spacing:.088em; text-transform:uppercase; margin-bottom:.4em}
 .pull {font-size:1.23em; font-style:italic; font-weight:bold; color:var(--plum); line-height:1.24; margin:.65em auto; text-align:center}
 aside {
-  clear:both; font:italic max(.93rem,2.5cqi)/1.32 var(--serif); background:#eeeada;
-  border-left:.28em solid #789d8b; padding:.56em .9em; margin-top:.9em; color:#31473d;
+  clear:both; font:italic max(.93rem,2.5cqi)/1.32 var(--serif);
+  border-left:.28em solid #789d8b; padding:.32em 0 .32em .86em; margin-top:.82em; color:#31473d;
 }
 footer {position:absolute; bottom:2.2cqi; left:7.6cqi; font:bold max(.86rem,2.5cqi)/1 var(--sans); color:#7b523c}
 .leaf:last-child footer {left:auto; right:7.6cqi}
 footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
-.art {display:block; width:var(--size); height:auto; max-width:100%; mix-blend-mode:multiply}
+.art {display:block; width:var(--size); height:auto; max-width:100%}
+.art[src$=".jpg"] {filter:url(#white-paper)}
+.art.full {filter:url(#ivory-paper)}
+:is(#turn,#kitty,#nice,#belong) .art {border-radius:0 0 12% 12%}
 .side {float:right; margin:.15em 0 .42em .95em}
 .center {margin:.75em auto}
-.full {position:absolute;inset:0; height:100%;object-fit:cover; mix-blend-mode:normal; z-index:-1}
-.cover,.dedication {isolation:isolate; min-height:100cqi; text-align:center; justify-content:flex-start; padding:0}
+.full {position:absolute;inset:0; height:100%;object-fit:cover; z-index:-1}
+.cover,.dedication {isolation:isolate; min-height:100cqi; text-align:center; padding:0}
 .title {margin:3.6cqi auto 0; font-family:var(--serif)}
 .title h1 {font-size:8.95cqi;line-height:1; letter-spacing:-.048em}
 .title span {display:block}
@@ -75,50 +75,46 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .title span:nth-child(4) {font-size:1.16em; color:var(--pine)}
 .title p {margin:2.1cqi 0 1.2cqi; font-size:3.07cqi; line-height:1.2; font-style:italic}
 .title strong {font-size:3.45cqi}
-.dedication {justify-content:center; background:#fbf5e5}
 .dedication .full {object-fit:contain}
 .dedication .copy {padding:0 0 5cqi 4cqi; width:54%;font:italic 3.3cqi/1.32 var(--serif); color:var(--plum)}
 .dedication p {margin-bottom:.15em}
 .dedication p:nth-of-type(2n) {margin-bottom:1.2em}
-.back-cover {background:#f9e3cf; text-align:center; font-size:max(1rem,3.03cqi)}
+.back-cover {text-align:center; font-size:max(1rem,3.03cqi)}
 .back-cover h2 {color:var(--clay)}
 .back-cover p:last-child {font-weight:bold; font-size:.83em}
 .contents a {display:flex; align-items:baseline; gap:.43em; padding:.27em 0;text-decoration:none; font-size:1.045em}
 .contents a b {color:var(--clay); min-width:1em}
-.contents a i {flex:1; border-bottom:2px dotted #b9a591}
+.contents a span {text-wrap:balance}
+.contents a i {flex:1; min-width:.9em; border-bottom:2px dotted #b9a591}
 .contents a:hover span,.contents a:focus-visible span {text-decoration:underline}
 .contents a:nth-child(9) {margin-top:.82em}
 .contents strong {color:var(--pine)}
-.poem {text-align:center; color:var(--plum); background:#fcf1e2; font:italic 4.12cqi/1.37 var(--serif)}
+.poem {text-align:center; color:var(--plum); font:italic 4.12cqi/1.37 var(--serif)}
 .stanza {margin:0 auto .86em}
 .stanza span {display:block}
-.stanza:last-of-type span:last-child {font-weight:700}
+.stanza:not(:has(~ .stanza)) span:last-child {font-weight:700}
 .poem .art {margin:1.1em auto 0}
-#helmet-poem .pg {background:#f6f3df; font-size:3.85cqi; padding:6.8cqi 4cqi 7cqi}
+#helmet-poem .pg {font-size:3.85cqi; padding:6.8cqi 4cqi 7cqi}
 #helmet-poem .stanza {margin-bottom:.67em}
 #helmet-poem .art {margin-top:.68em}
-#protect .pull {font-size:1.8em; color:var(--clay)}
-#stop .art {mix-blend-mode:normal}
+#step .pg,#kitty .pg {--space:.56em}
+#protect .pg {--space:.66em;line-height:1.42}
+#protect .pull {font-size:2.6em; color:var(--clay)}
 #belong .pg {font-size:3.19cqi;line-height:1.21}
-#belong .stanza:nth-child(3) span:last-child {font-weight:bold}
 .finish {margin:1em 0 0}
-#sit .pg,#look .pg {background:#f8e7dc}
 #sit .stanza:first-child span:nth-child(-n+2) {font-weight:bold}
 #sit .stanza:first-child span:first-child {font-size:1.3em}
 #nice .pg,#end .pg {font-size:max(1.1rem,3.42cqi)}
-#nice .pg {text-align:center; background:#f4efd5}
+#nice .pg {text-align:center}
 #nice .pull {font:bold 8.4cqi/1 var(--serif); transform:rotate(-4deg); color:var(--clay);margin:.28em auto}
-#urgent .pg,#care .pg {background:#fff7f0}
-#urgent h3,#care h3 {color:#922e23}
-#practice .pg,#games .pg,#ollie .pg,#log .pg {background:#f4f5e6}
+#urgent h3,#care h3 {font-size:1.21em; color:#922e23}
 #log h3 {margin:.85em 0 0; padding-bottom:1.23em; border-bottom:1px solid #a59676;font-size:1em}
 #log .sketch {clear:both; height:22cqi; border:2px dashed #a59676; border-radius:2cqi}
 #log .pull {font-size:1em}
 #gear .pull {text-align:left; margin:.28em 0}
-#gear .art {margin-top:-2em}
-#parts .center,#stance .center {mix-blend-mode:normal}
+/* The original group portrait has empty space above and below the figures. */
+#gear .art {aspect-ratio:1.32;object-fit:cover;object-position:50% 60%;margin:0 0 .42em .85em}
 #end .pull {clear:both}
-#parents .pg {background:#fff1e4}
 .jacket .pg {font-size:3cqi}
 .jacket h2 {font-size:5.3cqi}
 .jacket .spread {grid-template-columns:1fr 3.7% 1fr}
@@ -128,17 +124,20 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 #urgent .kicker,#care .kicker {margin-bottom:.2em}
 #urgent h2,#care h2 {font-size:max(1.64rem,4.9cqi)}
 #board .art {margin:.32em auto}
-#hard .pg,#kitty .pg,#fear .pg {font-size:max(1rem,2.82cqi);--space:.4em}
+#hard .pg,#fear .pg {font-size:max(1rem,2.82cqi);--space:.4em}
+#kitty .pg {font-size:max(1rem,2.82cqi)}
 #nice .art {margin:.42em auto}
 #belong .art {margin:.8em auto 0}
 #belong .stanza {margin-bottom:.57em}
 #practice h2,#games h2,#ollie h2 {font-size:max(1.65rem,4.92cqi)}
+@media screen {
+  #parts .art.center,#stance .art.center {width:clamp(var(--size),392px,100%)}
+}
 @media screen and (max-width:1023px) {
   .book {max-width:696px; padding:0 12px 12px}
   body:not(.jacket) .spread {display:block; box-shadow:none; margin:0}
   .single {width:100%}
   .leaf {margin-block-end:14px;box-shadow:0 4px 12px #4c302124}
-  .leaf::after {display:none}
   .jacket .book {max-width:none}
   .jacket .leaf {margin:0}
 }
@@ -146,25 +145,34 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
   .pg {padding:8cqi 6.6cqi 11cqi}
   .cover,.dedication {padding:0}
   .poem {padding:8cqi 3cqi 10cqi; font-size:max(4.05cqi, .95rem)}
-  #belong .pg {font-size:max(3.6cqi,.94rem)}
-  #helmet-poem .pg {font-size:max(3.85cqi,.93rem);padding-bottom:11cqi}
+  #belong .pg {font-size:clamp(3.6cqi,.94rem,4.88cqi)}
+  #duck .pg,#look .pg {font-size:clamp(4.05cqi,.95rem,4.88cqi)}
+  #helmet-poem .pg {font-size:clamp(3.85cqi,.93rem,4.22cqi);padding-bottom:11cqi}
+  body:not(.jacket) .title p {font-size:max(3.07cqi,11.5px)}
+  body:not(.jacket) .title strong {font-size:max(3.45cqi,12.7px)}
+  .dedication .copy {font-size:max(3.3cqi,12.7px)}
+  .dedication .copy p {text-wrap:balance}
   body:not(.jacket) .art.center {width:min(100%,var(--size) * 1.18)}
-  #parts .art.center,#stance .art.center {width:100%}
+  #board .art.center,#parts .art.center,#stance .art.center {width:100%}
   #stop .art.side {float:none; width:64%;margin:.8em auto}
-  #gear .art.side {width:50%}
+  #gear .art.side {float:none;width:82%;margin:.8em auto}
   #helmet-poem .art.center {width:41%}
   .side {width:max(var(--size),33%)}
-  #gear .art {margin-top:0}
   .contents a {padding:.5em 0}
   footer {bottom:3cqi}
 }
+@media screen and (max-width:390px) {
+  .dedication .copy {width:52%;padding-left:3cqi;font-size:min(4.14cqi,13px)}
+  .dedication p:nth-child(1),.dedication p:nth-child(3) {max-width:11em;margin-inline:auto}
+  #parts .art.center,#stance .art.center {max-width:110%;width:110%;margin-inline:-5%}
+}
 @page {size:8.5in 8.5in; margin:0}
 @media print {
-  html,body {margin:0; padding:0; background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact}
-  .shortcuts,.leaf::after {display:none}
+  html,body {margin:0; padding:0; background:var(--paper); print-color-adjust:exact; -webkit-print-color-adjust:exact}
+  .shortcuts {display:none}
   .book,.spread {display:block; margin:0; padding:0; width:100%; max-width:none; box-shadow:none}
   .leaf {width:8.5in; break-before:page}
-  .pg {height:auto; min-height:calc(8.5in - 1px)}
+  .pg {height:auto; min-height:8.5in}
   footer a {color:inherit}
   .jacket .spread {display:grid}
   .jacket .leaf {width:auto;break-before:auto}

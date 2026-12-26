@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/turtle.jpg
 alt: Bunny and Turtle bend their knees and practice getting low on the grass.
 art: side
-width: 32
+width: 38
 density: roomy
 ---
 

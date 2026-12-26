@@ -6,7 +6,7 @@ density: roomy
 img: assets/illustrations/shirts.jpg
 alt: Duck staggers under two sweatshirts and a water bottle.
 art: side
-width: 23
+width: 31
 ---
 
 **4. Make room for beginners**

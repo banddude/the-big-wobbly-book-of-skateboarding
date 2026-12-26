@@ -5,7 +5,7 @@ id: pads
 img: assets/illustrations/shoes.jpg
 alt: Flat skate shoes, pads and a water bottle.
 art: side
-width: 31
+width: 39
 density: compact
 ---
 
@@ -25,7 +25,7 @@ You may stop being a chicken now.
 
 Wear closed shoes with flat, grippy soles so you can feel the board under your feet. Tie your laces and tuck the ends away from the wheels.
 
-Empty your pockets, too. A rock you found on the way to the park is a terrible thing to land on.
+Empty your pockets, too. That very important rock of Duck’s would be a terrible thing to land on.
 
 **One last check**
 

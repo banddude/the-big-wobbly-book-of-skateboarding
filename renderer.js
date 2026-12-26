@@ -58,7 +58,7 @@ function compose(page) {
     }
     if (/^\*\*[^*]+\*\*$/.test(block)) {
       if (page.type === 'poem') return '<p class="finish">' + inline(block) + '</p>';
-      const level = index === 0 && !prefix.length ? 'h2' : 'h3';
+      const level = index === 0 && !prefix.length && !/^\*\*\d+\. /.test(block) ? 'h2' : 'h3';
       return '<' + level + '>' + inline(block.slice(2, -2)) + '</' + level + '>';
     }
     if (page.type === 'poem') {

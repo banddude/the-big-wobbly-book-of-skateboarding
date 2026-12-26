@@ -6,7 +6,7 @@ type: poem
 img: assets/illustrations/duck.jpg
 alt: Duck crouches so low that his belly brushes the grass.
 art: center
-width: 51
+width: 63
 ---
 
 *If you should fall (and you will fall),*

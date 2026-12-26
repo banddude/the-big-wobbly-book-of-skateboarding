@@ -14,7 +14,7 @@ width: 73
 
 ![art]
 
-**Grip tape.** The sandpapery stuff on top. It grips your shoes. It also eats them. Very slowly.
+**Grip tape.** The sandpapery stuff on top. It grips your shoes. It also eats them. Very slowly. Shoe companies know about this.
 
 **Trucks.** Two metal parts under the deck. They hold the wheels and let you steer when you lean.
 

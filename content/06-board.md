@@ -6,8 +6,7 @@ toc: yes
 img: assets/illustrations/ch1-subject.png
 alt: Bunny and Squirrel teach the class about the parts of a skateboard.
 art: center
-width: 49
-density: roomy
+width: 68
 ---
 
 **CHAPTER 1**
@@ -26,4 +25,4 @@ density: roomy
 
 Duck has been practicing.
 
-> Grown-ups, a board that comes assembled is called a *complete*. Ask a skate shop to help your child find a comfortable width and check that the board turns under their weight.
+> Grown-ups, a *complete* comes assembled. Ask a skate shop to help find the right width and check that your child can turn the board.

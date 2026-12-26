@@ -5,7 +5,7 @@ id: kitty
 img: assets/illustrations/measure.jpg
 alt: Kitty stretches from whiskers to tail to see how far she’s gone.
 art: side
-width: 41
+width: 48
 density: roomy
 ---
 
@@ -16,8 +16,6 @@ Kitty has been working on one turn all week.
 Today a kid rolled up and did it twice. While telling a story about a sandwich.
 
 Kitty would like to go home. I get it.
-
-~~ Comparison is a thief. Progress is personal.
 
 “Hey, Kitty. Where did your foot come off yesterday?”
 
@@ -37,4 +35,4 @@ Kitty lies down on the grass to measure.
 
 Then she stretches out her tail.
 
-“Actually, one and a bit.”
+~~ “Actually, one and a bit.”

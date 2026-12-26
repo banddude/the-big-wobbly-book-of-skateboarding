@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/ch2-confused-pads-group.png
 alt: Kitty has a pad on her head and a helmet on her tail. Her friends are trying to work out where the rest of the pads go.
 art: side
-width: 44
+width: 52
 ---
 
 **CHAPTER 2**
@@ -17,7 +17,7 @@ width: 44
 
 I know. *I know.*
 
-You’re looking at your board. You’re looking at these pages. You’re looking at your board again.
+You look at your board. You look at this book. You look at your board again.
 
 “Can I just go ride?”
 

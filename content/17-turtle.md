@@ -6,7 +6,7 @@ density: compact
 img: assets/illustrations/turnip.jpg
 alt: Turtle tries to blend in between a lettuce and a turnip.
 art: side
-width: 36
+width: 48
 ---
 
 **5. Check in**

@@ -5,7 +5,7 @@ id: step
 img: assets/illustrations/grass.jpg
 alt: An earthworm peeks out from under the board on the grass.
 art: side
-width: 41
+width: 48
 ---
 
 **3. Tip it a little**

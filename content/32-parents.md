@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/parent.jpg
 alt: A grown-up Turtle tries very hard to look calm while little Turtle rolls by.
 art: side
-width: 33
+width: 42
 density: compact
 ---
 

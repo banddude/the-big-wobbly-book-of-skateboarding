@@ -5,7 +5,7 @@ id: turn
 img: assets/illustrations/carve.jpg
 alt: Turtle follows a winding path around three cones.
 art: side
-width: 32
+width: 48
 density: compact
 ---
 

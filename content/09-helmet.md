@@ -6,7 +6,7 @@ density: compact
 img: assets/illustrations/guards.jpg
 alt: A skate helmet with a buckled strap and a pair of wrist guards.
 art: side
-width: 29
+width: 37
 ---
 
 **The helmet test**

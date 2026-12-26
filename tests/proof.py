@@ -11,15 +11,25 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 URL = (ROOT / 'index.html').as_uri()
-VIEWPORTS = [(320, 640), (375, 812), (390, 844), (430, 932), (568, 320),
+VIEWPORTS = [(320, 640), (360, 800), (375, 812), (390, 844), (430, 932),
+             (560, 800), (561, 800), (568, 320), (1023, 768),
              (667, 375), (768, 1024), (844, 390), (1024, 768), (1180, 820),
              (1280, 800), (1440, 900)]
-MEASURE = """() => {
+MEASURE = r"""() => {
   const failures = [];
   const width = document.documentElement.clientWidth;
   if (document.documentElement.scrollWidth > width + 1) failures.push('horizontal scroll');
+  const paper = getComputedStyle(document.querySelector('.pg')).backgroundColor;
+  for (const line of document.querySelectorAll('.stanza span')) {
+    if (line.offsetHeight > parseFloat(getComputedStyle(line).lineHeight) + 1)
+      failures.push('wrapped verse line: ' + line.innerText);
+  }
+  for (const title of document.querySelectorAll('h2')) {
+    if (/^\d+\. /.test(title.innerText)) failures.push('oversize step: ' + title.innerText);
+  }
   for (const el of document.querySelectorAll('.leaf')) {
     const pg = el.firstElementChild;
+    if (getComputedStyle(pg).backgroundColor !== paper) failures.push(el.id + ' paper color');
     const box = pg.getBoundingClientRect();
     const foot = pg.querySelector('footer')?.getBoundingClientRect();
     const copy = pg.firstElementChild.getBoundingClientRect();
@@ -63,12 +73,34 @@ def words(text):
     return Counter(re.findall(r'[a-z0-9]+', plain))
 
 
+def check_paper(page, entry, paper):
+    # Check the printed result, including the final row, not just the CSS declaration.
+    pix = page.get_pixmap()
+    w, h = pix.width, pix.height
+    edge = [(x, 0) for x in range(w)]
+    if entry['id'] != 'cover':  # The path runs off the bottom and sides of the cover.
+        edge.extend((x, h - 1) for x in range(w))
+        edge.extend((x, y) for y in range(h) for x in (0, w - 1))
+    if entry['paperArt']:
+        # The top two corners of these illustrations contain unpainted paper.
+        images = page.get_image_info()
+        assert images, entry['id']
+        x0, y0, x1, _ = map(round, images[0]['bbox'])
+        edge.extend([(x0 + 3, y0 + 3), (x1 - 4, y0 + 3)])
+    for x, y in edge:
+        color = pix.pixel(x, y)
+        assert color == paper, (entry['id'], x, y, color, paper)
+
+
 def check_pdf(tab):
     tab.set_viewport_size({"width": 1440, "height": 900})
     tab.emulate_media(media='print')
     settle(tab)
     assert not (problems := tab.evaluate(MEASURE)), problems
+    paper = tab.evaluate("getComputedStyle(document.body).getPropertyValue('--paper').trim()")
+    rgb = tuple(bytes.fromhex(paper.removeprefix('#')))
     expected = tab.locator('.leaf').evaluate_all(r"""els => els.map(el => ({
+        paperArt: !!el.querySelector('img[src$=".jpg"]'),
         text: el.innerText, label: el.getAttribute('aria-label').replace(/^\d+\. /, ''),
         id: el.id, links: [...el.querySelectorAll('a')].map(a => a.hash.slice(1))
     }))""")
@@ -79,6 +111,7 @@ def check_pdf(tab):
     bookmarks = []
     for i, (page, exp) in enumerate(zip(pdf, expected)):
         assert page.rect.width == page.rect.height == 612
+        check_paper(page, exp, rgb)
         missing = words(exp['text']) - words(page.get_text(flags=pymupdf.TEXT_INHIBIT_SPACES))
         assert not missing, (exp['id'], 'missing text', missing)
         dest = {link.get('page') for link in page.get_links()}
@@ -92,7 +125,7 @@ def check_pdf(tab):
         with pymupdf.open(sys.argv[1]) as saved:
             assert len(saved) == len(saved.get_toc()) == 40
             assert all(0 <= link['page'] < 40 for p in saved for link in p.get_links())
-    print('PDF passed. All 40 pages, text, page sizes and destinations checked.')
+    print('PDF passed. All 40 pages, paper colors, text, page sizes and destinations checked.')
 
 
 def main():

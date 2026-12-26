@@ -6,7 +6,7 @@ density: roomy
 img: assets/illustrations/ready.jpg
 alt: Bunny waits while Kitty thinks it over.
 art: side
-width: 29
+width: 41
 ---
 
 **The fear**
@@ -25,10 +25,8 @@ Tell your grown-up what you’re thinking. You can try something smaller. You ca
 
 You can also say, “I’m ready. Will you stand where I can see you?”
 
-~~ Fear is not weakness. Ignoring fear is not bravery.
-
 And if you get all the way out there and change your mind?
 
-You’re allowed.
+~~ You’re allowed.
 
 > Grown-ups, try “That looked rough. How are you feeling?” Give them time to answer. Skip “You’re fine” and “Get back on.” Sometimes the best thing you can do is pull up a piece of grass.

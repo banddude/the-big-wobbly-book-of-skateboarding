@@ -6,13 +6,12 @@ type: poem
 img: assets/illustrations/together.jpg
 alt: Squirrel and Bunny roll past the grass where they sat after the fall.
 art: center
-width: 37
+width: 44
 ---
 
 *A board beneath your feet, my dear,*
 *the whole wide world ahead.*
-*Some days you’ll fly.*
-*Some days you’ll fall.*
+*Some days you’ll fly. Some days you’ll fall.*
 *Some days you’ll coast instead.*
 
 *One push. A wobble. One more push.*

@@ -5,7 +5,7 @@ id: stand
 img: assets/illustrations/steady.jpg
 alt: Kitty tries standing on the grass. Bunny gives her a thumbs-up.
 art: side
-width: 36
+width: 44
 density: compact
 ---
 

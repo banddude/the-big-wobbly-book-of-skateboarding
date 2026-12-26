@@ -5,8 +5,7 @@ id: rules
 img: assets/illustrations/jay.jpg
 alt: Jay calls out a warning as a loose board rolls away.
 art: side
-width: 30
-density: compact
+width: 34
 ---
 
 **Six unwritten rules**
