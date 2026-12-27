@@ -28,7 +28,7 @@ LABELS = {
 def check_vectors(tab):
     paths = tab.locator('.leaf img').evaluate_all(
         "images => images.map(img => img.getAttribute('src').split('?')[0])")
-    assert len(paths) == len(set(paths)) == 38
+    assert len(paths) == len(set(paths)) == 53
     for path in paths:
         asset = ROOT / path
         assert asset.suffix == '.svg', path
@@ -54,7 +54,7 @@ def check_vectors(tab):
     original = ROOT / 'assets/illustrations/04-turtle.png'
     assert sha256(original.read_bytes()).hexdigest() == (
         '72d1c1ebf8b55e18b675b233e03c569b177c43d962d352d301938da424beea48')
-    print('All 38 standalone SVGs and both sets of lettering and arrows passed.')
+    print('All 53 standalone SVGs and both sets of lettering and arrows passed.')
 
 
 VIEWPORTS = [(320, 640), (360, 800), (375, 812), (390, 844), (430, 932),
@@ -152,9 +152,13 @@ def check_pdf(tab):
     }})""")
     data = tab.pdf(prefer_css_page_size=True, print_background=True, tagged=True)
     pdf = pymupdf.open(stream=data, filetype='pdf')
-    assert len(pdf) == len(expected) == 42
+    assert len(pdf) == len(expected) == 56
     ids = [x['id'] for x in expected]
     assert ids[7:9] == list(CHARTS)
+    for left, right in [('anatomy','truck'), ('listen','first'), ('fear','sit'),
+                        ('again','nice'), ('end','more'), ('belong','home'), ('parents','look')]:
+        pos = ids.index(left)
+        assert pos % 2 == 1 and ids[pos+1] == right, (left, right)
     bookmarks = []
     for i, (page, exp) in enumerate(zip(pdf, expected)):
         assert page.rect.width == page.rect.height == 612
@@ -190,11 +194,11 @@ def check_pdf(tab):
     if len(sys.argv) == 2:
         pdf.save(sys.argv[1], garbage=3, deflate=True)
         with pymupdf.open(sys.argv[1]) as saved:
-            assert len(saved) == len(saved.get_toc()) == 42
+            assert len(saved) == len(saved.get_toc()) == 56
             assert all(saved.xref_get_key(i, 'Subtype')[1] != '/Image'
                        for i in range(1, saved.xref_length()))
             assert all(0 <= link['page'] < len(saved) for p in saved for link in p.get_links())
-    print('PDF passed. All 42 pages, vector art, paper colors, text, sizes and destinations checked.')
+    print('PDF passed. All 56 pages, vector art, paper colors, text, sizes and destinations checked.')
 
 
 def main():
@@ -216,9 +220,9 @@ def main():
                     errors.append((mode or 'reader', width, problems))
             if mode:
                 assert tab.locator('.spine').count() == 1
-        assert tab.locator('.leaf').count() == 42
+        assert tab.locator('.leaf').count() == 56
         check_vectors(tab)
-        assert tab.locator('.poem').count() == 5
+        assert tab.locator('.poem').count() == 6
         assert tab.locator('.stanza span').count() == sum(
             len(re.findall(r'^\*[^*]+\*$', f.read_text(), re.M))
             for f in (ROOT / 'content').glob('*.md') if 'type: poem' in f.read_text())
@@ -233,9 +237,20 @@ def main():
             tab.locator(f'.contents a[href="#{key}"]').click()
             tab.locator(f'#{key} button').click()
             zoom = tab.locator('#detail img')
+            zoom.wait_for(state='visible')
             assert zoom.is_visible() and name in zoom.get_attribute('src')
             assert zoom.bounding_box()['width'] > tab.locator(f'#{key} img').bounding_box()['width']
             tab.locator('#detail button').click()
+            assert not zoom.is_visible()
+        for key in ('stance', 'exit', 'feet', 'stop', 'rules'):
+            button = tab.locator(f'#{key} img[role="button"]')
+            button.focus()
+            button.press('Enter')
+            zoom = tab.locator('#detail img')
+            zoom.wait_for(state='visible')
+            assert zoom.is_visible() and zoom.get_attribute('src') == button.get_attribute('src')
+            assert zoom.bounding_box()['width'] > button.bounding_box()['width']
+            tab.keyboard.press('Escape')
             assert not zoom.is_visible()
         for target in ('urgent', 'contents', 'practice', 'cover'):
             tab.locator(f'.shortcuts a[href="#{target}"]').click()

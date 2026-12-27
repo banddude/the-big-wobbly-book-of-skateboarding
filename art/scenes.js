@@ -12,11 +12,21 @@ function ground(x,y,figure,s=1){
   return at(x,y,shadow(0,0,66,8)+figure,0,s);
 }
 function cover(){
-  return group('crew-in-motion',
+  const {tree}=require('./ending');
+  const sky=e(278,-229,76,76,u('en-sun'))+
+    f('M-526-86C-402-183-341-114-261-135C-151-152-130-200 4-171C122-159 116-137 194-145Q372-208 527-104L507-39L-469-20Z','#e4ced2')+
+    f('M-525-80C-357-98-358-179-176-120Q14-60 181-126Q400-176 533-72L451 22H-424Z',u('en-day'))+
+    at(-166,-247,f('M-93 4C-101-5-83-28-50-18Q-21-65 20-27Q47-34 64-13Q111-17 91 3Q36 16-93 4',u('en-cloud'))) +
+    tree(496,-71,1.27)+tree(-311,-59,1.02)+tree(-517,-43,.74)+tree(93,-104,.67,false);
+  const ground=field(0,-9,557,97)+
+    f('M-548-31C-335 5-141-66 119-40Q354-27 521-64C612-14 478 53 295 60Q104 51-29 62C-112 73-565 102-548-31',u('en-path'))+
+    l('M-359 65L-285 62M-112 21Q-58 17-35 19M165 50L251 42M423 30l55-8','#fff9eb',6)+
+    blades(-279,65,1.3)+blades(381,57,1.1)+blades(149,65,1.31);
+  return group('crew-in-motion',sky+ground+
     skate(13,-15,riding('S','ride'),.89,-4)+at(-5,-239,birds('jay-fly'),-7,.78)+
     skate(199,0,turtle('ride'),.96)+skate(403,-20,birds('ride'),1,-3)+
     skate(-193,2,riding('K'),.99,2)+skate(-422,13,riding('B'),1.19,3)+
-    speed(546,-38,.73));
+    speed(542,-48,.73)+daisy(-245,78,1.2,-14)+daisy(291,64,1.3,12));
 }
 function crew(){
   const lineup=[birds('stand'),standing('K'),standing('B'),turtle('stand'),standing('S'),birds('jay-stand')];
@@ -76,7 +86,12 @@ function sunset(){
     blades(-192,16,.76)+blades(102,21,.7)+blades(309,9,.71)+
     daisy(-339,-16,.86,-12)+daisy(355,-15,.82,11)+daisy(-188,31,1.1,7)+daisy(169,29,1.12,-4);
 }
+const {first,steps,feet}=require('./lesson');
+const {turn,shout,search,ant}=require('./triumph');
+const {distance,home}=require('./ending');
+const {flap,check,race,lines,again,book,daisies,sketch}=require('./vignettes');
 const scenes={
+  first,steps,feet,turn,shout,search,distance,home,flap,check,race,lines,kitty:again,book,daisies,sketch,
   cover,
   rest:()=>blades(-104,26,.71)+blades(104,32,.78)+skate(0,0,sit('B','rest')),
   pebble:()=>ground(-89,0,birds('pebble'))+skate(64,-25,'',.9,-5)+blades(-167,0,.6)+blades(149,5,.51),
@@ -89,7 +104,7 @@ const scenes={
   turtle:()=>grass()+at(-93,0,riding('B','low'))+at(94,-1,turtle('crouch')),
   turnip:()=>turtle('peek'),
   duck:()=>grass()+at(-88,1,standing('B','laugh'),0,.95)+marks(-2,-146,35,.74)+
-    at(80,1,birds('low'))+marks(154,-121,43,.8),
+    at(80,1,birds('low'))+marks(154,-121,43,.8)+at(-9,6,ant(),0,-.55,.55),
   push:()=>speed(-121,-16,.56)+skate(0,0,riding('B','push')),
   carve,
   paw:()=>field(-25,4,183,21)+blades(-181,6,.68)+blades(123,5,.71)+blades(-46,17,.54)+
@@ -101,9 +116,6 @@ const scenes={
   jay:()=>shadow(-130,21,59)+at(-130,-25,birds('jay-call'))+marks(-30,-131,71,1.12,'#b28a9d')+
     speed(11,-13,.97)+skate(126,-12,'',1,-8)+blades(-211,27,.7)+blades(221,37,.72),
   shirts:()=>ground(0,0,birds('shirts'))+blades(91,-3,.71)+blades(-90,2,.6),
-  kitty:()=>l('M-233 2Q-222 31-156 42M-221 1Q-204 28-154 36','#ceb4be',2.3)+
-    skate(-92,0,riding('K','carve'),1,5)+field(108,-2,87,15)+blades(188,-3,.94)+
-    at(108,-4,standing('B','cheer'),0,.83)+marks(40,-83,-53,.65),
   coast:()=>speed(-99,-33,.78)+skate(0,0,riding('B','coast')),
   together:()=>field(-115,9,184,23)+blades(-32,14,.86)+daisy(-267,13,1.12,-7)+daisy(-229,18,.83,8)+
     skate(-113,-27,riding('B','together'),.9,3)+skate(101,0,riding('S','together')),

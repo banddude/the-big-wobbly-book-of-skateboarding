@@ -65,9 +65,9 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .center {margin:.75em auto}
 /* The illustration on each of the opening pages has its own unlettered area. */
 .full {position:absolute;object-fit:contain;z-index:-1}
-.cover .full {width:94%;left:3%;bottom:5%;height:40%}
+.cover .full {width:98%;left:1%;bottom:4%;height:43%}
 .cover,.dedication {isolation:isolate; min-height:100cqi; text-align:center; padding:0}
-.title {margin:3.6cqi auto 0; font-family:var(--serif)}
+.title {margin:4.6cqi auto 0; font-family:var(--serif)}
 .title h1 {font-size:8.95cqi;line-height:1; letter-spacing:-.048em}
 .title span {display:block}
 .title span:nth-child(odd) {font:italic bold 4.35cqi/1.06 var(--serif); letter-spacing:-.015em; color:var(--clay)}
@@ -97,7 +97,8 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .chart p {font:italic max(1rem,2.92cqi)/1.3 var(--serif);color:var(--plum);text-wrap:balance;max-width:94%}
 .chart button {background:none;width:100%;padding:0;border:0;cursor:zoom-in;display:block}
 .chart .art {margin:1.6cqi auto}
-.chart button:focus-visible {outline:2px solid var(--pine);outline-offset:4px}
+.art[role="button"] {cursor:zoom-in}
+.art[role="button"]:focus-visible,.chart button:focus-visible {outline:2px solid var(--pine);outline-offset:4px}
 #detail {background:var(--paper);color:var(--ink);border:0;padding:0;max-width:96vw;max-height:94dvh}
 #detail::backdrop {background:#33262cdf}
 #detail form {display:flex;align-items:center;justify-content:space-between;padding:.55rem 1rem;gap:1rem}
@@ -114,23 +115,23 @@ body:has(#detail[open]) {overflow:hidden}
 #helmet-poem .pg {font-size:3.85cqi; padding:6.8cqi 4cqi 7cqi}
 #helmet-poem .stanza {margin-bottom:.67em}
 #helmet-poem .art {margin-top:.68em}
-#step .pg,#kitty .pg {--space:.56em}
-#protect .pg {--space:.66em;line-height:1.42}
+#step .pg {--space:.56em}
+#protect .pg {--space:.46em}
 #protect .pull {font-size:2.6em; color:var(--clay)}
-#belong .pg {font-size:3.19cqi;line-height:1.21}
+#belong .pg {font-size:4.16cqi;line-height:1.34}
 .finish {margin:1em 0 0}
 #sit .stanza:first-child span:nth-child(-n+2) {font-weight:bold}
 #sit .stanza:first-child span:first-child {font-size:1.3em}
-#nice .pg,#end .pg {font-size:max(1.1rem,3.42cqi)}
+#nice .pg {font-size:max(1.1rem,3.42cqi)}
 #nice .pg {text-align:center}
 #nice .pull {font:bold 8.4cqi/1 var(--serif); transform:rotate(-4deg); color:var(--clay);margin:.28em auto}
 #urgent h3,#care h3 {font-size:1.21em; color:#922e23}
-#log h3 {margin:.85em 0 0; padding-bottom:1.23em; border-bottom:1px solid #a59676;font-size:1em}
-#log .sketch {clear:both; height:22cqi; border:2px dashed #a59676; border-radius:2cqi}
-#log .pull {font-size:1em}
-#gear .pull {text-align:left; margin:.28em 0}
-#gear .art {margin:0 0 .42em .85em}
-#end .pull {clear:both}
+#log h3 {clear:both;margin:.92em 0 0; padding-bottom:1.58em; border-bottom:1px solid #a59676;font-size:1em}
+#sketch .sketch {height:51cqi; margin:1em 0; border:2px dashed #b09d78; border-radius:2cqi}
+#log .pull {font-size:1.05em; margin-top:1.3em}
+#gear .pull {font-size:1.66em; margin:.15em 0}
+#gear .art {margin:.4em auto}
+
 .jacket .pg {font-size:3cqi}
 .jacket h2 {font-size:5.3cqi}
 .jacket .spread {grid-template-columns:1fr 3.7% 1fr}
@@ -141,11 +142,47 @@ body:has(#detail[open]) {overflow:hidden}
 #urgent h2,#care h2 {font-size:max(1.64rem,4.9cqi)}
 #board .art {margin:.32em auto}
 #hard .pg,#fear .pg {font-size:max(1rem,2.82cqi);--space:.4em}
-#kitty .pg {font-size:max(1rem,2.82cqi)}
+#kitty .pg {font-size:max(1rem,2.69cqi); --space:.39em}
 #nice .art {margin:.42em auto}
 #belong .art {margin:.8em auto 0}
 #belong .stanza {margin-bottom:.57em}
 #practice h2,#games h2,#ollie h2 {font-size:max(1.65rem,4.92cqi)}
+
+/* Leave pauses for the reader, including the beats paired across a spread. */
+.moment {justify-content:center; text-align:center; font-size:max(1rem,3.03cqi)}
+.moment .pull {font-size:1.45em}
+#listen .pull {font:bold italic 6.1cqi/1.02 var(--serif);letter-spacing:.06em; margin:.22em 0; transform:rotate(-4deg)}
+#listen .art {margin:.62em auto}
+#first .pull {font:bold 6.65cqi/1.1 var(--serif);letter-spacing:-.045em;color:var(--pine);margin:0 0 .22em}
+#first .art {margin:.28em auto .6em}
+#first p:last-child {font:bold italic max(1.3rem,4.08cqi)/1.2 var(--serif);color:var(--plum)}
+#again .pg {font-size:max(1rem,3.22cqi)}
+#again p:nth-last-child(2) {color:var(--plum);font-weight:700}
+#race .pull {margin-bottom:0}
+#more .pg {font-size:max(1rem,2.87cqi)}
+#more .pull {font-size:1.47em; margin-bottom:0}
+#home .art {margin:0 auto .78em}
+#home .pg {font-size:4.05cqi; padding-inline:4cqi}
+#home .stanza span:last-child {margin-top:.3em}
+#home .finish {margin-top:1.45em}
+#duck .pg {font-size:3.88cqi;line-height:1.29}
+#duck .art {margin-top:.6em}
+#warning .pull {font:bold 9cqi/1 var(--serif);color:var(--clay);transform:rotate(-4deg);margin:.26em auto}
+#warning .art {margin:1em auto .52em}
+#warning .copy>p:not(.pull) {text-align:center}
+#warning h3 {margin-bottom:.8em}
+#feet .art {margin:1.19em 0}
+#feet strong {font-family:var(--serif); color:var(--pine)}
+#feet .copy>p:nth-of-type(n+2) {margin-bottom:.84em}
+#exit .pg,#turtle .pg,#stance .pg,#stand .pg,#fall .pg,#stop .pg,#turn .pg,#rules .pg,#parents .pg,#practice .pg,#park .pg,#games .pg {font-size:max(1rem,2.66cqi);--space:.42em; line-height:1.32}
+#begin .pg,#flap .pg,#pads .pg,#check .pg,#push .pg,#tricks .pg {--space:.45em}
+#check .art,#protect .art,#fall .art,#exit .art,#turtle .art,#stand .art,#tricks .art,#games .art {margin:.5em auto}
+#check .art,#flap .art,#duck .art {max-width:100%}
+#check .pull {margin:.35em auto}
+#begin .pg {--space:.59em}
+.contents a[href="#stop"] {padding-left:1.58em;color:var(--plum);font:italic 1em/1.35 var(--serif)}
+.contents a[href="#stop"] strong {font:700 1.045em var(--sans)}
+
 @media screen {
   #stance .art.center {width:clamp(var(--size),392px,100%)}
 }
@@ -162,7 +199,7 @@ body:has(#detail[open]) {overflow:hidden}
   .cover,.dedication {padding:0}
   .poem {padding:8cqi 3cqi 10cqi; font-size:max(4.05cqi, .95rem)}
   #belong .pg {font-size:clamp(3.6cqi,.94rem,4.88cqi)}
-  #duck .pg,#look .pg {font-size:clamp(4.05cqi,.95rem,4.88cqi)}
+  #duck .pg,#look .pg,#home .pg {font-size:clamp(4.05cqi,.95rem,4.5cqi)}
   #helmet-poem .pg {font-size:clamp(3.85cqi,.93rem,4.22cqi);padding-bottom:11cqi}
   body:not(.jacket) .title p {font-size:max(3.07cqi,11.5px)}
   body:not(.jacket) .title strong {font-size:max(3.45cqi,12.7px)}
@@ -171,7 +208,6 @@ body:has(#detail[open]) {overflow:hidden}
   body:not(.jacket) .art.center {width:min(100%,var(--size) * 1.18)}
   #board .art.center,#stance .art.center {width:100%}
   #stop .art.side {float:none; width:64%;margin:.8em auto}
-  #gear .art.side {float:none;width:82%;margin:.8em auto}
   #helmet-poem .art.center {width:48%}
   .side {width:max(var(--size),33%)}
   .contents a {padding:.5em 0}

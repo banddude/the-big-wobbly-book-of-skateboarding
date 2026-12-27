@@ -5,7 +5,7 @@ id: crew
 img: assets/illustrations/crew.svg
 alt: From left to right, Duck, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.
 art: center
-width: 87
+width: 100
 density: roomy
 ---
 

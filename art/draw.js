@@ -7,7 +7,7 @@ const scenes=require('./scenes');
 const {group,at}=require('./gear');
 const pages=require('../content/manifest.json');
 const root=path.dirname(__dirname);
-const allPaint=['gear','bunny','friends','turtle','birds','park','kit'].map(n=>require('./'+n).defs).join('\n');
+const allPaint=['gear','bunny','friends','turtle','birds','park','kit','triumph','lesson','ending','vignettes'].map(n=>require('./'+n).defs).join('\n');
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const check=process.argv.includes('--check');
 const frames=require('./frames.json');
@@ -28,7 +28,7 @@ ${colors}
 ${content}
 </svg>
 `;
-  if(fit){
+  if(fit&&(!process.env.SCENE||process.env.SCENE===name)){
     const {execFileSync}=require('node:child_process');
     const box=execFileSync('inkscape',['--pipe','--query-x','--query-y','--query-width','--query-height'],
       {encoding:'utf8',input:svg(art),stdio:['pipe','pipe','pipe']}).trim().split(/\s+/).map(Number);
@@ -58,7 +58,7 @@ for(const file of pages){
   }else fs.writeFileSync(target,source);
   drawn.add(name);
 }
-if(drawn.size!==34||drawn.size!==Object.keys(scenes).length)throw Error('Unexpected scene count');
+if(drawn.size!==49||drawn.size!==Object.keys(scenes).length)throw Error('Unexpected scene count');
 if(fit){
   const lines=Object.entries(frames).map(([name,frame])=>'  "'+name+'": '+JSON.stringify(frame));
   fs.writeFileSync(path.join(__dirname,'frames.json'),'{\n'+lines.join(',\n')+'\n}\n');

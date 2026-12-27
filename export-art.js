@@ -20,7 +20,7 @@ const figures = manifest.flatMap(file => {
 });
 
 // Keep groups of related scenes together. Each image retains its own proportions.
-const rows = [4, 4, 4, 3, 5, 4, 4, 5, 5];
+const rows = [4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4];
 if (figures.length !== rows.reduce((a, b) => a + b)) throw Error('Update the art sheet layout');
 const width = 4400, gap = 54, margin = 18;
 const layers = [];
@@ -64,7 +64,7 @@ const sheet = [
   '  width="' + width + '" height="' + height + '" viewBox="0 0 ' + width + ' ' + height +
      '" style="background-color:#fff9eb">',
   '  <title>The Big Wobbly Book of Skateboarding · Mike Shaffer</title>',
-  '  <desc>All 38 illustrations in reading order. Layer names start with the book page.</desc>',
+  '  <desc>All 53 illustrations in reading order. Layer names start with the book page.</desc>',
   '  <sodipodi:namedview id="pages" pagecolor="#fff9eb" inkscape:current-layer="art-p01">',
   '  </sodipodi:namedview>', ...layers, '</svg>', ''
 ].join('\n');

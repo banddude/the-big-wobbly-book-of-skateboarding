@@ -17,7 +17,7 @@ function inline(s) {
 }
 
 function art(page, kind = page.art) {
-  return '<img class="art ' + kind + '" src="' + escapeHTML(page.img) + '?v=9' +
+  return '<img class="art ' + kind + '" src="' + escapeHTML(page.img) + '?v=10' +
     '" alt="' + escapeHTML(page.alt) + '" style="--size:' + (Number(page.width) || 100) + '%">';
 }
 
@@ -111,18 +111,34 @@ if (jacket) {
   for (let i = 0; i < interior.length; i += 2) spread(...interior.slice(i, i + 2).map(leaf));
   spread(leaf(leaves.at(-1)));
 }
-// Zoom the original lettering without sending the reader away from the chapter.
+// Inspect the original lettering and small movement sequences in place.
 const detail = document.getElementById('detail');
-for (const button of book.querySelectorAll('.chart button')) {
-  button.addEventListener('click', () => {
-    detail.querySelector('strong').textContent = button.closest('.chart').querySelector('h2').textContent;
+for (const item of book.querySelectorAll('.chart button, #stance img, #exit img, #feet img, #stop img, #rules img')) {
+  const figure = item.matches('img') ? item : item.querySelector('img');
+  const label = item.closest('.leaf').getAttribute('aria-label').replace(/^\d+\. /, '');
+  const openDetail = () => {
+    detail.querySelector('strong').textContent = label;
     const pane = detail.querySelector('div');
-    const img = button.querySelector('img').cloneNode();
-    img.removeAttribute('class');
+    const img = document.createElement('img');
+    img.src = figure.getAttribute('src');
+    img.alt = figure.alt;
     pane.replaceChildren(img);
     detail.showModal();
     pane.scrollTo(0, 0);
-  });
+  };
+  if (item === figure) {
+    item.setAttribute('role', 'button');
+    item.setAttribute('aria-haspopup', 'dialog');
+    item.setAttribute('aria-label', 'Enlarge ' + label + '. ' + figure.alt);
+    item.tabIndex = 0;
+    item.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openDetail();
+      }
+    });
+  }
+  item.addEventListener('click', openDetail);
 }
 // Re-align a deep link after artwork and local fonts have established their final sizes.
 const initialHash = location.hash;
