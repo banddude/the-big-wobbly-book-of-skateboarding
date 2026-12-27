@@ -24,8 +24,8 @@
 <radialGradient id="sunset-cloudlit" cx="66%" cy="60%" r="71%"><stop offset="0%" stop-color="#fff7cb"/><stop offset="50%" stop-color="#fff6d2"/><stop offset="100%" stop-color="#ecd2ac"/></radialGradient>
 <radialGradient id="sunset-ground" cx="50%" cy="37%" r="83%"><stop offset="0%" stop-color="#dcbfb0"/><stop offset="50%" stop-color="#d8bdb0"/><stop offset="100%" stop-color="#c7aea8"/></radialGradient>
 <linearGradient id="sunset-sky" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#e2bfb3"/><stop offset="18%" stop-color="#ebccad"/><stop offset="43%" stop-color="#efdbac"/><stop offset="63%" stop-color="#f1d4b3"/><stop offset="90%" stop-color="#edd1bf"/><stop offset="100%" stop-color="#e6cabb"/></linearGradient>
-<linearGradient id="sunset-haze" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff9eb"/><stop offset="3%" stop-color="#fff9eb" stop-opacity=".94"/><stop offset="8%" stop-color="#fff9eb" stop-opacity=".40"/><stop offset="15%" stop-color="#fff9eb" stop-opacity="0"/><stop offset="85%" stop-color="#fff9eb" stop-opacity="0"/><stop offset="92%" stop-color="#fff9eb" stop-opacity=".40"/><stop offset="97%" stop-color="#fff9eb" stop-opacity=".94"/><stop offset="100%" stop-color="#fff9eb"/></linearGradient>
-<linearGradient id="sunset-paper" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fff9eb"/><stop offset="4%" stop-color="#fff9eb" stop-opacity=".82"/><stop offset="16%" stop-color="#fff9eb" stop-opacity="0"/><stop offset="95%" stop-color="#fff9eb" stop-opacity="0"/><stop offset="100%" stop-color="#fff9eb"/></linearGradient>
+<linearGradient id="sunset-haze" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0"><stop offset="0%" stop-color="#fff9eb"/><stop offset="3%" stop-color="#fff9eb" stop-opacity=".94"/><stop offset="8%" stop-color="#fff9eb" stop-opacity=".40"/><stop offset="15%" stop-color="#fff9eb" stop-opacity="0"/><stop offset="85%" stop-color="#fff9eb" stop-opacity="0"/><stop offset="92%" stop-color="#fff9eb" stop-opacity=".40"/><stop offset="97%" stop-color="#fff9eb" stop-opacity=".94"/><stop offset="100%" stop-color="#fff9eb"/></linearGradient>
+<linearGradient id="sunset-paper" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="455"><stop offset="0%" stop-color="#fff9eb"/><stop offset="4%" stop-color="#fff9eb" stop-opacity=".82"/><stop offset="16%" stop-color="#fff9eb" stop-opacity="0"/><stop offset="95%" stop-color="#fff9eb" stop-opacity="0"/><stop offset="100%" stop-color="#fff9eb"/></linearGradient>
 <radialGradient id="sunset-rays"><stop offset="0%" stop-color="#fffadd"/><stop offset="29%" stop-color="#fff8d6" stop-opacity=".69"/><stop offset="63%" stop-color="#fff6bc" stop-opacity=".42"/><stop offset="100%" stop-color="#fff6bc" stop-opacity="0"/></radialGradient>
 </defs><g transform="translate(15 15)">
 <g stroke-linecap="round" stroke-linejoin="round">
@@ -383,7 +383,7 @@
 </g>
 </g>
 <path d="M0 0H1000V455H0Z" fill="#f5d2b0" opacity="0.095"/>
-<path d="M0 0H1000V455H0Z" fill="url(#sunset-haze)"/>
-<path d="M0 0H1000V455H0Z" fill="url(#sunset-paper)"/>
+<path d="M-15 -15H1015V470H-15Z" fill="url(#sunset-haze)"/>
+<path d="M-15 -15H1015V470H-15Z" fill="url(#sunset-paper)"/>
 </g>
 </g></svg>
