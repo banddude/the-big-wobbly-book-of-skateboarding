@@ -10,16 +10,18 @@ width: 100
 
 **Both feet aboard**
 
-One foot’s on the board. The other one’s wondering what to do with itself.
+Walk two fingers through the pictures.
 
 ![art]
 
-**1. Point.** Your front foot points down the board as you push.
+**1. Point.** Front toes toward the nose as you push.
 
-**2. Place.** Set your back foot across the back bolts.
+**2. Place.** Put your back foot across the back bolts.
 
-**3. Pivot.** Swivel on the ball of your front foot until that shoe goes across the board, too.
+**3. Pivot.** Swivel on the ball of your front foot. Now both shoes go across the board.
 
-Keep your knees soft and your weight in the middle. Look ahead. Let the wheels do the work.
+Soft knees. Weight in the middle. Eyes ahead. Coast.
 
-> The picture shows regular stance, rolling right. Ride goofy? Your right foot goes in front and your left foot pushes.
+**4. Stop.** Front toes back toward the nose. Bend that knee. Use your [foot brake](#stop). Slower than a walk? You can step off, back foot first.
+
+> Rolling right in regular stance. Ride goofy? Your right foot leads and your left foot pushes.

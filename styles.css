@@ -80,7 +80,7 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .dedication p:nth-of-type(2n) {margin-bottom:1.2em}
 .back-cover {text-align:center; font-size:max(1rem,3.03cqi)}
 .back-cover h2 {color:var(--clay)}
-.back-cover p:last-child {font-weight:bold; font-size:.83em}
+.back-cover .pull {font-size:1.35em}
 .contents a {display:flex; align-items:baseline; gap:.43em; padding:.18em 0;text-decoration:none; font-size:1.045em}
 .contents a b {color:var(--clay); min-width:1em}
 .contents a span {text-wrap:balance}
@@ -173,9 +173,9 @@ body:has(#detail[open]) {overflow:hidden}
 #warning .art {margin:1em auto .52em}
 #warning .copy>p:not(.pull) {text-align:center}
 #warning h3 {margin-bottom:.8em}
-#feet .art {margin:1.19em 0}
+#feet .art {margin:.9em 0}
 #feet strong {font-family:var(--serif); color:var(--pine)}
-#feet .copy>p:nth-of-type(n+2) {margin-bottom:.84em}
+#feet .copy>p:nth-of-type(n+2) {margin-bottom:.68em}
 #exit .pg,#turtle .pg,#stance .pg,#stand .pg,#fall .pg,#stop .pg,#turn .pg,#rules .pg,#parents .pg,#practice .pg,#park .pg,#games .pg {font-size:max(1rem,2.66cqi);--space:.42em; line-height:1.32}
 #begin .pg,#flap .pg,#pads .pg,#check .pg,#push .pg,#tricks .pg {--space:.45em}
 #check .art,#protect .art,#fall .art,#exit .art,#turtle .art,#stand .art,#tricks .art,#games .art {margin:.5em auto}
@@ -242,27 +242,4 @@ body:has(#detail[open]) {overflow:hidden}
   .jacket .leaf {width:auto;break-before:auto}
   .jacket .pg {min-height:100cqi}
   .jacket .back-cover {padding:5.95cqi 7.2cqi 7.7cqi}
-}
-
-/* The two ways through the book use the same pictures and paper. */
-.shortcuts .mode-link {color:var(--pine);text-decoration:underline;text-underline-offset:.2em}
-.read-aloud .tale {
-  text-align:center;justify-content:center;font:400 max(1.1rem,3.82cqi)/1.25 var(--serif);
-  --space:.48em; padding:5.6cqi 6cqi;
-}
-.read-aloud .tale p {text-wrap:balance}
-.read-aloud .tale .art {margin:.57em auto}
-.read-aloud .tale .pull {font-size:1.21em;margin:.55em auto 0}
-.read-aloud .tale strong {color:var(--pine)}
-.read-aloud :is(#begin,#hard,#kitty,#race,#fear,#end) .tale {font-size:max(1rem,3.38cqi);--space:.42em}
-.read-aloud #again .tale {font-size:max(1.08rem,3.78cqi)}
-.read-aloud #first .pull {font-size:6.4cqi}
-.read-aloud :is(#home,#look,#sit,#duck,#helmet-poem) .pg {padding-top:4.6cqi;padding-bottom:4.6cqi}
-.read-aloud #nice .pull {font-size:8cqi;margin-top:.61em}
-.read-aloud #warning .pull {font-size:8cqi;margin:.23em auto}
-.read-aloud #back .tale p:last-child {font:400 max(.95rem,2.5cqi)/1.35 var(--sans);margin-top:1.6em}
-.read-aloud #back .pull {font-size:1.7em}
-@media screen and (max-width:560px) {
-  .shortcuts {gap:0 .6rem;flex-wrap:wrap}
-  .read-aloud .tale {padding-block:2rem}
 }

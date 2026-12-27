@@ -15,7 +15,7 @@ I think somebody’s moving.
 
 ![art]
 
-Remember your job?
+Two fingers on the page. Remember your job?
 
 ~~ Rrrrrrrrrrrrrrr.
 

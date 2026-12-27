@@ -12,9 +12,9 @@ width: 35
 
 ![art]
 
-Put them on this page, right by Duck’s rock.
+Put them right here, beside Duck’s very important rock.
 
-Those are your feet. The book’s your skateboard.
+Those are your feet. This book is your skateboard.
 
 Ready? Slide your fingers all the way across. I’ll do the wheels.
 
@@ -26,6 +26,6 @@ How far did you go?
 
 “Does that count?” asks Duck.
 
-Of course it counts. Now give me my turn. You do the wheels.
+Of course it counts. My turn. You do the wheels.
 
-> Grown-ups, you can read this together at any age. Under five, stick to finger rides on the page. For real rides, wait until at least five. Stay close, supervise every ride and check all the gear first. [First aid is on page 48.](#urgent)
+> Grown-ups, if your child is under five, keep the skating on the page. Wait until at least five for a real board. Check the gear first and stay close for every ride. [First aid is on page 48.](#urgent)

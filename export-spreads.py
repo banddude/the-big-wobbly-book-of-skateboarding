@@ -8,7 +8,7 @@ def arrange(source, output):
     if source.resolve() == output.resolve():
         raise ValueError('Choose a separate destination for the spreads')
     with pdf.open(source) as pages, pdf.open() as spreads:
-        assert len(pages) in (36, 56)
+        assert len(pages) == 56
         width, height = pages[0].rect.width, pages[0].rect.height
         numbers = [[0]] + [[i, i + 1] for i in range(1, len(pages) - 1, 2)] + [[len(pages) - 1]]
         positions = {}

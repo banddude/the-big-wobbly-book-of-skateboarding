@@ -1,24 +1,27 @@
 ---
-label: The parking test
+label: Turtle’s parking game
 page: 51
 id: games
 img: assets/illustrations/chalk.svg
 alt: Turtle draws a big parking space in chalk.
 art: center
-width: 91
+width: 80
 ---
 
-**WEEKS 3 AND 4**
+**WHEN YOU CAN STEER AND STOP**
 
-*The parking test*
+*Turtle’s parking game*
 
-Can you push, turn both ways and stop where you mean to? Let’s play.
+“I need a parking spot,” says Duck.
 
 ![art]
 
-Where chalk is allowed, draw a parking space. Make it enormous. Leave plenty of clear ground past it.
+Where chalk is allowed, draw a space like Turtle’s. Make it huge. Leave lots of clear ground past it.
 
-- Roll slowly toward your spot. Use your foot brake to stop inside it.
-- Draw a few dots far apart. Weave around them in big S-turns. Park again.
+- Park two fingers in the picture. Can you stop inside the lines?
+- Roll slowly toward your chalk spot. Start braking early. Use your [foot brake](#stop) to stop inside it.
+- Draw dots far apart. Weave around them in big S-turns. Park again.
 
-Did you park sideways? Excellent. Nobody said anything about straight.
+Duck draws one more spot. The size of a cracker.
+
+~~ “It’s just right for my rock.”

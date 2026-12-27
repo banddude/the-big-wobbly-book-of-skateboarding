@@ -1,5 +1,5 @@
 ---
-label: Week 9 and beyond
+label: The ollie
 page: 53
 id: ollie
 img: assets/illustrations/ollie.svg
@@ -8,22 +8,24 @@ art: side
 width: 36
 ---
 
-**WEEK 9 AND BEYOND**
+**THE OLLIE**
 
 *How does the board come with you?*
 
 ![art]
 
-When you do an **ollie**, you and the board jump together. Your hands never have to touch it.
+“Bunny, are your feet glued on?”
 
-In 1977, Alan “Ollie” Gelfand did it on a skatepark wall in Florida. Alan said it started by accident. Some skaters even took his shoes to check for suction cups.
+“No.”
 
-Suction cups.
+“Suction cups?”
 
-In 1982, Rodney Mullen took the ollie to flat ground.
+When Bunny jumps, her back foot snaps the tail against the ground. *Pop!* Up comes the nose. The tail bounces up. Her front foot slides toward the nose to level the board as she lifts her back knee.
 
-Curious? When you’re comfortable pushing, turning and stopping, ask a skate coach to teach you. An ollie can take a long time.
+That’s an **ollie**. No hands.
 
-And if you’d rather spend the whole afternoon writing one big invisible S after another, you’ve got plans.
+In 1977, Alan “Ollie” Gelfand did one on a skatepark wall in Florida. Some skaters really did check his shoes for suction cups. In 1982, Rodney Mullen took the ollie to flat ground.
 
-> Grown-ups, progress is wobbly. Some days a kid who could do it yesterday can’t do it today. Put the calendar away. Keep showing up.
+Comfortable pushing, turning and stopping? Ask a skate coach to teach you. An ollie can take a long time.
+
+Or spend the afternoon writing invisible S’s. That’s skating, too.

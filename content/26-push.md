@@ -10,14 +10,14 @@ width: 29
 
 **One little push**
 
-Gear on? Board checked? Grown-up right there? Clear path ahead? Practiced [stopping](#stop)?
+Gear on? Board checked? Grown-up right there? Clear, flat path? Practiced [both stops](#stop)?
 
-**Front foot on.** Center it over the front bolts, toes toward the nose. Bend that knee. Look where you want to go.
+**Front foot on.** Over the front bolts, toes toward the nose. Bend that knee. Look ahead.
 
 ![art]
 
-**Back foot down.** Keep your weight on your front foot. Give the ground one little push backward, like you’re on a scooter.
+**Back foot on the ground.** Keep your weight on your front foot. Push the ground backward once, like you’re on a scooter.
 
-Remember Duck’s rock? How far did your fingers go?
+“How far?” asks Duck.
 
-~~ One book is plenty.
+~~ “One book is plenty.”

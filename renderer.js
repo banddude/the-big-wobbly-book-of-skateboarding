@@ -1,23 +1,8 @@
 'use strict';
 const pages = CONTENT_DATA.manifest.map(file => CONTENT_DATA.files[file]);
 const spine = pages.find(page => page.type === 'spine');
-const params = new URLSearchParams(location.search);
-const jacket = params.has('wrap');
-const story = params.has('story') && !jacket;
-const leaves = story ? CONTENT_DATA.story.map((entry, index) => {
-  const source = pages.find(p => p.id === entry.id);
-  return { ...source, ...entry, page: String(index + 1),
-    art: source.art && 'center',
-    type: source.art && source.type !== 'poem' ? 'tale' : source.type };
-}) : pages.filter(page => page !== spine);
-
-if (story) {
-  document.body.classList.add('read-aloud');
-  document.title += ' · Read aloud';
-  document.querySelector('.shortcuts').innerHTML =
-    '<a href="#cover">Cover</a><a href="#crew">Meet the crew</a>' +
-    '<a class="mode-link" href="./index.html">Full guide</a>';
-}
+const leaves = pages.filter(page => page !== spine);
+const jacket = new URLSearchParams(location.search).has('wrap');
 
 function escapeHTML(s) {
   return s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
@@ -78,7 +63,7 @@ function compose(page) {
       return '<ul><li>' + items.join('</li><li>') + '</li></ul>';
     }
     if (/^\*\*[^*]+\*\*$/.test(block)) {
-      if (page.type === 'poem') return story ? '' : '<p class="finish">' + inline(block) + '</p>';
+      if (page.type === 'poem') return '<p class="finish">' + inline(block) + '</p>';
       const level = index === 0 && !prefix.length && !/^\*\*\d+\. /.test(block) ? 'h2' : 'h3';
       return '<' + level + '>' + inline(block.slice(2, -2)) + '</' + level + '>';
     }
@@ -97,7 +82,7 @@ function leaf(page) {
   el.className = 'leaf';
   el.id = page.id;
   el.setAttribute('aria-label', page.page + '. ' + page.label);
-  const showNumber = !story && page.page > 2 && page.type !== 'back-cover';
+  const showNumber = page.page > 2 && page.type !== 'back-cover';
   const footer = showNumber ? '<footer><a href="#contents" aria-label="Page ' +
     page.page + ', return to contents">' + page.page + '</a></footer>' : '';
   el.innerHTML = '<div class="pg ' + (page.type || '') + ' ' + (page.density || '') +

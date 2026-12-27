@@ -10,14 +10,20 @@ width: 100
 
 **4. Get off on purpose**
 
-Keep the board on the grass and have your grown-up hold it steady.
+“Show me with your fingers,” says Bunny.
+
+Keep the board on the grass. Your grown-up holds it steady.
 
 Turn your front toes toward the nose. Bend that knee. Step down *beside* the board with your back foot first. Bring your other foot along and walk forward.
 
 ![art]
 
-Step on. Step off. Can you find the bolts without peeking? Can you step off without a big hop? Try it with your other foot in front if you like.
+Which shoe turned? Which one stepped down first?
 
-Take your time. The grass has nowhere to be.
+Now try it with your feet. Step on. Step off. See if you can land as quietly as Kitty.
 
-> Grown-ups, “You look solid up there” is a good thing to say. “Want to try again?” is another. Save “Why aren’t you moving yet?” for traffic.
+“Was that quiet?” asks Duck.
+
+~~ “I heard it,” says the worm.
+
+> Grown-ups, keep holding the board until both feet are on the ground.

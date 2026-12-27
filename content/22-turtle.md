@@ -14,7 +14,7 @@ Tell your grown-up what happened and how you feel before you get up. Hit your he
 
 **The Turtle game**
 
-Soft, level grass. No rocks or holes. Gear on. Board off to the side. Your grown-up gets to call the game.
+Soft, level grass. No rocks or holes. Gear on. Board to one side. Your grown-up calls out one of these three.
 
 ![art]
 
@@ -24,6 +24,6 @@ Soft, level grass. No rocks or holes. Gear on. Board off to the side. Your grown
 
 **“Turnip!”** Don’t move. They’re trying to trick you.
 
-Now you call it. See how low a grown-up can go.
+Your turn. See how low a grown-up can go.
 
 > Grown-ups, no surprise pushes. Stop if anything hurts.

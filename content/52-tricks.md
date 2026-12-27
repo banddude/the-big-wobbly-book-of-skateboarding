@@ -8,11 +8,11 @@ art: center
 width: 97
 ---
 
-**WEEKS 5 TO 8**
+**WHEN PARKING FEELS EASY**
 
 *Pick a new trick*
 
-If the parking game feels easy, ask a skate coach to show you one of these on flat ground.
+Ask a skate coach to show you one of these on flat ground.
 
 **Kickturn.** Lift the front wheels just a little and pivot on the back ones.
 
@@ -21,5 +21,7 @@ If the parking game feels easy, ask a skate coach to show you one of these on fl
 **Switch.** Ride with your other foot in front. Go all the way back to [standing on grass](#stand) for this one.
 
 ![art]
+
+Cover the first picture. Which foot is in front now?
 
 If that feels like starting all over again, welcome to switch.

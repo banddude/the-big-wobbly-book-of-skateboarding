@@ -13,16 +13,16 @@ width: 80
 
 *Your first trip to the skatepark*
 
-The first thing I’d do at a skatepark is sit down.
+Next Saturday, Squirrel’s back on her board.
 
-I know. You even remembered your skateboard.
+“Where do I start?” asks Duck.
 
-Sit with your grown-up out of the way. Read the park rules together. Pick one skater and watch. Where do they start? Where do they turn? Where do they go next?
+“On the grass,” says Turtle’s dad.
+
+Sit with your grown-up out of the way. Read the park rules together. Pick one skater and watch. Where do they start? Where do they turn?
 
 ![art]
 
-See that lovely empty patch of concrete over there?
+“See that nice empty spot?” says Duck.
 
-Here comes that skater again.
-
-~~ That’s why we sat down.
+~~ “Wait. Where’d Squirrel go?”

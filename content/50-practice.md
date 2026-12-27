@@ -1,5 +1,5 @@
 ---
-label: The practice plan
+label: Your next ride
 page: 50
 id: practice
 toc: yes
@@ -9,27 +9,30 @@ art: side
 width: 23
 ---
 
-**APPENDIX**
+**PRACTICE**
 
-*The practice plan*
+*Your next ride*
 
 ![art]
 
-Under five? Stick to finger rides in the book. For kids ready to skate with a grown-up, take as long as you like on each step.
+Under five? Skate two fingers across the pictures.
 
 **Every time you skate**
 
-- Get your grown-up and put on your gear.
-- Check your board and find clear, flat, dry ground away from cars.
+- With a grown-up, check your [gear](#gear) and [board](#stand).
+- Find a flat, dry spot away from cars. Clear the path.
 - Warm up with a walk and [the Turtle game](#turtle).
 
-**Weeks 1 and 2 • One little push**
+**Can you get off when you mean to?**
 
-One thing a day is plenty.
+On grass, have your grown-up hold the board. [Find your stance](#stance). Try [stepping off](#exit) and the [foot brake](#stop).
 
-- On grass, [find your stance](#stance) and [practice stepping off](#exit).
-- Try balancing on your front foot with the board held still. Practice [stopping](#stop) before you roll.
-- On smooth pavement, take [one tiny push](#push). Coast straight. Step off at a walk.
-- Once you can stop, try a big, lazy [turn](#turn) each way.
+**Can you ride straight and stop?**
 
-Drink water often. Tired? You’re done. Even if your grown-up says, “Just one more?”
+On smooth pavement, try [one tiny push](#push). [Coast, then stop](#feet). Once you can stop where you want, try a big [turn](#turn) each way.
+
+**Ready for a second push?**
+
+Coasting? Turn your front toes forward. Shift your weight onto that bent leg. Push again with your back foot.
+
+Water break! Tired? Call it a day.

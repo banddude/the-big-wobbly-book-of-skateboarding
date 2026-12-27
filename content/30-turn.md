@@ -5,19 +5,23 @@ id: turn
 img: assets/illustrations/carve.svg
 alt: Bunny leans into a broad turn around a pair of cones.
 art: center
-width: 42
+width: 38
 ---
 
 **Turning**
 
-Can you stop when you want to? Good. Let’s go somewhere slightly sideways.
+“Show me the turn,” says Kitty.
 
-In an open space, roll slowly with both feet across the board. Bend your knees. **Look where you want to go.** Let your shoulders follow.
+Can you stop where you want to? Find a wide, clear space. Roll slowly, both feet across the board. Bend your knees.
+
+**Look where you want to go.** Let your shoulders follow.
 
 ![art]
 
-Remember tipping the board on the grass? Press gently toward your toes. The board curves toward the side your toes point to. Ease back to the middle. Try your heels for the other way.
+Remember the worm? Press gently through your toes to curve that way. Back to the middle. Press through your heels to turn the other way.
 
-These are **carving turns**. Make them big and lazy. Put one curve after the other. Look what you just wrote on the ground.
+Big, lazy **carving turns**. Link two. What did you draw?
 
 ~~ A great big invisible S.
+
+Skate it with two fingers. Toes. Middle. Heels. Middle.

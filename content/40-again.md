@@ -13,7 +13,11 @@ type: moment
 
 Both of them.
 
+Kitty looks up. There’s Bunny, right by the leaf.
+
 ![art]
+
+Soft knees. A little weight on her toes.
 
 There’s the crack.
 

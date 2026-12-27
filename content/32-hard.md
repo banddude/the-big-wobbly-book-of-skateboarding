@@ -16,15 +16,15 @@ density: roomy
 
 ![art]
 
-Squirrel was right in the middle of saying, “This is the most fun I’ve ever…”
+Squirrel is right in the middle of saying, “This is the most fun I’ve ever…”
 
-Then she fell.
+Then she falls.
 
-She cried while her grown-up checked her over and put a bandage on her knee.
+She cries while her grown-up checks her over and puts a bandage on her knee.
 
-“I’m done,” she said.
+“I’m done,” she says.
 
-“Okay,” said Bunny.
+“Okay,” says Bunny.
 
 “But I was having fun.”
 
@@ -32,6 +32,6 @@ She cried while her grown-up checked her over and put a bandage on her knee.
 
 ~~ “Can I be done and still have had fun?”
 
-“Yep,” said Bunny.
+“Yep,” says Bunny.
 
 > Tell your grown-up what hurts before you get up. Hit your head? You’re done for the day. Ask them to check [first aid](#urgent).

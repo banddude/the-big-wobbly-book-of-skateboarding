@@ -5,7 +5,7 @@ id: rules
 img: assets/illustrations/lines.svg
 alt: A dotted line leads from the ramp around a ledge to Squirrel. Duck and Turtle wait on the grass.
 art: center
-width: 67
+width: 65
 ---
 
 **Six unwritten rules**
@@ -14,14 +14,14 @@ width: 67
 
 **1. Don’t snake**
 
-A skater’s path is called a **line**. Cutting into someone’s line or taking their turn is called *snaking*.
-
-Can you trace this skater’s line with your finger?
+Follow the dots with your finger. From the ramp, around the box…
 
 ![art]
 
-Look both ways. Wait for your turn and a clear path. Can’t tell? Ask, “Who’s next?”
+Right through Duck’s nice empty spot.
+
+That’s Squirrel’s **line**. Cutting in or taking her turn is *snaking*. Look both ways. Wait for your turn and a clear path. Ask, “Who’s next?”
 
 **2. Give people room**
 
-Leave ramps, rails and ledges clear. That big dip like an empty swimming pool is a **bowl**. Somebody can come zooming right back up the wall. Keep yourself and your board well back from the edge.
+Keep ramps, rails and ledges clear. See a dip like a swimming pool? That’s a **bowl**. Skaters zoom up the walls. Stay well back from the edge.

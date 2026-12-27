@@ -13,18 +13,20 @@ width: 92
 
 *Before you roll*
 
-The first board we’re going to use is absolutely free.
+“Where’s my skateboard?” asks Kitty.
 
-It’s an *imaginary* skateboard. (I heard that sigh.)
+“You’re on it,” says Bunny.
 
-Pick a spot across the room. Stand sideways, left foot closer to that spot. Soften your knees. Look where you’re going.
+Kitty looks down. “Oh. An invisible one.”
 
-Now try with your right foot closer to the same spot.
+Pick a spot across the room. Stand sideways, left foot closer to that spot. Bend your knees. Look where you want to go.
+
+Now try your right foot in front. Which feels better?
 
 ![art]
 
-The way you stand is your **stance**. Left foot in front is *regular*. Right foot in front is *goofy*.
+That’s your **stance**. Left foot in front is *regular*. Right foot in front is *goofy*.
 
-You can be plenty goofy with your left foot in front. I’ve seen it done.
+“Can I be goofy with my left foot in front?”
 
-Can’t decide? Try both ways again. A pair of fingers works, too.
+“We’ve seen you do it, Duck.”

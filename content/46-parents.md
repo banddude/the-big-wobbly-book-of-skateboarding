@@ -17,7 +17,9 @@ I did too.
 
 ![art]
 
-You’re watching the wheels. You’re watching the crack. You’re doing quite a bit of steering with your own shoulders.
+Watch Turtle’s dad. He’s taking the turn, too.
+
+With his shoulders.
 
 Under five, let them skate their fingers across the book. When they’re old enough and ready to ride, check the gear and the ground. Stay close and clear of their path.
 

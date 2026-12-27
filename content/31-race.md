@@ -11,16 +11,16 @@ type: moment
 
 **The race**
 
-Today, for the first time in his life, Turtle passed somebody.
+Turtle, who called last, just passed somebody.
 
 ![art]
 
-At the finish line he waited for Snail.
+At the finish line he waits for Snail.
 
-And waited.
+And waits.
 
-Then he took an enormous breath.
+He takes an enormous breath.
 
-“What are you doing?” asked Duck.
+“What are you doing?” asks Duck.
 
 ~~ “Saving her a hooray.”

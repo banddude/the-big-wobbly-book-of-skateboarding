@@ -13,15 +13,15 @@ width: 46
 
 *How to fall*
 
-Soft grass. Gear on. Board to one side. Guess what we’re practicing.
+“How close can you get to the grass without sitting on it?” asks Turtle.
 
-(I put a hint at the top of the page.)
+Soft grass. Gear on. Board to one side. Try it.
 
 ![art]
 
 **1. Get low**
 
-Bend your knees and sink down over your feet. You might get your balance back. And if you don’t, the ground has a much shorter trip to make.
+Bend your knees and sink down over your feet. You might get your balance back. If you don’t, it’s a much shorter trip to the ground.
 
 **2. Keep your elbows soft**
 

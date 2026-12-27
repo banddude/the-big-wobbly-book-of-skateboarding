@@ -14,10 +14,14 @@ density: roomy
 
 One book? One Kitty? One Kitty and a bit?
 
-Baby Skate Bunny and her friends have some measuring to do. Duck brought a rock. You bring two fingers.
+Bunny’s teaching the whole crew to skateboard. Bring two fingers. You’re in charge of the wheels.
 
 ![art]
 
-~~ And we’ll need somebody to do the wheels.
+“Now what?” asks Duck.
 
-A read-aloud for all ages, with a skate guide for kids who are ready to ride.
+“Turn it over,” says Bunny.
+
+“The skateboard?”
+
+~~ “The book.”

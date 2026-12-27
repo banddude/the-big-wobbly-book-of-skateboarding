@@ -13,13 +13,13 @@ width: 80
 
 *The skateboard*
 
-“Class, what’s a skateboard?”
+“Class,” says Bunny, “what’s a skateboard?”
 
-“A piece of wood with four wheels,” said Kitty.
+“A piece of wood with four wheels,” says Kitty.
 
-“That goes very fast,” said Squirrel.
+“That goes very fast,” says Squirrel.
 
-“That goes very fast *without you*,” said Duck.
+“That goes very fast *without you*,” says Duck.
 
 ![art]
 

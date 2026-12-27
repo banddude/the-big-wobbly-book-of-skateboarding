@@ -11,17 +11,19 @@ density: roomy
 
 **Roll call**
 
+“I call first!” says **Squirrel**.
+
+“I call last!” says **Turtle**.
+
+“You can’t call last,” says **Duck**.
+
+“I just did.”
+
 ![art]
 
-**Duck** brought a very important rock.
+**Kitty** wants to get all the way around one turn with both feet on the board.
 
-**Kitty** is working on one particular turn.
-
-**Baby Skate Bunny** can spot a wobble from across the park.
-
-**Turtle** would like to go a little faster. A *little*.
-
-**Squirrel** called first before anybody asked.
+**Baby Skate Bunny** is teaching the class.
 
 **Jay** has an excellent outside voice.
 

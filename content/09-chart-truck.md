@@ -14,4 +14,4 @@ width: 73
 
 ![art]
 
-*Those two pink cushions are bushings. When you lean, they squish a little so the truck can turn.*
+*Can you find both pink cushions? They’re called bushings. When you lean, they squish so the truck can turn.*
