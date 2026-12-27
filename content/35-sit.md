@@ -4,9 +4,9 @@ page: 35
 id: sit
 type: poem
 img: assets/illustrations/sit.svg
-alt: Bunny puts an arm around Squirrel on a patch of grass dotted with two white daisies.
+alt: Squirrel touches the bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.
 art: center
-width: 80
+width: 66
 ---
 
 *You fell.*

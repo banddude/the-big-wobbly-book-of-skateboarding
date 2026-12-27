@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/stance.svg
 alt: Both boards roll to the right. Regular has the left foot in front. Goofy has the right foot in front.
 art: center
-width: 82
+width: 92
 ---
 
 **CHAPTER 3**

@@ -5,7 +5,7 @@ id: stop
 img: assets/illustrations/brake.svg
 alt: Foot brake, regular stance. With the board moving to the right, the left foot stays on the board and the right sole brushes the ground beside it. Reverse feet for goofy.
 art: center
-width: 39
+width: 37
 toc: yes
 ---
 

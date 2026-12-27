@@ -4,9 +4,9 @@ page: 47
 id: look
 type: poem
 img: assets/illustrations/smile.svg
-alt: Bunny stops beside her board and looks right at you with a huge grin.
+alt: Bunny looks back at you with a wide grin and both arms out.
 art: center
-width: 55
+width: 40
 ---
 
 *They push. You hold your breath. They roll*

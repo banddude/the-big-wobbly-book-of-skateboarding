@@ -4,9 +4,9 @@ page: 36
 id: park
 toc: yes
 img: assets/illustrations/watch.svg
-alt: Bunny and Duck watch Squirrel from a bench.
+alt: Duck and a grown-up Turtle watch Squirrel from the grass well away from the ramp.
 art: center
-width: 68
+width: 80
 ---
 
 **CHAPTER 7**

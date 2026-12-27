@@ -5,7 +5,7 @@ id: listen
 img: assets/illustrations/coast.svg
 alt: Bunny coasts to the right, both feet planted, with a little smile.
 art: center
-width: 43
+width: 34
 type: moment
 ---
 

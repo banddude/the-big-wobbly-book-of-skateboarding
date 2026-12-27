@@ -3,9 +3,9 @@ label: Shoes and pockets
 page: 13
 id: pads
 img: assets/illustrations/shoes.svg
-alt: Flat skate shoes, pads and a water bottle.
+alt: Closed skate shoes, knee pads, a bottle of water and Duck’s striped rock.
 art: center
-width: 75
+width: 69
 ---
 
 **Shoes and pockets**

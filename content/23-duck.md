@@ -4,9 +4,9 @@ page: 23
 id: duck
 type: poem
 img: assets/illustrations/duck.svg
-alt: Duck crouches so low his belly touches the grass. Bunny giggles.
+alt: Duck gets so low that an ant has to stop and wait.
 art: center
-width: 54
+width: 78
 ---
 
 *If you should fall (and you will fall),*

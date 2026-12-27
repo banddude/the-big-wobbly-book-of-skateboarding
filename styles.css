@@ -180,6 +180,11 @@ body:has(#detail[open]) {overflow:hidden}
 #check .art,#flap .art,#duck .art {max-width:100%}
 #check .pull {margin:.35em auto}
 #begin .pg {--space:.59em}
+#exit .art {margin:1.34em auto}
+#tricks .art {margin:1.45em auto}
+#tricks .pg {font-size:max(1rem,2.94cqi); --space:.66em}
+#again .art {margin:1.36em auto}
+#crew .pg {--space:.64em}
 .contents a[href="#stop"] {padding-left:1.58em;color:var(--plum);font:italic 1em/1.35 var(--serif)}
 .contents a[href="#stop"] strong {font:700 1.045em var(--sans)}
 

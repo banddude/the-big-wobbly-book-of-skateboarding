@@ -5,7 +5,7 @@ id: tricks
 img: assets/illustrations/switch.svg
 alt: The boards travel to the right. The first rider leads with the left foot. The second leads with the right.
 art: center
-width: 84
+width: 97
 ---
 
 **WEEKS 5 TO 8**

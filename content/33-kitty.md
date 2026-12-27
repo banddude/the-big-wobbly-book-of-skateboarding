@@ -3,9 +3,9 @@ label: One whole Kitty
 page: 33
 id: kitty
 img: assets/illustrations/measure.svg
-alt: Kitty stretches from whiskers to tail to see how far she’s gone.
+alt: Kitty stretches out on the grass, her tail at the crack and her whiskers reaching for the leaf.
 art: center
-width: 70
+width: 67
 density: roomy
 ---
 

@@ -75,7 +75,7 @@ const CONTENT_DATA = {
       "id": "dedication",
       "type": "dedication",
       "img": "assets/illustrations/rest.svg",
-      "alt": "Bunny rests on her skateboard with her eyes closed.",
+      "alt": "Bunny sits quietly on her skateboard with her eyes closed.",
       "body": "*For everyone who ever fell down*\n\n*and got back up.*\n\n*And for everyone who fell down*\n\n*and sat there for a while.*\n\n*That’s okay too.*"
     },
     "03-begin.md": {
@@ -83,9 +83,9 @@ const CONTENT_DATA = {
       "page": "3",
       "id": "begin",
       "img": "assets/illustrations/pebble.svg",
-      "alt": "Duck eyes a small rock suspiciously.",
+      "alt": "Duck studies a striped rock in the grass beside a skateboard.",
       "art": "side",
-      "width": "34",
+      "width": "37",
       "body": "**A note before we begin**\n\n![art]\n\nEver looked at a skateboard and thought, *How hard can it be?*\n\nVery.\n\nHow far do you have to go before you can say, “I rode a skateboard”?\n\nAcross the park? All the way down the path? From here to that funny little rock over there?\n\nWhat if you only went the length of this book?\n\n~~ That counts.\n\nRead this with a grown-up. A parent, a cool aunt, a slightly nervous grandfather. Somebody who can come outside and see it happen.\n\nEspecially that first little bit. It goes by awfully fast.\n\n> Grown-ups, wait until age five to start. For ages five through ten, stay close and watch every ride. Gear on, even on grass. [First aid is on page 48.](#urgent)"
     },
     "04-contents.md": {
@@ -100,7 +100,7 @@ const CONTENT_DATA = {
       "page": "5",
       "id": "crew",
       "img": "assets/illustrations/crew.svg",
-      "alt": "From left to right, Duck, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.",
+      "alt": "From left to right, Duck with his rock, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.",
       "art": "center",
       "width": "100",
       "density": "roomy",
@@ -114,7 +114,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/classroom.svg",
       "alt": "Bunny and Squirrel teach the class about the parts of a skateboard.",
       "art": "center",
-      "width": "87",
+      "width": "80",
       "body": "**CHAPTER 1**\n\n*The skateboard*\n\n“Class, what’s a skateboard?”\n\n“A piece of wood with four wheels,” said Kitty.\n\n“That goes very fast,” said Squirrel.\n\n“That goes very fast *without you*,” said Duck.\n\n![art]\n\nDuck has been practicing.\n\n> Grown-ups, a *complete* comes assembled. Ask a skate shop to help find the right width and check that your child can turn the board."
     },
     "07-parts.md": {
@@ -159,7 +159,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/gear.svg",
       "alt": "Kitty has an elbow pad on her head and her lilac helmet on the tip of her tail. Bunny holds another pad.",
       "art": "center",
-      "width": "64",
+      "width": "77",
       "body": "**CHAPTER 2**\n\n*Safety gear*\n\n“Can I just go ride?”\n\nAs soon as we get that helmet off Kitty’s tail and onto her head.\n\n![art]\n\nYes, Kitty. It’s a very nice tail.\n\nTony Hawk wore a helmet when he did his famous 900. That’s two and a half turns in the air.\n\nHow many turns do you have to do before you need a helmet?\n\n~~ Zero."
     },
     "11-helmet.md": {
@@ -179,7 +179,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/flap.svg",
       "alt": "Squirrel flaps both padded elbows as Jay shows her what a pair of wings can do.",
       "art": "center",
-      "width": "85",
+      "width": "78",
       "body": "**Knee pads and elbow pads**\n\nYour elbows are pointy and would like to be protected, please.\n\nCenter each pad over the part that bends. Fasten the straps. Bend your knees. Flap your elbows like a chicken.\n\n![art]\n\nAre the pads still in place? Can you bend everything without a pinch? Good.\n\nYou may stop being a chicken now.\n\nJay, you can stop too.\n\n~~ “This is how I get home.”"
     },
     "13-pads.md": {
@@ -187,9 +187,9 @@ const CONTENT_DATA = {
       "page": "13",
       "id": "pads",
       "img": "assets/illustrations/shoes.svg",
-      "alt": "Flat skate shoes, pads and a water bottle.",
+      "alt": "Closed skate shoes, knee pads, a bottle of water and Duck’s striped rock.",
       "art": "center",
-      "width": "75",
+      "width": "69",
       "body": "**Shoes and pockets**\n\nWear closed shoes with flat, grippy soles so you can feel the board under your feet. Tie your laces and tuck the ends away from the wheels.\n\n![art]\n\nNow empty your pockets. Imagine landing on a rock.\n\n“Even a very important rock?” asks Duck.\n\nEspecially a very important rock.\n\nDuck hands it to his grown-up.\n\n“Which pocket are *you* putting it in?”"
     },
     "14-check.md": {
@@ -197,9 +197,9 @@ const CONTENT_DATA = {
       "page": "14",
       "id": "check",
       "img": "assets/illustrations/check.svg",
-      "alt": "Bunny is ready to ride. A much smaller friend in the grass has borrowed a tiny helmet.",
+      "alt": "Bunny closes her eyes and touches her helmet while a tiny worm in a tiny helmet watches.",
       "art": "center",
-      "width": "69",
+      "width": "55",
       "body": "**One last check**\n\nCan you do this one with your eyes shut? Keep both feet on the ground.\n\nTap your helmet. Check the buckle. Touch your elbow pads. Tap your wrist guards together. Give each knee pad a knock. Wiggle all ten toes.\n\n![art]\n\nOpen your eyes. Who’s watching you ride?\n\n~~ Point to your grown-up.\n\n> Grown-ups, if you’re riding too, put your gear on first. Make it normal. Make it boring. Boring is the goal."
     },
     "15-helmet-poem.md": {
@@ -208,9 +208,9 @@ const CONTENT_DATA = {
       "id": "helmet-poem",
       "type": "poem",
       "img": "assets/illustrations/lunch.svg",
-      "alt": "Bunny and Duck have their helmets on. Bunny carries their lunch and Duck holds the water bottle.",
+      "alt": "Bunny brings a lunch bag. Duck stands beside the water bottle. Both have their helmets on.",
       "art": "center",
-      "width": "43",
+      "width": "55",
       "body": "*A helmet buckled snug, my dear,*\n*and pads on both your knees.*\n*A pad for every elbow, too,*\n*and wrist guards, if you please.*\n\n*We brought your board. We brought your lunch.*\n*We brought your water, too.*\n*The best of all the things we brought*\n*is in that helmet. You.*\n\n![art]"
     },
     "16-stance.md": {
@@ -221,7 +221,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/stance.svg",
       "alt": "Both boards roll to the right. Regular has the left foot in front. Goofy has the right foot in front.",
       "art": "center",
-      "width": "82",
+      "width": "92",
       "body": "**CHAPTER 3**\n\n*Before you roll*\n\nThe first board we’re going to use is absolutely free.\n\nIt’s an *imaginary* skateboard. (I heard that sigh.)\n\nPick a spot across the room. Stand sideways, left foot closer to that spot. Soften your knees. Look where you’re going.\n\nNow try with your right foot closer to the same spot.\n\n![art]\n\nThe way you stand is your **stance**. Left foot in front is *regular*. Right foot in front is *goofy*.\n\nYou can be plenty goofy with your left foot in front. I’ve seen it done.\n\nCan’t decide? Try both on the real board.\n\nYes. Finally. The real board."
     },
     "17-stand.md": {
@@ -229,9 +229,9 @@ const CONTENT_DATA = {
       "page": "17",
       "id": "stand",
       "img": "assets/illustrations/steady.svg",
-      "alt": "Kitty tries standing on the grass. Bunny gives her a thumbs-up.",
+      "alt": "A grown-up holds the skateboard steady on grass while Kitty stands over the bolts. Bunny gives her a thumbs-up.",
       "art": "center",
-      "width": "52",
+      "width": "59",
       "body": "**Before you climb aboard**\n\nGear on. Check your board with your grown-up before every ride. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix any problems first.\n\nFind a flat patch of dry grass or thick carpet. Have your grown-up hold the board still. Make sure it can’t roll.\n\n**1. Stand on it**\n\nStep on with your front foot over the front bolts and your back foot over the back bolts. Both shoes go across the board. Keep your weight in the middle.\n\n![art]\n\n~~ Hello up there."
     },
     "18-step.md": {
@@ -241,7 +241,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/grass.svg",
       "alt": "An earthworm peeks out from under the board on the grass.",
       "art": "center",
-      "width": "88",
+      "width": "93",
       "body": "**2. Bend your knees**\n\nLower your bottom a little. Keep your shoulders over your feet. Let your arms float out.\n\nCan you still wiggle your knees? Good. Leave some wiggle.\n\n**3. Tip it a little**\n\nPress down gently through your toes. Feel that edge dip? Come back to the middle. Try your heels. Keep all four wheels down.\n\n![art]\n\nThat’s how you’ll steer when you roll.\n\nAt the moment you’re giving the grass a tiny massage.\n\n~~ Somebody likes it."
     },
     "19-exit.md": {
@@ -249,9 +249,9 @@ const CONTENT_DATA = {
       "page": "19",
       "id": "exit",
       "img": "assets/illustrations/steps.svg",
-      "alt": "Bunny stands on the board, bends low and steps down beside it with her back foot first.",
+      "alt": "Seen from above, both feet start across the board. The left shoe turns toward the nose. The right foot steps down beside the board.",
       "art": "center",
-      "width": "97",
+      "width": "100",
       "body": "**4. Get off on purpose**\n\nKeep the board on the grass and have your grown-up hold it steady.\n\nTurn your front toes toward the nose. Bend that knee. Step down *beside* the board with your back foot first. Bring your other foot along and walk forward.\n\n![art]\n\nStep on. Step off. Can you find the bolts without peeking? Can you step off without a big hop? Try it with your other foot in front if you like.\n\nTake your time. The grass has nowhere to be.\n\n> Grown-ups, “You look solid up there” is a good thing to say. “Want to try again?” is another. Save “Why aren’t you moving yet?” for traffic."
     },
     "20-fall.md": {
@@ -260,9 +260,9 @@ const CONTENT_DATA = {
       "id": "fall",
       "toc": "yes",
       "img": "assets/illustrations/turtle.svg",
-      "alt": "Bunny and Turtle bend their knees and practice getting low on the grass.",
+      "alt": "Turtle bends his knees and gets low over his feet on the grass.",
       "art": "center",
-      "width": "43",
+      "width": "46",
       "body": "**CHAPTER 4**\n\n*How to fall*\n\nSoft grass. Gear on. Board to one side. Guess what we’re practicing.\n\n(I put a hint at the top of the page.)\n\n![art]\n\n**1. Get low**\n\nBend your knees and sink down over your feet. You might get your balance back. And if you don’t, the ground has a much shorter trip to make.\n\n**2. Keep your elbows soft**\n\nStiff arms can hurt your wrists, even in wrist guards.\n\nWiggle your elbows. See? Still a little chicken in there."
     },
     "21-protect.md": {
@@ -271,7 +271,7 @@ const CONTENT_DATA = {
       "id": "protect",
       "img": "assets/illustrations/jay.svg",
       "alt": "Jay calls out a warning as a loose board rolls away.",
-      "width": "47",
+      "width": "48",
       "art": "center",
       "body": "**3. Protect your head**\n\nTuck your chin a little. Stay loose. Try to land on the soft side of your thigh and roll with the fall. That saves one little wrist a whole body’s worth of work.\n\nSave shoulder rolls and knee slides for a lesson with a skate coach who can show you in person. No somersaults, please.\n\n**4. Step off if you can**\n\nGoing at a slow walk with a clear path? Step down beside the board, back foot first. Bring your other foot along and keep walking forward. No jumping over the nose or stepping backward.\n\nIf your board gets away, warn the other skaters. Yell it loud.\n\n![art]\n\n~~ “BOARD!”"
     },
@@ -291,9 +291,9 @@ const CONTENT_DATA = {
       "id": "duck",
       "type": "poem",
       "img": "assets/illustrations/duck.svg",
-      "alt": "Duck crouches so low his belly touches the grass. Bunny giggles.",
+      "alt": "Duck gets so low that an ant has to stop and wait.",
       "art": "center",
-      "width": "54",
+      "width": "78",
       "body": "*If you should fall (and you will fall),*\n*get low, the way we do.*\n*Soft knees. Soft elbows. Guard your head.*\n*It looks so good on you.*\n\n*“How low?” asks Duck. “As low as this?”*\n*His tummy tickles grass.*\n*“A little higher, Duck. You’ve got*\n*an ant who’d like to pass.”*\n\n![art]"
     },
     "24-ride.md": {
@@ -304,7 +304,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/search.svg",
       "alt": "Duck studies a tiny pebble through a magnifying glass. An ant studies it from the other side.",
       "art": "center",
-      "width": "75",
+      "width": "83",
       "body": "**CHAPTER 5**\n\n*Your first ride*\n\nFind a wide, flat, dry place where skating is allowed and cars can’t go. Walk it with your grown-up. Look for cracks, sand, grates and wet spots. Sweep away the pebbles.\n\nA tiny rock can stop a wheel. The rest of you keeps going.\n\n![art]\n\n“Is that your rock, Duck?”\n\n“No. Mine’s much bigger.”\n\n“That’s a mountain,” says the ant.\n\n~~ Ready? First, let’s learn to stop."
     },
     "25-stop.md": {
@@ -314,7 +314,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/brake.svg",
       "alt": "Foot brake, regular stance. With the board moving to the right, the left foot stays on the board and the right sole brushes the ground beside it. Reverse feet for goofy.",
       "art": "center",
-      "width": "39",
+      "width": "37",
       "toc": "yes",
       "body": "**Stopping on purpose**\n\nPractice both on grass with the board held still. When you roll, leave lots of room. Go slower than a walk.\n\n**Step off**\n\nJust like [on the grass](#exit), point your front toes toward the nose. Step down *beside* the board with your back foot. Bring your other foot along. Walk or jog forward. Never step backward or jump over the nose.\n\nThat stops *you*. Board got away? Yell “BOARD!” Wait until it’s safe to get it.\n\n**The foot brake**\n\n![art]\n\nOnce you can balance on your front foot, point it forward and bend that knee. Lower your back foot beside the board, toes forward. Brush the ground with your flat sole. Add pressure a little at a time. No stomping. Goofy? Switch the feet in the picture."
     },
@@ -323,9 +323,9 @@ const CONTENT_DATA = {
       "page": "26",
       "id": "push",
       "img": "assets/illustrations/push.svg",
-      "alt": "Bunny rolls to the right with her front foot on the deck and her back foot stretched out behind her.",
+      "alt": "Bunny rolls right with her front foot over the bolts. Her back foot pushes off the ground.",
       "art": "center",
-      "width": "44",
+      "width": "30",
       "body": "**One little push**\n\nGear on? Board checked? Grown-up right there? Clear path ahead? Practiced [stopping](#stop)?\n\n**Front foot on.** Center it over the front bolts, toes toward the nose. Bend that knee. Look where you want to go.\n\n![art]\n\n**Back foot down.** Keep your weight on your front foot. Give the ground one little push backward, like you’re on a scooter.\n\nHow little?\n\n~~ Try for the length of this book."
     },
     "27-feet.md": {
@@ -345,7 +345,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/coast.svg",
       "alt": "Bunny coasts to the right, both feet planted, with a little smile.",
       "art": "center",
-      "width": "43",
+      "width": "34",
       "type": "moment",
       "body": "Listen.\n\n~~ Rrrrrrrrrr.\n\n![art]\n\nDid you hear that?\n\nFour little wheels.\n\nAnd look. You’re a little farther down the path than you were a second ago.\n\nDo you know what that means?"
     },
@@ -354,7 +354,7 @@ const CONTENT_DATA = {
       "page": "29",
       "id": "first",
       "img": "assets/illustrations/first.svg",
-      "alt": "Bunny rolls between her friends and a grown-up Turtle. Jay flies above Kitty and Squirrel.",
+      "alt": "Bunny rolls past Kitty, Squirrel, Duck and a grown-up Turtle with a huge smile. Jay flies overhead.",
       "art": "center",
       "width": "98",
       "type": "moment",
@@ -365,9 +365,9 @@ const CONTENT_DATA = {
       "page": "30",
       "id": "turn",
       "img": "assets/illustrations/carve.svg",
-      "alt": "Turtle carves an S between two cones.",
+      "alt": "Bunny leans into a broad turn around a pair of cones.",
       "art": "center",
-      "width": "55",
+      "width": "42",
       "body": "**Turning**\n\nCan you stop when you want to? Good. Let’s go somewhere slightly sideways.\n\nIn an open space, roll slowly with both feet across the board. Bend your knees. **Look where you want to go.** Let your shoulders follow.\n\n![art]\n\nRemember tipping the board on the grass? Press gently toward your toes. The board curves toward the side your toes point to. Ease back to the middle. Try your heels for the other way.\n\nThese are **carving turns**. Make them big and lazy. Put one curve after the other. Look what you just wrote on the ground.\n\n~~ A great big invisible S."
     },
     "31-race.md": {
@@ -377,7 +377,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/race.svg",
       "alt": "Turtle rolls past a little snail carrying a checkered flag at the edge of the grass.",
       "art": "center",
-      "width": "80",
+      "width": "75",
       "type": "moment",
       "body": "**The race**\n\nTurtle has been trying to go a little faster.\n\nToday, for the first time in his whole life, Turtle passed somebody.\n\n![art]\n\nThe snail waved her flag.\n\nTurtle stopped at the end of the path and waited. And waited.\n\n“Why did you stop?” I asked.\n\n~~ “I want to see her finish.”"
     },
@@ -387,9 +387,9 @@ const CONTENT_DATA = {
       "id": "hard",
       "toc": "yes",
       "img": "assets/illustrations/paw.svg",
-      "alt": "Bunny holds Squirrel’s paw on the grass.",
+      "alt": "Squirrel sits in the grass with tears on her cheeks. Bunny takes her paw.",
       "art": "side",
-      "width": "44",
+      "width": "42",
       "density": "roomy",
       "body": "**CHAPTER 6**\n\n*The hard parts*\n\n![art]\n\nSquirrel was halfway through telling me how much fun she was having when she fell.\n\nShe cried while her grown-up checked her over.\n\n“I don’t want to do it anymore.”\n\n“Okay,” I said.\n\n“But I was having fun.”\n\n“I know.”\n\n“Can I be done and still have had fun?”\n\n~~ You can.\n\nAnd if you’re okay but you’d still like to be done?\n\nThe board will wait.\n\n> Tell your grown-up what hurts before you get up. Hit your head? You’re done for the day. Ask them to check [first aid](#urgent)."
     },
@@ -398,9 +398,9 @@ const CONTENT_DATA = {
       "page": "33",
       "id": "kitty",
       "img": "assets/illustrations/measure.svg",
-      "alt": "Kitty stretches from whiskers to tail to see how far she’s gone.",
+      "alt": "Kitty stretches out on the grass, her tail at the crack and her whiskers reaching for the leaf.",
       "art": "center",
-      "width": "70",
+      "width": "67",
       "density": "roomy",
       "body": "**When everyone else can do it**\n\nKitty has been working on one turn all week.\n\nToday a kid rolled up and did it twice. While telling a story about a sandwich.\n\nKitty would like to go home.\n\n“Where did your foot come off yesterday?” I ask. Kitty points to a crack in the pavement.\n\n“And today?” She points to a leaf.\n\n“How much farther?”\n\nKitty lies down on the grass to measure.\n\n![art]\n\n“One whole me,” she says. Then she stretches out her tail.\n\n~~ “Actually, one and a bit.”"
     },
@@ -410,9 +410,9 @@ const CONTENT_DATA = {
       "id": "fear",
       "density": "roomy",
       "img": "assets/illustrations/ready.svg",
-      "alt": "Bunny waits while Kitty hugs her skateboard and thinks it over.",
+      "alt": "Kitty peeks out from behind a ramp. Bunny waits with a paw outstretched.",
       "art": "side",
-      "width": "48",
+      "width": "51",
       "body": "**The fear**\n\n![art]\n\nSometimes, right when it’s your turn, a little voice pipes up.\n\n“Excuse me. Are we sure about this?”\n\nThat’s fear. It has a few perfectly good questions.\n\n*Can I stop in time? Is the way clear? Have I done anything like this before?*\n\nTell your grown-up what you’re thinking. You can try something smaller. You can watch someone else do it. You can go home.\n\nYou can also say, “I’m ready. Will you stand where I can see you?”\n\nAnd if you get all the way out there and change your mind?\n\n~~ You’re allowed.\n\n> Grown-ups, ask “Where would you like me to stand?” Sometimes the best thing you can do is pull up a piece of grass."
     },
     "35-sit.md": {
@@ -421,9 +421,9 @@ const CONTENT_DATA = {
       "id": "sit",
       "type": "poem",
       "img": "assets/illustrations/sit.svg",
-      "alt": "Bunny puts an arm around Squirrel on a patch of grass dotted with two white daisies.",
+      "alt": "Squirrel touches the bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.",
       "art": "center",
-      "width": "80",
+      "width": "66",
       "body": "*You fell.*\n*I saw.*\n*That looked like it hurt quite a lot.*\n\n*I’ll sit right here beside you.*\n*We can talk.*\n*Or not.*\n\n![art]"
     },
     "36-park.md": {
@@ -432,9 +432,9 @@ const CONTENT_DATA = {
       "id": "park",
       "toc": "yes",
       "img": "assets/illustrations/watch.svg",
-      "alt": "Bunny and Duck watch Squirrel from a bench.",
+      "alt": "Duck and a grown-up Turtle watch Squirrel from the grass well away from the ramp.",
       "art": "center",
-      "width": "68",
+      "width": "80",
       "body": "**CHAPTER 7**\n\n*Your first trip to the skatepark*\n\nThe first thing I’d do at a skatepark is sit down.\n\nI know. You even remembered your skateboard.\n\nSit with your grown-up out of the way. Read the park rules together. Pick one skater and watch. Where do they start? Where do they turn? Where do they go next?\n\n![art]\n\nSee that lovely empty patch of concrete over there?\n\nHere comes that skater again.\n\n~~ That’s why we sat down."
     },
     "37-rules.md": {
@@ -442,9 +442,9 @@ const CONTENT_DATA = {
       "page": "37",
       "id": "rules",
       "img": "assets/illustrations/lines.svg",
-      "alt": "The dotted line starts at a ramp and curves around a ledge. Duck and Turtle wait on the grass.",
+      "alt": "A dotted line leads from the ramp around a ledge to Squirrel. Duck and Turtle wait on the grass.",
       "art": "center",
-      "width": "79",
+      "width": "67",
       "body": "**Six unwritten rules**\n\n(Well, now they’re written.)\n\n**1. Don’t snake**\n\nA skater’s path is called a **line**. Cutting into someone’s line or taking their turn is called *snaking*.\n\nCan you trace this skater’s line with your finger?\n\n![art]\n\nLook both ways. Wait for your turn and a clear path. Can’t tell? Ask, “Who’s next?”\n\n**2. Give people room**\n\nLeave ramps, rails and ledges clear. That big dip like an empty swimming pool is a **bowl**. Somebody can come zooming right back up the wall. Keep yourself and your board well back from the edge."
     },
     "38-warning.md": {
@@ -454,7 +454,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/shout.svg",
       "alt": "Jay calls a warning as a loose board zooms past. Duck watches from the grass.",
       "art": "center",
-      "width": "85",
+      "width": "94",
       "body": "**3. Warn everybody**\n\nWhen a board gets loose, what do we yell, Jay?\n\n~~ BOARD!\n\n![art]\n\nThank you, Jay. The parking lot heard you, too.\n\nWait until it’s safe to get your board. Leave your headphones off. Somebody else might need to yell."
     },
     "39-cheer.md": {
@@ -462,9 +462,9 @@ const CONTENT_DATA = {
       "page": "39",
       "id": "cheer",
       "img": "assets/illustrations/shirts.svg",
-      "alt": "Duck staggers under two sweatshirts and a water bottle.",
+      "alt": "Duck carries a water bottle and two sweatshirts. His striped rock peeks out of a pocket.",
       "art": "side",
-      "width": "35",
+      "width": "39",
       "body": "**4. Make room for beginners**\n\nThat includes you. You get a turn even if your entire plan is to roll ten feet and stop. Then move aside for the next skater.\n\n> Grown-ups, choose a quiet time and a flat beginner area once your child can steer and stop. Stay close, in sight and clear of the skating area. Kids can say “No thanks” to advice. Take any discomfort seriously.\n\n**5. Take your stuff home**\n\n![art]\n\nWater bottle. Snack wrappers. Sweatshirt. Other sweatshirt.\n\nHow did you get here with two sweatshirts?\n\n“One’s for my rock.”\n\n**6. Cheer for somebody**\n\nSometimes you’ve watched somebody try the same thing so many times, you hold your breath when they try again.\n\n~~ Psst. Remember Kitty?"
     },
     "40-again.md": {
@@ -472,9 +472,9 @@ const CONTENT_DATA = {
       "page": "40",
       "id": "again",
       "img": "assets/illustrations/approach.svg",
-      "alt": "A close look at Kitty’s feet. Both shoes stay planted as her wheels pass a crack and a leaf.",
+      "alt": "Three close-ups show Kitty’s shoes staying over the bolts as she rolls past a crack and a leaf.",
       "art": "center",
-      "width": "96",
+      "width": "100",
       "type": "moment",
       "body": "**Watch her feet.**\n\nBoth of them.\n\n![art]\n\nThere’s the crack.\n\nThere’s the leaf.\n\nShe’s past the leaf.\n\n*Both feet are still on.*\n\nAll the way around the turn."
     },
@@ -485,7 +485,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/kitty.svg",
       "alt": "Kitty rides through her turn. Bunny cheers from the side.",
       "art": "center",
-      "width": "94",
+      "width": "98",
       "type": "moment",
       "body": "![art]\n\n~~ NICE!\n\nSorry. I seem to have borrowed Jay’s outside voice."
     },
@@ -497,7 +497,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/book.svg",
       "alt": "Duck stands by an open book. A smooth rock holds down a page.",
       "art": "center",
-      "width": "87",
+      "width": "95",
       "body": "**CHAPTER 8**\n\n*The end, more or less*\n\nI brought the book outside.\n\nRemember when I asked if you could ride the length of it?\n\nI laid it on the grass alongside the path.\n\nThe wind kept turning the pages.\n\n![art]\n\nDuck knew just what to do."
     },
     "43-more.md": {
@@ -507,7 +507,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/distance.svg",
       "alt": "Bunny has rolled well past the end of the open book on the grass beside the path.",
       "art": "center",
-      "width": "93",
+      "width": "99",
       "type": "moment",
       "body": "Your grown-up was right there.\n\nHelmet buckled. Pads and wrist guards on. Board checked. Path clear.\n\nYou bent your knees.\n\nYou gave the ground one little push.\n\n![art]\n\nAnd do you know what?\n\n~~ I’m going to need another book."
     },
@@ -529,7 +529,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/together.svg",
       "alt": "Bunny and Squirrel roll past the two daisies where they sat after the fall.",
       "art": "center",
-      "width": "81",
+      "width": "89",
       "type": "poem",
       "body": "![art]\n\n*Two daisies nod as we roll by.*\n*Your wheels have learned a song.*\n*You’re doing this. You’re doing this!*\n*However wobbly, you belong.*\n\n**The end**"
     },
@@ -539,7 +539,7 @@ const CONTENT_DATA = {
       "id": "parents",
       "toc": "yes",
       "img": "assets/illustrations/parent.svg",
-      "alt": "A grown-up Turtle tries very hard to look calm while little Turtle rolls by.",
+      "alt": "A grown-up Turtle holds a first aid kit and tries to look calm as little Turtle rolls by.",
       "art": "side",
       "width": "43",
       "body": "**FOR THE GROWN-UPS**\n\n*I saw you flinch*\n\nI did too.\n\n![art]\n\nSkateboarding involves concrete and gravity, and your child is made of soft, breakable materials that you love very much.\n\nGet the gear right. Check the ground. Stay close enough to help and clear of their path. Set limits, especially for the kid who’s certain they’re ready for the big ramp.\n\nThen try to catch the little things.\n\n“Yesterday you had to look down to find those bolts.”\n\n“I saw you wait for that kid.”\n\n“You stopped right where you wanted to.”\n\nIf they’re done, let them be done. Even if it took longer to get the pads on than they spent skating. Even if it’s six months before they ask to go back.\n\nKeep the board."
@@ -550,9 +550,9 @@ const CONTENT_DATA = {
       "id": "look",
       "type": "poem",
       "img": "assets/illustrations/smile.svg",
-      "alt": "Bunny stops beside her board and looks right at you with a huge grin.",
+      "alt": "Bunny looks back at you with a wide grin and both arms out.",
       "art": "center",
-      "width": "55",
+      "width": "40",
       "body": "*They push. You hold your breath. They roll*\n*a foot. Or maybe two.*\n\n*They stop. You breathe.*\n*Now look at their face.*\n*LOOK at their face.*\n\n*They’re looking back at you.*\n\n![art]"
     },
     "48-urgent.md": {
@@ -588,7 +588,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/chalk.svg",
       "alt": "Turtle draws a big parking space in chalk.",
       "art": "center",
-      "width": "70",
+      "width": "91",
       "body": "**WEEKS 3 AND 4**\n\n*The parking test*\n\nCan you push, turn both ways and stop where you mean to? Let’s play.\n\n![art]\n\nWhere chalk is allowed, draw a parking space. Make it enormous. Leave plenty of clear ground past it.\n\n- Roll slowly toward your spot. Use your foot brake to stop inside it.\n- Draw a few dots far apart. Weave around them in big S-turns. Park again.\n\nDid you park sideways? Excellent. Nobody said anything about straight."
     },
     "52-tricks.md": {
@@ -598,7 +598,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/switch.svg",
       "alt": "The boards travel to the right. The first rider leads with the left foot. The second leads with the right.",
       "art": "center",
-      "width": "84",
+      "width": "97",
       "body": "**WEEKS 5 TO 8**\n\n*Pick a new trick*\n\nIf the parking game feels easy, ask a skate coach to show you one of these on flat ground.\n\n**Kickturn.** Lift the front wheels just a little and pivot on the back ones.\n\n**Tic-tac.** Link little kickturns, left and right.\n\n**Switch.** Ride with your other foot in front. Go all the way back to [standing on grass](#stand) for this one.\n\n![art]\n\nIf that feels like starting all over again, welcome to switch."
     },
     "53-ollie.md": {
@@ -608,7 +608,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/ollie.svg",
       "alt": "Bunny and her skateboard are both in the air.",
       "art": "side",
-      "width": "42",
+      "width": "36",
       "body": "**WEEK 9 AND BEYOND**\n\n*How does the board come with you?*\n\n![art]\n\nWhen you do an **ollie**, you and the board jump together. Your hands never have to touch it.\n\nIn 1977, Alan “Ollie” Gelfand did it on a skatepark wall in Florida. Alan said it started by accident. Some skaters even took his shoes to check for suction cups.\n\nSuction cups.\n\nIn 1982, Rodney Mullen took the ollie to flat ground.\n\nCurious? When you’re comfortable pushing, turning and stopping, ask a skate coach to teach you. An ollie can take a long time.\n\nAnd if you’d rather spend the whole afternoon writing one big invisible S after another, you’ve got plans.\n\n> Grown-ups, progress is wobbly. Some days a kid who could do it yesterday can’t do it today. Put the calendar away. Keep showing up."
     },
     "54-log.md": {
@@ -618,7 +618,7 @@ const CONTENT_DATA = {
       "type": "journal",
       "toc": "yes",
       "img": "assets/illustrations/plan.svg",
-      "alt": "Duck studies a clipboard with a pencil tucked beside his helmet.",
+      "alt": "Bunny holds up a clipboard with three check marks.",
       "art": "side",
       "width": "19",
       "density": "roomy",
@@ -641,9 +641,9 @@ const CONTENT_DATA = {
       "id": "back",
       "type": "back-cover",
       "img": "assets/illustrations/sunset.svg",
-      "alt": "Bunny, Squirrel and Kitty sit on the grass watching the sunset.",
+      "alt": "Jay, Kitty, Duck, Turtle, Squirrel and Bunny sit together on the ramp to watch the sunset.",
       "art": "center",
-      "width": "90",
+      "width": "84",
       "density": "roomy",
       "body": "**“How hard can it be?”**\n\n*(Very. The answer is very.)*\n\nBaby Skate Bunny and her friends figure out which foot goes first, how to stop before the bushes and what to say after a really hard fall.\n\nBring a skateboard, a helmet, pads, wrist guards, a grown-up and, for Chapter 4, your best impression of a turtle.\n\n![art]\n\n~~ However wobbly, you belong.\n\nFor ages 5 to 10 and the grown-ups who love them"
     },

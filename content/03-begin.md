@@ -3,9 +3,9 @@ label: A note before we begin
 page: 3
 id: begin
 img: assets/illustrations/pebble.svg
-alt: Duck eyes a small rock suspiciously.
+alt: Duck studies a striped rock in the grass beside a skateboard.
 art: side
-width: 34
+width: 37
 ---
 
 **A note before we begin**

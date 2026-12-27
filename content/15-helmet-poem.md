@@ -4,9 +4,9 @@ page: 15
 id: helmet-poem
 type: poem
 img: assets/illustrations/lunch.svg
-alt: Bunny and Duck have their helmets on. Bunny carries their lunch and Duck holds the water bottle.
+alt: Bunny brings a lunch bag. Duck stands beside the water bottle. Both have their helmets on.
 art: center
-width: 43
+width: 55
 ---
 
 *A helmet buckled snug, my dear,*

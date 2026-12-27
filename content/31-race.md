@@ -5,7 +5,7 @@ id: race
 img: assets/illustrations/race.svg
 alt: Turtle rolls past a little snail carrying a checkered flag at the edge of the grass.
 art: center
-width: 80
+width: 75
 type: moment
 ---
 

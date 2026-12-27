@@ -3,9 +3,9 @@ label: Watch her feet
 page: 40
 id: again
 img: assets/illustrations/approach.svg
-alt: A close look at Kitty’s feet. Both shoes stay planted as her wheels pass a crack and a leaf.
+alt: Three close-ups show Kitty’s shoes staying over the bolts as she rolls past a crack and a leaf.
 art: center
-width: 96
+width: 100
 type: moment
 ---
 

@@ -5,7 +5,7 @@ id: log
 type: journal
 toc: yes
 img: assets/illustrations/plan.svg
-alt: Duck studies a clipboard with a pencil tucked beside his helmet.
+alt: Bunny holds up a clipboard with three check marks.
 art: side
 width: 19
 density: roomy

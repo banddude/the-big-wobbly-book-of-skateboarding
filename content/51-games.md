@@ -5,7 +5,7 @@ id: games
 img: assets/illustrations/chalk.svg
 alt: Turtle draws a big parking space in chalk.
 art: center
-width: 70
+width: 91
 ---
 
 **WEEKS 3 AND 4**

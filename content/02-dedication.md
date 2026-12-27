@@ -4,7 +4,7 @@ page: 2
 id: dedication
 type: dedication
 img: assets/illustrations/rest.svg
-alt: Bunny rests on her skateboard with her eyes closed.
+alt: Bunny sits quietly on her skateboard with her eyes closed.
 ---
 
 *For everyone who ever fell down*

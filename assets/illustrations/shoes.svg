@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="728" height="430" viewBox="0 0 728 430" fill-rule="evenodd" role="img" aria-labelledby="title desc">
 <title id="title">Pads and shoes</title>
-<desc id="desc">Flat skate shoes, pads and a water bottle.</desc>
+<desc id="desc">Flat skate shoes, pads, a water bottle and Duck’s striped rock.</desc>
 <defs>
 <radialGradient id="wash1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(204.4 248.2) scale(39.3 19.3)"><stop stop-color="#fbf7ef"/><stop offset="1" stop-color="#fefeff"/></radialGradient>
 <linearGradient id="wash2" gradientUnits="userSpaceOnUse" x1="172.4" y1="234.7" x2="166.2" y2="249.0"><stop stop-color="#f9f5ef"/><stop offset="1" stop-color="#fffffe"/></linearGradient>
@@ -131,7 +131,7 @@
 <linearGradient id="wash250" gradientUnits="userSpaceOnUse" x1="381.4" y1="117.2" x2="398.4" y2="119.8"><stop stop-color="#5d4a56"/><stop offset="1" stop-color="#65545e"/></linearGradient>
 <radialGradient id="wash251" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(527.2 149.9) scale(252.9 254.6)"><stop stop-color="#5e4a56"/><stop offset="1" stop-color="#65505c"/></radialGradient>
 <linearGradient id="wash252" gradientUnits="userSpaceOnUse" x1="513.6" y1="163.5" x2="518.4" y2="146.8"><stop stop-color="#5b4955"/><stop offset="1" stop-color="#614e5a"/></linearGradient>
-</defs>
+<linearGradient id="wb-strap" x2=".25" y2="1"><stop stop-color="#aa9c9f"/><stop offset="1" stop-color="#54464f"/></linearGradient></defs>
 <g id="shoes-pads-and-bottle">
 <g id="s1-lights">
   <path fill="url(#wash1)" d="M224 255.5C223.7 255.1 222.6 255 217.5 255 212.6 255 211.3 254.9 211 254.5 210.7 254.2 209.7 254 207.4 253.9 204.5 253.8 204.2 253.8 204.1 253.2 204 252.8 203.7 252.3 203.4 251.9 203.2 251.6 203 250.9 203.1 250.3 203.2 249.2 203.2 249.2 205.9 249.1 208 249 208.7 249.1 209 249.5 209.2 249.8 209.9 250 210.5 250 211.1 250 211.8 250.2 212 250.5 212.5 251.1 214.2 251.2 214.5 250.6 214.8 250.2 211.7 247 211 247 210.7 247 210.2 246.8 210 246.5 209.8 246.2 209.3 246 209 246 208.7 246 208.2 245.8 208 245.5 207.8 245.2 207.3 245 207 245 206.7 245 206.2 244.8 206 244.5 205.8 244.2 205.1 244 204.5 244 203.9 244 203.2 243.8 203 243.5 202.7 243.2 202 243 201 243 200 243 199.3 242.8 199 242.5 198.7 242.2 197.9 242 196.5 242 195.1 242 194.3 241.8 194 241.5 193.4 240.8 187.6 240.8 187 241.5 186.3 242.3 183.2 242.1 183.1 241.1 183 240.8 181.6 239.1 180 237.5 177.5 235 177 234.3 177 233.5 177 231.8 178.1 231 180.6 231 182 231 182.7 230.8 183 230.5 183.6 229.8 193.4 229.8 194 230.5 194.3 230.8 195.1 231 196.5 231 197.9 231 198.7 231.2 199 231.5 199.3 231.8 200 232 201 232 202 232 202.7 232.2 203 232.5 203.2 232.8 203.9 233 204.5 233 205.1 233 205.8 233.2 206 233.5 206.2 233.8 206.9 234 207.5 234 208.1 234 208.8 234.2 209 234.5 209.2 234.8 209.7 235 210 235 210.3 235 210.8 235.2 211 235.5 211.2 235.8 211.7 236 212 236 212.3 236 212.8 236.2 213 236.5 213.2 236.8 213.7 237 214 237 214.3 237 214.8 237.2 215 237.5 215.2 237.8 215.7 238 216 238 216.3 238 217 238.5 217.5 239 218 239.6 218.7 240 219 240 219.7 240 225 245.4 225 246 225 246.3 225.2 246.8 225.5 247 225.8 247.2 226 247.9 226 248.5 226 249.1 226.2 249.8 226.5 250 226.9 250.3 227 251 226.9 253.1 226.8 255.8 226.8 255.8 225.6 255.9 224.9 256 224.3 255.9 224 255.5Z"/>
@@ -398,4 +398,4 @@
   <path fill="url(#wash252)" d="M514.3 164C507.3 162.5 504.8 154.1 509.8 149.1 516.3 142.7 527 148.9 524.4 157.6 522.9 162.4 518.9 165 514.3 164ZM518.3 159.3C521.4 157.4 520.9 151.9 517.5 150.5 512.5 148.4 508.9 156.5 513.6 159.3 515.2 160.2 516.8 160.2 518.3 159.3Z"/>
 </g>
 </g>
-</svg>
+<g transform="translate(499 388) rotate(0) scale(0.7 1.7142857142857142)"><path d="M-100 0C-81 -9 -31 -7 5 -7S100 -6 98 0Q102 5 48 5C24 7 -24 8 -37 6Q-103 5 -100 0" fill="#e7d8ce"/></g><g transform="translate(490 374) rotate(0) scale(1.28 1.28)"><g transform="translate(0 0) rotate(0) scale(1 1)"><path d="M-45 3Q-34 -27 -14 -29C7 -35 31 -23 43 4C46 12 31 14 3 16Q-49 18 -45 3Z" fill="url(#wb-strap)" stroke="#50414b" stroke-width="3.4"/><path d="M-41 8C-21 -5 -11 -6 3 -29L11 -27C-2 -7 -18 2 -35 12Z" fill="#e2cbac"/><path d="M-32 -8Q-26 -19 -15 -23" fill="none" stroke="#d4bdbe" stroke-width="3.1"/><ellipse cx="15" cy="-11" rx="2.6" ry="2.4" fill="#60515c"/><ellipse cx="23" cy="-5" rx="1.8" ry="2.2" fill="#63535d"/></g></g></svg>

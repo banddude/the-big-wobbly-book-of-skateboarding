@@ -4,9 +4,9 @@ page: 56
 id: back
 type: back-cover
 img: assets/illustrations/sunset.svg
-alt: Bunny, Squirrel and Kitty sit on the grass watching the sunset.
+alt: Jay, Kitty, Duck, Turtle, Squirrel and Bunny sit together on the ramp to watch the sunset.
 art: center
-width: 90
+width: 84
 density: roomy
 ---
 

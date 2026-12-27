@@ -3,9 +3,9 @@ label: One last check
 page: 14
 id: check
 img: assets/illustrations/check.svg
-alt: Bunny is ready to ride. A much smaller friend in the grass has borrowed a tiny helmet.
+alt: Bunny closes her eyes and touches her helmet while a tiny worm in a tiny helmet watches.
 art: center
-width: 69
+width: 55
 ---
 
 **One last check**

@@ -3,9 +3,9 @@ label: Getting off on purpose
 page: 19
 id: exit
 img: assets/illustrations/steps.svg
-alt: Bunny stands on the board, bends low and steps down beside it with her back foot first.
+alt: Seen from above, both feet start across the board. The left shoe turns toward the nose. The right foot steps down beside the board.
 art: center
-width: 97
+width: 100
 ---
 
 **4. Get off on purpose**

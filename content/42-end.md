@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/book.svg
 alt: Duck stands by an open book. A smooth rock holds down a page.
 art: center
-width: 87
+width: 95
 ---
 
 **CHAPTER 8**

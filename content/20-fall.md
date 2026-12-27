@@ -4,9 +4,9 @@ page: 20
 id: fall
 toc: yes
 img: assets/illustrations/turtle.svg
-alt: Bunny and Turtle bend their knees and practice getting low on the grass.
+alt: Turtle bends his knees and gets low over his feet on the grass.
 art: center
-width: 43
+width: 46
 ---
 
 **CHAPTER 4**

@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/classroom.svg
 alt: Bunny and Squirrel teach the class about the parts of a skateboard.
 art: center
-width: 87
+width: 80
 ---
 
 **CHAPTER 1**

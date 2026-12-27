@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/search.svg
 alt: Duck studies a tiny pebble through a magnifying glass. An ant studies it from the other side.
 art: center
-width: 75
+width: 83
 ---
 
 **CHAPTER 5**

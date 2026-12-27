@@ -4,9 +4,9 @@ page: 32
 id: hard
 toc: yes
 img: assets/illustrations/paw.svg
-alt: Bunny holds Squirrel’s paw on the grass.
+alt: Squirrel sits in the grass with tears on her cheeks. Bunny takes her paw.
 art: side
-width: 44
+width: 42
 density: roomy
 ---
 

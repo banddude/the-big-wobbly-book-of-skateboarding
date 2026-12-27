@@ -4,9 +4,9 @@ page: 34
 id: fear
 density: roomy
 img: assets/illustrations/ready.svg
-alt: Bunny waits while Kitty hugs her skateboard and thinks it over.
+alt: Kitty peeks out from behind a ramp. Bunny waits with a paw outstretched.
 art: side
-width: 48
+width: 51
 ---
 
 **The fear**

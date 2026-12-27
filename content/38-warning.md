@@ -5,7 +5,7 @@ id: warning
 img: assets/illustrations/shout.svg
 alt: Jay calls a warning as a loose board zooms past. Duck watches from the grass.
 art: center
-width: 85
+width: 94
 ---
 
 **3. Warn everybody**

@@ -5,7 +5,7 @@ id: home
 img: assets/illustrations/together.svg
 alt: Bunny and Squirrel roll past the two daisies where they sat after the fall.
 art: center
-width: 81
+width: 89
 type: poem
 ---
 

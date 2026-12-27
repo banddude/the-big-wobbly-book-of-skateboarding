@@ -3,9 +3,9 @@ label: Standing on the board
 page: 17
 id: stand
 img: assets/illustrations/steady.svg
-alt: Kitty tries standing on the grass. Bunny gives her a thumbs-up.
+alt: A grown-up holds the skateboard steady on grass while Kitty stands over the bolts. Bunny gives her a thumbs-up.
 art: center
-width: 52
+width: 59
 ---
 
 **Before you climb aboard**

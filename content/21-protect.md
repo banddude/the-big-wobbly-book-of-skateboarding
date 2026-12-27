@@ -4,7 +4,7 @@ page: 21
 id: protect
 img: assets/illustrations/jay.svg
 alt: Jay calls out a warning as a loose board rolls away.
-width: 47
+width: 48
 art: center
 ---
 

@@ -5,7 +5,7 @@ id: flap
 img: assets/illustrations/flap.svg
 alt: Squirrel flaps both padded elbows as Jay shows her what a pair of wings can do.
 art: center
-width: 85
+width: 78
 ---
 
 **Knee pads and elbow pads**

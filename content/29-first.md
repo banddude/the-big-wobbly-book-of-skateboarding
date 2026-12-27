@@ -3,7 +3,7 @@ label: You’re skateboarding!
 page: 29
 id: first
 img: assets/illustrations/first.svg
-alt: Bunny rolls between her friends and a grown-up Turtle. Jay flies above Kitty and Squirrel.
+alt: Bunny rolls past Kitty, Squirrel, Duck and a grown-up Turtle with a huge smile. Jay flies overhead.
 art: center
 width: 98
 type: moment

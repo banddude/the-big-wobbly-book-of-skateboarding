@@ -3,9 +3,9 @@ label: Six unwritten rules
 page: 37
 id: rules
 img: assets/illustrations/lines.svg
-alt: The dotted line starts at a ramp and curves around a ledge. Duck and Turtle wait on the grass.
+alt: A dotted line leads from the ramp around a ledge to Squirrel. Duck and Turtle wait on the grass.
 art: center
-width: 79
+width: 67
 ---
 
 **Six unwritten rules**

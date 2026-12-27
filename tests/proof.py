@@ -258,7 +258,7 @@ def main():
             assert zoom.bounding_box()['width'] > tab.locator(f'#{key} img').bounding_box()['width']
             tab.locator('#detail button').click()
             assert not zoom.is_visible()
-        for key in ('stance', 'exit', 'feet', 'stop', 'rules'):
+        for key in ('stance', 'exit', 'feet', 'stop', 'rules', 'again', 'tricks'):
             button = tab.locator(f'#{key} img[role="button"]')
             button.focus()
             button.press('Enter')

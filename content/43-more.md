@@ -5,7 +5,7 @@ id: more
 img: assets/illustrations/distance.svg
 alt: Bunny has rolled well past the end of the open book on the grass beside the path.
 art: center
-width: 93
+width: 99
 type: moment
 ---
 

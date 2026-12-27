@@ -3,9 +3,9 @@ label: Room for everyone
 page: 39
 id: cheer
 img: assets/illustrations/shirts.svg
-alt: Duck staggers under two sweatshirts and a water bottle.
+alt: Duck carries a water bottle and two sweatshirts. His striped rock peeks out of a pocket.
 art: side
-width: 35
+width: 39
 ---
 
 **4. Make room for beginners**

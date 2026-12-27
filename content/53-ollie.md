@@ -5,7 +5,7 @@ id: ollie
 img: assets/illustrations/ollie.svg
 alt: Bunny and her skateboard are both in the air.
 art: side
-width: 42
+width: 36
 ---
 
 **WEEK 9 AND BEYOND**

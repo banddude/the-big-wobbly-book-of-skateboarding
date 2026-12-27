@@ -5,7 +5,7 @@ id: step
 img: assets/illustrations/grass.svg
 alt: An earthworm peeks out from under the board on the grass.
 art: center
-width: 88
+width: 93
 ---
 
 **2. Bend your knees**

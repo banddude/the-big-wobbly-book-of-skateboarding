@@ -3,9 +3,9 @@ label: Turning
 page: 30
 id: turn
 img: assets/illustrations/carve.svg
-alt: Turtle carves an S between two cones.
+alt: Bunny leans into a broad turn around a pair of cones.
 art: center
-width: 55
+width: 42
 ---
 
 **Turning**
