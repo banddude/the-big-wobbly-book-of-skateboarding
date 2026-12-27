@@ -1,4 +1,4 @@
-<svg width="448" height="449" viewBox="0 0 448 449" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="449" viewBox="0 0 448 449">
 <title>A long drink</title>
 <desc>Squirrel sits still and takes a long drink of water, holding the bottle in both paws.</desc>
 <defs>
@@ -76,7 +76,7 @@
 </g>
 
 </g>
-<g transform="translate(279 210) rotate(-1)">
+<g transform="translate(279 217) rotate(-1) scale(.96)">
 <path d="M-10 -3L10 -3L10 16L21 22L22 29C30 42 40 42 39 63L33 133C33 155 -33 153 -33 134L-39 63Q-40 47 -24 30L-19 20L-11 16Z" fill="url(#water-drink)" stroke-width="3.8"/>
 <path d="M-35 69Q-1 57 34 78L31 131Q26 146 -12 143Q-31 141 -30 129Z" fill="#88b8c7" stroke="none" opacity="0.6"/>
 <path d="M-24 14Q-6 18 24 14L29 18L28 32Q6 37 -27 33L-28 17Z" fill="url(#water-bluePad)" stroke-width="3.1"/>

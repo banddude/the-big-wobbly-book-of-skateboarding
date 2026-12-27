@@ -5,7 +5,7 @@ id: check
 img: assets/illustrations/check.svg
 alt: Bunny closes her eyes and touches her helmet while a tiny worm in a tiny helmet watches.
 art: center
-width: 55
+width: 62
 ---
 
 **One last check**

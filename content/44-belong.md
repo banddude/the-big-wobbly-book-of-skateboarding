@@ -6,7 +6,7 @@ type: poem
 img: assets/illustrations/daisies.svg
 alt: Two white daisies, five petals each, in the grass where Bunny and Squirrel sat together.
 art: center
-width: 90
+width: 82
 ---
 
 *On the way home, Squirrel stops.*

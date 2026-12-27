@@ -14,8 +14,7 @@
 <g transform="translate(177 139) rotate(0) scale(1.44 1.4285714285714286)">
 <path d="M-100 0C-81 -9 -31 -7 5 -7S100 -6 98 0Q102 5 48 5C24 7 -24 8 -37 6Q-103 5 -100 0" fill="#d6c7bd"/>
 </g>
-<path d="M309 87L339 129L315 163L348 206L332 241M315 163L284 161L263 148" fill="none" stroke="#bb9d97" stroke-width="4.8"/>
-<g data-part="kitty-skate">
+<path d="M311.3 91L323.8 110 315.4 127 337.2 150 324.6 171 350.2 198 341 240L331 240 341.8 198 317.4 171 330.8 150 310.6 127 320.2 110 310.7 91Z" fill="#b0938e" stroke="none"/><path d="M323 172.6L300 164.9 287 152.2 276 153.2L276 152.8 287 149.8 300 161.1 323 167.4Z" fill="#b0938e" stroke="none"/><g data-part="kitty-skate">
 <g transform="rotate(4 168.5 -36.616935483870975)">
 <g transform="translate(-9 -227) rotate(0) scale(0.7157258064516129 0.7157258064516129)">
 <g transform="translate(0 0) rotate(0) scale(1 1)">
@@ -145,20 +144,8 @@
 <ellipse cx="-14" cy="3" rx="1.9" ry="2" fill="#51424b" stroke="none"/>
 <ellipse cx="14" cy="3" rx="1.9" ry="2" fill="#51424b" stroke="none"/>
 </g>
-<g data-part="shoe" transform="translate(184 439) rotate(-5) scale(1)">
-<path d="M-33 -26C-27 -41 -7 -36 8 -32Q17 -25 33 -23C52 -22 59 7 28 8Q-21 13 -34 4Q-41 -6 -33 -26Z" fill="url(#v36-kitty-skate-shell)" stroke-width="4.1"/>
-<path d="M-34 -7Q-39 1 -33 6Q0 15 39 6Q48 3 46 -5Q13 6 -34 -7Z" fill="url(#v36-kitty-skate-lilPad)" stroke-width="3.3"/>
-<path d="M-32 -30Q-17 -25 8 -34Q19 -27 8 -24Q-18 -14 -33 -23Z" fill="url(#v36-kitty-skate-lilPad)" stroke-width="2.9"/>
-<path d="M13 -19L6 -12M23 -18L17 -12" fill="none" stroke="#9f8183" stroke-width="2.8"/>
-<path d="M23 -22Q36 -22 40 -13L31 -17Z" fill="#fffefc" stroke="none" opacity="0.83"/>
-</g>
-<g data-part="shoe" transform="translate(341 427) rotate(-5) scale(1)">
-<path d="M-33 -26C-27 -41 -7 -36 8 -32Q17 -25 33 -23C52 -22 59 7 28 8Q-21 13 -34 4Q-41 -6 -33 -26Z" fill="url(#v36-kitty-skate-shell)" stroke-width="4.1"/>
-<path d="M-34 -7Q-39 1 -33 6Q0 15 39 6Q48 3 46 -5Q13 6 -34 -7Z" fill="url(#v36-kitty-skate-lilPad)" stroke-width="3.3"/>
-<path d="M-32 -30Q-17 -25 8 -34Q19 -27 8 -24Q-18 -14 -33 -23Z" fill="url(#v36-kitty-skate-lilPad)" stroke-width="2.9"/>
-<path d="M13 -19L6 -12M23 -18L17 -12" fill="none" stroke="#9f8183" stroke-width="2.8"/>
-<path d="M23 -22Q36 -22 40 -13L31 -17Z" fill="#fffefc" stroke="none" opacity="0.83"/>
-</g>
+<g data-part="shoe" transform="translate(173 449.5) rotate(-5) scale(1.06)"><path d="M-22 -35C-13 -45 13 -45 22 -35Q30 -23 29 -9C29 2 14 3.5 0 3.5S-29 2 -29 -9Q-30 -23 -22 -35Z" fill="url(#v36-kitty-skate-shell)" stroke="#50414b" stroke-width="4.2"/><path d="M-26 -12Q0 0 26 -12Q27 -21 22 -29Q19 -12 0 -10Q-14 -9 -26 -12Z" fill="#ecdedc"/><path d="M-22 -35C-13 -45 13 -45 22 -35Q12 -30 0 -30T-22 -35Z" fill="url(#v36-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3"/><path d="M-29.5 -12Q0 1.5 29.5 -12C33 10 -33 10 -29.5 -12Z" fill="url(#v36-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3.4"/><path d="M-9 -25Q0 -21.5 9 -25M-10 -18.5Q0 -15 10 -18.5" fill="none" stroke="#9f8183" stroke-width="2.8"/></g>
+<g data-part="shoe" transform="translate(331 436.5) rotate(-5) scale(1.06)"><path d="M-22 -35C-13 -45 13 -45 22 -35Q30 -23 29 -9C29 2 14 3.5 0 3.5S-29 2 -29 -9Q-30 -23 -22 -35Z" fill="url(#v36-kitty-skate-shell)" stroke="#50414b" stroke-width="4.2"/><path d="M-26 -12Q0 0 26 -12Q27 -21 22 -29Q19 -12 0 -10Q-14 -9 -26 -12Z" fill="#ecdedc"/><path d="M-22 -35C-13 -45 13 -45 22 -35Q12 -30 0 -30T-22 -35Z" fill="url(#v36-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3"/><path d="M-29.5 -12Q0 1.5 29.5 -12C33 10 -33 10 -29.5 -12Z" fill="url(#v36-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3.4"/><path d="M-9 -25Q0 -21.5 9 -25M-10 -18.5Q0 -15 10 -18.5" fill="none" stroke="#9f8183" stroke-width="2.8"/></g>
 
 </g>
 <g transform="translate(6 -45)">
@@ -276,9 +263,9 @@
 </g>
 <g transform="translate(340 204) rotate(0) scale(2.2 2.2)">
 <g transform="translate(0 0) rotate(0) scale(1 1)">
-<path d="M-19-5C-2-3 1-24 19-13Q21-6 12 0Q-1 9-19-5Z" fill="url(#pk-leaf)" stroke="#9d715d" stroke-width="2.1" />
-<path d="M-16-4Q6-4 25-19M3-8l-4-4M9-10l1 6" fill="none" stroke="#966754" stroke-width="1.4" />
-<path d="M-4-8Q2-15 9-15" fill="none" stroke="#ffe6c1" stroke-width="1.5" />
+<path d="M-19-5C-2-3 1-24 19-13Q21-6 12 0Q-1 9-19-5Z" fill="url(#pk-leaf)" stroke="#9d715d" stroke-width="2.1"/>
+<path d="M-16-4Q6-4 25-19M3-8l-4-4M9-10l1 6" fill="none" stroke="#966754" stroke-width="1.4"/>
+<path d="M-4-8Q2-15 9-15" fill="none" stroke="#ffe6c1" stroke-width="1.5"/>
 </g>
 </g>
 <g data-part="kitty-skate">
@@ -411,20 +398,8 @@
 <ellipse cx="-14" cy="3" rx="1.9" ry="2" fill="#51424b" stroke="none"/>
 <ellipse cx="14" cy="3" rx="1.9" ry="2" fill="#51424b" stroke="none"/>
 </g>
-<g data-part="shoe" transform="translate(184 439) rotate(-5) scale(1)">
-<path d="M-33 -26C-27 -41 -7 -36 8 -32Q17 -25 33 -23C52 -22 59 7 28 8Q-21 13 -34 4Q-41 -6 -33 -26Z" fill="url(#v37-kitty-skate-shell)" stroke-width="4.1"/>
-<path d="M-34 -7Q-39 1 -33 6Q0 15 39 6Q48 3 46 -5Q13 6 -34 -7Z" fill="url(#v37-kitty-skate-lilPad)" stroke-width="3.3"/>
-<path d="M-32 -30Q-17 -25 8 -34Q19 -27 8 -24Q-18 -14 -33 -23Z" fill="url(#v37-kitty-skate-lilPad)" stroke-width="2.9"/>
-<path d="M13 -19L6 -12M23 -18L17 -12" fill="none" stroke="#9f8183" stroke-width="2.8"/>
-<path d="M23 -22Q36 -22 40 -13L31 -17Z" fill="#fffefc" stroke="none" opacity="0.83"/>
-</g>
-<g data-part="shoe" transform="translate(341 427) rotate(-5) scale(1)">
-<path d="M-33 -26C-27 -41 -7 -36 8 -32Q17 -25 33 -23C52 -22 59 7 28 8Q-21 13 -34 4Q-41 -6 -33 -26Z" fill="url(#v37-kitty-skate-shell)" stroke-width="4.1"/>
-<path d="M-34 -7Q-39 1 -33 6Q0 15 39 6Q48 3 46 -5Q13 6 -34 -7Z" fill="url(#v37-kitty-skate-lilPad)" stroke-width="3.3"/>
-<path d="M-32 -30Q-17 -25 8 -34Q19 -27 8 -24Q-18 -14 -33 -23Z" fill="url(#v37-kitty-skate-lilPad)" stroke-width="2.9"/>
-<path d="M13 -19L6 -12M23 -18L17 -12" fill="none" stroke="#9f8183" stroke-width="2.8"/>
-<path d="M23 -22Q36 -22 40 -13L31 -17Z" fill="#fffefc" stroke="none" opacity="0.83"/>
-</g>
+<g data-part="shoe" transform="translate(173 449.5) rotate(-5) scale(1.06)"><path d="M-22 -35C-13 -45 13 -45 22 -35Q30 -23 29 -9C29 2 14 3.5 0 3.5S-29 2 -29 -9Q-30 -23 -22 -35Z" fill="url(#v37-kitty-skate-shell)" stroke="#50414b" stroke-width="4.2"/><path d="M-26 -12Q0 0 26 -12Q27 -21 22 -29Q19 -12 0 -10Q-14 -9 -26 -12Z" fill="#ecdedc"/><path d="M-22 -35C-13 -45 13 -45 22 -35Q12 -30 0 -30T-22 -35Z" fill="url(#v37-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3"/><path d="M-29.5 -12Q0 1.5 29.5 -12C33 10 -33 10 -29.5 -12Z" fill="url(#v37-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3.4"/><path d="M-9 -25Q0 -21.5 9 -25M-10 -18.5Q0 -15 10 -18.5" fill="none" stroke="#9f8183" stroke-width="2.8"/></g>
+<g data-part="shoe" transform="translate(331 436.5) rotate(-5) scale(1.06)"><path d="M-22 -35C-13 -45 13 -45 22 -35Q30 -23 29 -9C29 2 14 3.5 0 3.5S-29 2 -29 -9Q-30 -23 -22 -35Z" fill="url(#v37-kitty-skate-shell)" stroke="#50414b" stroke-width="4.2"/><path d="M-26 -12Q0 0 26 -12Q27 -21 22 -29Q19 -12 0 -10Q-14 -9 -26 -12Z" fill="#ecdedc"/><path d="M-22 -35C-13 -45 13 -45 22 -35Q12 -30 0 -30T-22 -35Z" fill="url(#v37-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3"/><path d="M-29.5 -12Q0 1.5 29.5 -12C33 10 -33 10 -29.5 -12Z" fill="url(#v37-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3.4"/><path d="M-9 -25Q0 -21.5 9 -25M-10 -18.5Q0 -15 10 -18.5" fill="none" stroke="#9f8183" stroke-width="2.8"/></g>
 
 </g>
 <g transform="translate(6 -45)">
@@ -545,9 +520,9 @@
 </g>
 <g transform="translate(65 197) rotate(-15) scale(2.2 2.2)">
 <g transform="translate(0 0) rotate(0) scale(1 1)">
-<path d="M-19-5C-2-3 1-24 19-13Q21-6 12 0Q-1 9-19-5Z" fill="url(#pk-leaf)" stroke="#9d715d" stroke-width="2.1" />
-<path d="M-16-4Q6-4 25-19M3-8l-4-4M9-10l1 6" fill="none" stroke="#966754" stroke-width="1.4" />
-<path d="M-4-8Q2-15 9-15" fill="none" stroke="#ffe6c1" stroke-width="1.5" />
+<path d="M-19-5C-2-3 1-24 19-13Q21-6 12 0Q-1 9-19-5Z" fill="url(#pk-leaf)" stroke="#9d715d" stroke-width="2.1"/>
+<path d="M-16-4Q6-4 25-19M3-8l-4-4M9-10l1 6" fill="none" stroke="#966754" stroke-width="1.4"/>
+<path d="M-4-8Q2-15 9-15" fill="none" stroke="#ffe6c1" stroke-width="1.5"/>
 </g>
 </g>
 <g data-part="kitty-skate">
@@ -680,20 +655,8 @@
 <ellipse cx="-14" cy="3" rx="1.9" ry="2" fill="#51424b" stroke="none"/>
 <ellipse cx="14" cy="3" rx="1.9" ry="2" fill="#51424b" stroke="none"/>
 </g>
-<g data-part="shoe" transform="translate(184 439) rotate(-5) scale(1)">
-<path d="M-33 -26C-27 -41 -7 -36 8 -32Q17 -25 33 -23C52 -22 59 7 28 8Q-21 13 -34 4Q-41 -6 -33 -26Z" fill="url(#v38-kitty-skate-shell)" stroke-width="4.1"/>
-<path d="M-34 -7Q-39 1 -33 6Q0 15 39 6Q48 3 46 -5Q13 6 -34 -7Z" fill="url(#v38-kitty-skate-lilPad)" stroke-width="3.3"/>
-<path d="M-32 -30Q-17 -25 8 -34Q19 -27 8 -24Q-18 -14 -33 -23Z" fill="url(#v38-kitty-skate-lilPad)" stroke-width="2.9"/>
-<path d="M13 -19L6 -12M23 -18L17 -12" fill="none" stroke="#9f8183" stroke-width="2.8"/>
-<path d="M23 -22Q36 -22 40 -13L31 -17Z" fill="#fffefc" stroke="none" opacity="0.83"/>
-</g>
-<g data-part="shoe" transform="translate(341 427) rotate(-5) scale(1)">
-<path d="M-33 -26C-27 -41 -7 -36 8 -32Q17 -25 33 -23C52 -22 59 7 28 8Q-21 13 -34 4Q-41 -6 -33 -26Z" fill="url(#v38-kitty-skate-shell)" stroke-width="4.1"/>
-<path d="M-34 -7Q-39 1 -33 6Q0 15 39 6Q48 3 46 -5Q13 6 -34 -7Z" fill="url(#v38-kitty-skate-lilPad)" stroke-width="3.3"/>
-<path d="M-32 -30Q-17 -25 8 -34Q19 -27 8 -24Q-18 -14 -33 -23Z" fill="url(#v38-kitty-skate-lilPad)" stroke-width="2.9"/>
-<path d="M13 -19L6 -12M23 -18L17 -12" fill="none" stroke="#9f8183" stroke-width="2.8"/>
-<path d="M23 -22Q36 -22 40 -13L31 -17Z" fill="#fffefc" stroke="none" opacity="0.83"/>
-</g>
+<g data-part="shoe" transform="translate(173 449.5) rotate(-5) scale(1.06)"><path d="M-22 -35C-13 -45 13 -45 22 -35Q30 -23 29 -9C29 2 14 3.5 0 3.5S-29 2 -29 -9Q-30 -23 -22 -35Z" fill="url(#v38-kitty-skate-shell)" stroke="#50414b" stroke-width="4.2"/><path d="M-26 -12Q0 0 26 -12Q27 -21 22 -29Q19 -12 0 -10Q-14 -9 -26 -12Z" fill="#ecdedc"/><path d="M-22 -35C-13 -45 13 -45 22 -35Q12 -30 0 -30T-22 -35Z" fill="url(#v38-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3"/><path d="M-29.5 -12Q0 1.5 29.5 -12C33 10 -33 10 -29.5 -12Z" fill="url(#v38-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3.4"/><path d="M-9 -25Q0 -21.5 9 -25M-10 -18.5Q0 -15 10 -18.5" fill="none" stroke="#9f8183" stroke-width="2.8"/></g>
+<g data-part="shoe" transform="translate(331 436.5) rotate(-5) scale(1.06)"><path d="M-22 -35C-13 -45 13 -45 22 -35Q30 -23 29 -9C29 2 14 3.5 0 3.5S-29 2 -29 -9Q-30 -23 -22 -35Z" fill="url(#v38-kitty-skate-shell)" stroke="#50414b" stroke-width="4.2"/><path d="M-26 -12Q0 0 26 -12Q27 -21 22 -29Q19 -12 0 -10Q-14 -9 -26 -12Z" fill="#ecdedc"/><path d="M-22 -35C-13 -45 13 -45 22 -35Q12 -30 0 -30T-22 -35Z" fill="url(#v38-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3"/><path d="M-29.5 -12Q0 1.5 29.5 -12C33 10 -33 10 -29.5 -12Z" fill="url(#v38-kitty-skate-lilPad)" stroke="#50414b" stroke-width="3.4"/><path d="M-9 -25Q0 -21.5 9 -25M-10 -18.5Q0 -15 10 -18.5" fill="none" stroke="#9f8183" stroke-width="2.8"/></g>
 
 </g>
 <g transform="translate(6 -45)">

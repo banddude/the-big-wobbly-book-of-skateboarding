@@ -198,7 +198,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/check.svg",
       "alt": "Bunny closes her eyes and touches her helmet while a tiny worm in a tiny helmet watches.",
       "art": "center",
-      "width": "55",
+      "width": "62",
       "body": "**One last check**\n\nKeep both feet on the ground. Can you do this with your eyes shut?\n\nTap your helmet. Check the buckle. Touch your elbow pads. Tap your wrist guards together. Give each knee pad a knock. Wiggle all ten toes.\n\n![art]\n\nOpen your eyes. Who’s wearing the smallest helmet?\n\n~~ Where would he put his knee pads?\n\n> Grown-ups, if you’re riding too, put your gear on first. Let your kid check your buckle."
     },
     "15-helmet-poem.md": {
@@ -518,7 +518,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/daisies.svg",
       "alt": "Two white daisies, five petals each, in the grass where Bunny and Squirrel sat together.",
       "art": "center",
-      "width": "90",
+      "width": "82",
       "body": "*On the way home, Squirrel stops.*\n*“Bunny, look!”*\n\n![art]\n\n*“It’s those two daisies from the day*\n*I fell and skinned my knee.*\n*I counted all the petals while*\n*you sat right there with me.”*\n\n*“Ten,” says Bunny.*\n*“I was counting, too.”*"
     },
     "45-home.md": {

@@ -9,7 +9,6 @@
 <linearGradient id="wb-rim" x2=".4" y2="1"><stop offset="0.000" stop-color="#89747c"/><stop offset="0.500" stop-color="#654f5b"/><stop offset="1.000" stop-color="#433846"/></linearGradient>
 <linearGradient id="wb-strap" x2=".4" y2="1"><stop offset="0.000" stop-color="#a39397"/><stop offset="0.500" stop-color="#6a5962"/><stop offset="1.000" stop-color="#5e4d56"/></linearGradient>
 <linearGradient id="wb-rubber" x2=".4" y2="1"><stop offset="0.000" stop-color="#836e79"/><stop offset="0.500" stop-color="#6b545f"/><stop offset="1.000" stop-color="#4e3f4c"/></linearGradient>
-<linearGradient id="wb-sole" x2=".4" y2="1"><stop offset="0.000" stop-color="#fff4dd"/><stop offset="1.000" stop-color="#e4c6b3"/></linearGradient>
 <linearGradient id="wb-tread" x2=".4" y2="1"><stop offset="0.000" stop-color="#867c84"/><stop offset="0.500" stop-color="#625b65"/><stop offset="1.000" stop-color="#554e57"/></linearGradient>
 <linearGradient id="wb-ply" x2=".4" y2="1"><stop offset="0.000" stop-color="#ffe5c4"/><stop offset="1.000" stop-color="#cfaa91"/></linearGradient>
 <linearGradient id="wb-metal" x2=".4" y2="1"><stop offset="0.000" stop-color="#dacdc9"/><stop offset="0.500" stop-color="#907e86"/><stop offset="1.000" stop-color="#74646c"/></linearGradient></defs>
@@ -17,8 +16,8 @@
 <g transform="translate(178 567) rotate(0) scale(1.09 1.2857142857142858)">
 <path d="M-100 0C-81 -9 -31 -7 5 -7S100 -6 98 0Q102 5 48 5C24 7 -24 8 -37 6Q-103 5 -100 0" fill="#e7d8ce"/>
 </g>
-<g transform="translate(157 5) rotate(17) scale(1 1)">
-<g transform="translate(111 423) rotate(4) scale(0.97 0.97)">
+<g transform="translate(157 5) rotate(17) scale(1 1) translate(9.1 0.7) scale(0.93)">
+<g data-part="arm"><path d="M103.2 282Q56.5 270.4 15.6 245.1L-7.6 278.9Q36.6 312 88.8 330Z" fill="url(#wb-sweater)" stroke="none"/><path d="M89.3 328.3Q37.3 310.5 -6.8 277.7L-0.9 269.1Q40.4 304.1 89.3 328.3Z" fill="#d48899" stroke="none"/><path d="M103.2 282Q56.5 270.4 15.6 245.1M88.8 330Q36.6 312 -7.6 278.9" fill="none" stroke="#50414b" stroke-width="4.2"/><g transform="translate(-16.6 247.8) rotate(-325.5) scale(-1 1)"><path d="M-19 -12C-16 -19 -11 -21 -6 -20C-9 -33 9 -35 11 -20C21 -16 26 -6 24 4C21 18 7 23 -5 21C-14 20 -20 13 -20 5Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.1"/><path d="M-17 8Q3 16 21 3Q17 16 4 18.5Q-11 20 -17 8Z" fill="#ecdedc"/><path d="M11 -20Q11 -14 6 -11" fill="none" stroke="#50414b" stroke-width="3.2"/></g><g transform="translate(2.8 261.2) rotate(-325.5) scale(1 1)"><path d="M-8 -23.5Q0 -26.5 8 -23Q3 0 9 22Q1 25.5 -7 23.5Q-12 1 -8 -23.5Z" fill="url(#wb-strap)" stroke="#50414b" stroke-width="3.1"/><path d="M-9 -10Q0 -13 5 -11L6 9Q-3 12.5 -9 9.5Z" fill="url(#wb-metal)" stroke="#50414b" stroke-width="2.4"/><path d="M-5 -6L-4.5 2" fill="none" stroke="#fcf8f5" stroke-width="1.8"/></g></g><g data-part="arm"><path d="M187.7 328.9Q235.8 331.1 279.6 311L264.4 273Q229.1 284.7 192.3 279.1Z" fill="url(#wb-sweater)" stroke="none"/><path d="M187.9 327.2Q235.6 329.4 279.1 309.7L275.2 300Q234.5 322.3 187.9 327.2Z" fill="#d48899" stroke="none"/><path d="M187.7 328.9Q235.8 331.1 279.6 311M192.3 279.1Q229.1 284.7 264.4 273" fill="none" stroke="#50414b" stroke-width="4.2"/><g transform="translate(295.2 282.7) rotate(-21.9) scale(1 1)"><path d="M-19 -12C-16 -19 -11 -21 -6 -20C-9 -33 9 -35 11 -20C21 -16 26 -6 24 4C21 18 7 23 -5 21C-14 20 -20 13 -20 5Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.1"/><path d="M-17 8Q3 16 21 3Q17 16 4 18.5Q-11 20 -17 8Z" fill="#ecdedc"/><path d="M11 -20Q11 -14 6 -11" fill="none" stroke="#50414b" stroke-width="3.2"/></g><g transform="translate(273.4 291.4) rotate(-21.9) scale(-1 1)"><path d="M-8 -23.5Q0 -26.5 8 -23Q3 0 9 22Q1 25.5 -7 23.5Q-12 1 -8 -23.5Z" fill="url(#wb-strap)" stroke="#50414b" stroke-width="3.1"/><path d="M-9 -10Q0 -13 5 -11L6 9Q-3 12.5 -9 9.5Z" fill="url(#wb-metal)" stroke="#50414b" stroke-width="2.4"/><path d="M-5 -6L-4.5 2" fill="none" stroke="#fcf8f5" stroke-width="1.8"/></g></g><path d="M69.2 366 69.2 400C73.2 387 116.5 384 130.5 384C144.5 384 187.9 387 191.9 400L191.9 366Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.2"/><path d="M78.1 329.2Q26.9 366.5 35.3 407.4L74.9 401.7Q75.5 388.1 105.9 370.8Z" fill="url(#wb-fur)" stroke="none"/><path d="M104.9 369.3Q73.8 387.3 73.5 401.9L63.4 403.4Q66.2 384 104.9 369.3Z" fill="#ecdedc" stroke="none"/><path d="M78.1 329.2Q26.9 366.5 35.3 407.4M105.9 370.8Q75.5 388.1 74.9 401.7" fill="none" stroke="#50414b" stroke-width="4.2"/><path d="M162.4 367.7Q182.5 384.2 177.2 400.5L212.9 418.4Q237.3 375.2 197.6 332.3Z" fill="url(#wb-fur)" stroke="none"/><path d="M196.4 333.5Q235.4 375.6 211.7 417.8L202.6 413.2Q226.9 376.9 196.4 333.5Z" fill="#ecdedc" stroke="none"/><path d="M162.4 367.7Q182.5 384.2 177.2 400.5M197.6 332.3Q237.3 375.2 212.9 418.4" fill="none" stroke="#50414b" stroke-width="4.2"/><g data-part="shoe" transform="translate(54.3 429.6) rotate(2) scale(0.92)"><path d="M-22 -35C-13 -45 13 -45 22 -35Q30 -23 29 -9C29 2 14 3.5 0 3.5S-29 2 -29 -9Q-30 -23 -22 -35Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.2"/><path d="M-26 -12Q0 0 26 -12Q27 -21 22 -29Q19 -12 0 -10Q-14 -9 -26 -12Z" fill="#ecdedc"/><path d="M-22 -35C-13 -45 13 -45 22 -35Q12 -30 0 -30T-22 -35Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3"/><path d="M-29.5 -12Q0 1.5 29.5 -12C33 10 -33 10 -29.5 -12Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3.4"/><path d="M-9 -25Q0 -21.5 9 -25M-10 -18.5Q0 -15 10 -18.5" fill="none" stroke="#9f8183" stroke-width="2.8"/></g><g data-part="shoe" transform="translate(194.2 434.4) rotate(2) scale(0.92)"><path d="M-22 -35C-13 -45 13 -45 22 -35Q30 -23 29 -9C29 2 14 3.5 0 3.5S-29 2 -29 -9Q-30 -23 -22 -35Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.2"/><path d="M-26 -12Q0 0 26 -12Q27 -21 22 -29Q19 -12 0 -10Q-14 -9 -26 -12Z" fill="#ecdedc"/><path d="M-22 -35C-13 -45 13 -45 22 -35Q12 -30 0 -30T-22 -35Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3"/><path d="M-29.5 -12Q0 1.5 29.5 -12C33 10 -33 10 -29.5 -12Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3.4"/><path d="M-9 -25Q0 -21.5 9 -25M-10 -18.5Q0 -15 10 -18.5" fill="none" stroke="#9f8183" stroke-width="2.8"/></g><g data-part="knee-pad" transform="translate(59.4 379.3) rotate(6) scale(0.82)"><path d="M-31 -12Q-32 -24 -22 -25Q2 -32 24 -24Q32 -20 31 -9L29 13Q27 25 13 26L-19 24Q-29 23 -30 11Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="4.6"/><path d="M-28.5 -9H29.5L28.5 7H-28.5Z" fill="#855b6d" opacity="0.28"/><path d="M-23 0Q-22 -21 -1 -21Q23 -21 23 -1Q23 19 0 19Q-23 19 -23 0Z" fill="url(#wb-helmet)" stroke="#50414b" stroke-width="3.6"/><ellipse cx="-9" cy="-10" rx="7" ry="4" transform="rotate(-33 -9 -10)" fill="#fffefa" opacity="0.8"/><ellipse cx="-13" cy="4" rx="2" ry="2.1" fill="#50414b"/><ellipse cx="13" cy="4" rx="2" ry="2.1" fill="#50414b"/></g><g data-part="knee-pad" transform="translate(201.7 381.7) rotate(-7) scale(0.82)"><path d="M-31 -12Q-32 -24 -22 -25Q2 -32 24 -24Q32 -20 31 -9L29 13Q27 25 13 26L-19 24Q-29 23 -30 11Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="4.6"/><path d="M-28.5 -9H29.5L28.5 7H-28.5Z" fill="#855b6d" opacity="0.28"/><path d="M-23 0Q-22 -21 -1 -21Q23 -21 23 -1Q23 19 0 19Q-23 19 -23 0Z" fill="url(#wb-helmet)" stroke="#50414b" stroke-width="3.6"/><ellipse cx="-9" cy="-10" rx="7" ry="4" transform="rotate(-33 -9 -10)" fill="#fffefa" opacity="0.8"/><ellipse cx="-13" cy="4" rx="2" ry="2.1" fill="#50414b"/><ellipse cx="13" cy="4" rx="2" ry="2.1" fill="#50414b"/></g><g transform="translate(122 458) rotate(2) scale(.97)">
 <path d="M-134 -18C-136 -52 -102 -61 -81 -42Q-67 -31 -32 -33L63 -32C92 -33 99 -42 117 -38C144 -35 146 -1 124 13Q109 26 72 24L-95 25Q-131 26 -134 -18Z" fill="url(#wb-ply)" stroke="#50414b" stroke-width="4.6"/>
 <path d="M-132 -10Q-131 -47 -100 -40Q-74 -23 -50 -24L66 -24Q100 -30 118 -30C143 -28 136 9 107 18Q94 23 55 23L-104 22Q-129 21 -132 -10Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3.8"/>
 <path d="M-120 -22Q-116 -32 -104 -31M100 15L114 10" fill="none" stroke="#f5c6c7" stroke-width="3.1"/>
@@ -58,66 +57,7 @@
 <path d="M-7 -7Q-12 -3 -10 2" fill="none" stroke="#af98a1" stroke-width="1.7"/>
 </g>
 </g>
-</g>
-<g transform="rotate(28 49 295)">
-<path d="M62 294Q34 285 9 276C-5 275 -20 313 -1 318L70 337" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="4.2"/>
-<path d="M-3 308Q30 327 68 320L68 334L-1 316Z" fill="#d48899"/>
-<g transform="translate(7 299) rotate(11) scale(1 1)">
-<path d="M-6 -23Q-1 -26 7 -22Q0 -4 9 20Q2 24 -5 23Q-12 3 -6 -23Z" fill="url(#wb-strap)" stroke="#50414b" stroke-width="2.9"/>
-<path d="M-8 -10Q0 -13 4 -11L6 9Q-4 13 -9 9Z" fill="url(#wb-metal)" stroke="#50414b" stroke-width="2.5"/>
-<path d="M-5 -6L-4 2" fill="none" stroke="#fcf8f5" stroke-width="1.7"/>
-</g>
-<path d="M2 283C-15 265 -37 278 -36 294C-38 314 -14 324 -3 313Q0 298 2 283Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.1"/>
-<path d="M-32 300Q-20 312 -5 303L-5 312Q-23 320 -32 300" fill="#ecdedc"/>
-</g>
-<path d="M63 261C44 267 34 286 46 300Q43 331 65 354Q61 364 82 369C145 384 206 365 217 338Q222 327 213 320C222 310 230 285 223 269Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="4.2"/>
-<path d="M213 277C219 316 188 349 121 356C168 357 208 340 214 313L222 286Z" fill="#d48899"/>
-<path d="M66 354C100 366 197 362 214 321" fill="none" stroke="#50414b" stroke-width="3.9"/>
-<path d="M80 365Q124 375 166 363" fill="none" stroke="#f7c1c2" stroke-width="2.4"/>
-<path d="M86 358C77 346 80 334 85 324Q108 327 135 323Q140 342 157 354C130 359 110 361 86 358" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3.5"/>
-<path d="M88 329L117 331M60 302Q71 311 83 310M134 309C175 312 213 296 220 276" fill="none" stroke="#b36a80" stroke-width="2.5"/>
-<path d="M93 308Q93 326 96 332 M115 308Q114 320 120 332" fill="none" stroke="#50414b" stroke-width="10.6"/>
-<path d="M93 308Q93 326 96 332 M115 308Q114 320 120 332" fill="none" stroke="#fcf8f5" stroke-width="4.8"/>
-<g transform="rotate(-22 195 303)">
-<path d="M200 281Q231 288 256 299Q271 312 254 341C247 346 206 341 177 321" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="4.1"/>
-<path d="M187 324Q234 340 251 320L246 340Q218 340 187 324" fill="#d48899"/>
-<g transform="translate(238 317) rotate(16) scale(1.03 1.03)">
-<path d="M-6 -23Q-1 -26 7 -22Q0 -4 9 20Q2 24 -5 23Q-12 3 -6 -23Z" fill="url(#wb-strap)" stroke="#50414b" stroke-width="2.9"/>
-<path d="M-8 -10Q0 -13 4 -11L6 9Q-4 13 -9 9Z" fill="url(#wb-metal)" stroke="#50414b" stroke-width="2.5"/>
-<path d="M-5 -6L-4 2" fill="none" stroke="#fcf8f5" stroke-width="1.7"/>
-</g>
-<path d="M243 333C244 311 250 302 258 302C291 303 292 351 255 345Q245 342 243 333Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4"/>
-<path d="M246 329Q258 347 280 324Q279 344 259 344Q242 340 246 329" fill="#ecdedc"/>
-</g>
-<path d="M77 331Q26 312 12 350L43 383L80 365Q110 390 152 370Q196 354 181 330Q145 338 111 338Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.2"/>
-<g transform="translate(38 344) rotate(7) scale(0.95 0.95)">
-<path d="M-26 -8Q-19 -16 -1 -15L23 -12L23 9Q-6 16 -24 12Z" fill="url(#wb-rim)" stroke="#50414b" stroke-width="3"/>
-<path d="M-20 -10C-16 -24 19 -22 18 -5C22 7 14 15 3 16Q-23 18 -20 -10Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3"/>
-<path d="M-14 -6C-13 -16 13 -16 12 -3C14 10 -13 14 -14 -6Z" fill="url(#wb-helmet)" stroke="#a25e70" stroke-width="2.3"/>
-<path d="M-10 -5Q-9 -9 -4 -9" fill="none" stroke="#fae2d8" stroke-width="2.7"/>
-</g>
-<g transform="translate(38 387) rotate(4) scale(1.14 1.14)">
-<path d="M-37 -6Q-38 -18 -17 -23Q-12 -32 0 -35L21 -32Q26 -22 27 -8Q25 -2 19 0L-28 0Q-35 -1 -37 -6Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="3.8"/>
-<path d="M-33 -4Q14 -4 20 -29L25 -10L21 -3Z" fill="#ecdedc"/>
-<path d="M-37 -8Q-14 -4 26 -9L25 -1C21 3 -29 5 -35 0Z" fill="url(#wb-sole)" stroke="#50414b" stroke-width="2.8"/>
-<path d="M-17 -21L-10 -17M-10 -26L-4 -21" fill="none" stroke="#9b7f83" stroke-width="2.4"/>
-<path d="M-4 -29Q9 -26 21 -30" fill="none" stroke="#d48899" stroke-width="3.7"/>
-</g>
-<path d="M157 366Q138 330 104 341Q84 347 94 365L111 391L148 385" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.1"/>
-<g transform="translate(117 354) rotate(-12) scale(0.99 0.99)">
-<path d="M-26 -8Q-19 -16 -1 -15L23 -12L23 9Q-6 16 -24 12Z" fill="url(#wb-rim)" stroke="#50414b" stroke-width="3"/>
-<path d="M-20 -10C-16 -24 19 -22 18 -5C22 7 14 15 3 16Q-23 18 -20 -10Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3"/>
-<path d="M-14 -6C-13 -16 13 -16 12 -3C14 10 -13 14 -14 -6Z" fill="url(#wb-helmet)" stroke="#a25e70" stroke-width="2.3"/>
-<path d="M-10 -5Q-9 -9 -4 -9" fill="none" stroke="#fae2d8" stroke-width="2.7"/>
-</g>
-<g transform="translate(120 393) rotate(4) scale(-1.12 1.12)">
-<path d="M-37 -6Q-38 -18 -17 -23Q-12 -32 0 -35L21 -32Q26 -22 27 -8Q25 -2 19 0L-28 0Q-35 -1 -37 -6Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="3.8"/>
-<path d="M-33 -4Q14 -4 20 -29L25 -10L21 -3Z" fill="#ecdedc"/>
-<path d="M-37 -8Q-14 -4 26 -9L25 -1C21 3 -29 5 -35 0Z" fill="url(#wb-sole)" stroke="#50414b" stroke-width="2.8"/>
-<path d="M-17 -21L-10 -17M-10 -26L-4 -21" fill="none" stroke="#9b7f83" stroke-width="2.4"/>
-<path d="M-4 -29Q9 -26 21 -30" fill="none" stroke="#d48899" stroke-width="3.7"/>
-</g>
-<g data-part="baby-skate-bunny">
+</g><path d="M63 261C44 267 34 286 46 300Q43 331 65 354Q61 364 82 369C145 384 206 365 217 338Q222 327 213 320C222 310 230 285 223 269Z" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="4.2"/><path d="M213 277C219 316 188 349 121 356C168 357 208 340 214 313L222 286Z" fill="#d48899"/><path d="M66 354C100 366 197 362 214 321" fill="none" stroke="#50414b" stroke-width="3.9"/><path d="M80 365Q124 375 166 363" fill="none" stroke="#f7c1c2" stroke-width="2.4"/><path d="M86 358C77 346 80 334 85 324Q108 327 135 323Q140 342 157 354C130 359 110 361 86 358" fill="url(#wb-sweater)" stroke="#50414b" stroke-width="3.5"/><path d="M88 329L117 331M60 302Q71 311 83 310M134 309C175 312 213 296 220 276" fill="none" stroke="#b36a80" stroke-width="2.5"/><path d="M93 308Q93 326 96 332 M115 308Q114 320 120 332" fill="none" stroke="#50414b" stroke-width="10.6"/><path d="M93 308Q93 326 96 332 M115 308Q114 320 120 332" fill="none" stroke="#fcf8f5" stroke-width="4.8"/><g data-part="baby-skate-bunny">
 <g transform="rotate(3 109 296)">
 <g transform="rotate(5 88 107)">
 <path d="M65 112C65 66 104 -2 151 3C193 8 182 59 137 109Z" fill="url(#wb-fur)" stroke="#50414b" stroke-width="4.6"/>
@@ -160,8 +100,6 @@
 <path d="M81 236L81 240M67 238Q72 247 81 237Q90 249 99 241" fill="none" stroke="#50414b" stroke-width="4.1"/>
 <path d="M74 230C74 225 91 227 89 232C86 239 74 237 74 230" fill="#50414b"/>
 </g>
-</g>
-</g>
-<path d="M33 488L40 466M45 499L54 476M352 361L373 356M354 375L368 377" fill="none" stroke="#d9938b" stroke-width="4"/>
-</g>
+</g></g>
+<path d="M33 488L40 466M45 499L54 476M385 342L403 334M387 357L404 357" fill="none" stroke="#db8c88" stroke-width="4"/></g>
 </svg>
