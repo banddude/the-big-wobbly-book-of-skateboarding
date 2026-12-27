@@ -140,6 +140,7 @@ body:has(#detail[open]) {overflow:hidden}
 .spine {writing-mode:vertical-rl; display:flex; justify-content:space-around; align-items:center;
   background:var(--pine);color:var(--paper);font:bold min(1.58vw,21px) var(--serif)}
 #urgent .pg,#care .pg {font-size:max(1rem,2.53cqi); --space:.4em}
+#urgent .pg {line-height:1.28; --space:.32em}
 #urgent .kicker,#care .kicker {margin-bottom:.2em}
 #urgent h2,#care h2 {font-size:max(1.64rem,4.9cqi)}
 #board .art {margin:.32em auto}
