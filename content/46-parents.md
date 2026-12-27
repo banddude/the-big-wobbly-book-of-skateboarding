@@ -13,17 +13,15 @@ width: 43
 
 *I saw you flinch*
 
-I did too.
+Of course you did. Skateboarding involves concrete and gravity, and your child is made of soft, breakable materials that you love very much.
 
 ![art]
 
-Watch Turtle’s dad. He’s taking the turn, too.
-
-With his shoulders.
+Look at Turtle’s dad. He brought the first aid kit. When Turtle turns, so do Dad’s shoulders.
 
 Under five, let them skate their fingers across the book. When they’re old enough and ready to ride, check the gear and the ground. Stay close and clear of their path.
 
-Now watch what they’re watching.
+Then watch. They’ll ask if you saw. Pick one thing and tell them.
 
 “Yesterday you had to look down to find those bolts.”
 

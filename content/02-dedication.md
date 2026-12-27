@@ -7,10 +7,12 @@ img: assets/illustrations/rest.svg
 alt: Bunny sits quietly on her skateboard with her eyes closed.
 ---
 
-*For the kid who fell down.*
+*For everyone who ever fell down*
 
-*And the kid who sat down*
+*and got back up.*
 
-*right there in the dirt*
+*And for everyone who fell down*
 
-*to keep them company.*
+*and sat there for a while.*
+
+*That’s okay too.*

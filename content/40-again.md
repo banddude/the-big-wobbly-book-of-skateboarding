@@ -13,19 +13,17 @@ type: moment
 
 Both of them.
 
-Kitty looks up. There’s Bunny, right by the leaf.
+Kitty’s trying her turn again. She looks up. There’s Bunny, right by the leaf.
 
 ![art]
 
 Soft knees. A little weight on her toes.
 
-There’s the crack.
+There’s the crack. *Both feet on.*
 
-There’s the leaf.
+There’s the leaf. *Both feet on.*
 
-She’s past the leaf.
-
-*Both feet are still on.*
+Past the leaf. *Both feet on!*
 
 All the way around the turn.
 

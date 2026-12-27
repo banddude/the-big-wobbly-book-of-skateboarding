@@ -10,6 +10,8 @@ The [manifest](content/manifest.json) orders the 56 pages, including the covers.
 
 Run `node build-content-data.js` after editing the manuscript. Commit the regenerated `content-data.js` with the source changes. Run `node build-content-data.js --check` to verify the manifest, page sequence, assets, links and generated copy.
 
+- Some lines set up later ones, so change them together. On page 5, Bunny has fallen down more than anybody and one of Kitty’s feet always slips off the board. Turtle saves a hooray on page 31, and the reader lets one out on page 41. Squirrel is done “forever” on page 32 and back on page 36. She counts ten petals on page 33, and Bunny knows the number on page 44.
+- The dedication and the poems on pages 15, 23, 45 and 47 are built on Mike’s original lines. The story ends on “However wobbly, you belong,” and “LOOK at their face” comes right after it for the grown-ups. Both are author decisions in the [editorial review](content/notes/editorial-review-synthesis.md).
 - Use one blank line between paragraphs. On a poem page, each line is a verse line and a blank line starts a stanza.
 - A bold block is a heading. A capitalized chapter marker followed by an italic block makes a chapter opening.
 - Use `- ` for list items, `> ` for a grown-up note and `~~ ` for a pull quote.

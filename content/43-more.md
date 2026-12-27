@@ -21,6 +21,6 @@ Past the first page.
 
 Past the last page.
 
-“Duck?”
+“How far was that?” calls Bunny.
 
 ~~ “I’m going to need another book.”

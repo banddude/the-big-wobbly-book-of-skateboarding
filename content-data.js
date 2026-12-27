@@ -76,7 +76,7 @@ const CONTENT_DATA = {
       "type": "dedication",
       "img": "assets/illustrations/rest.svg",
       "alt": "Bunny sits quietly on her skateboard with her eyes closed.",
-      "body": "*For the kid who fell down.*\n\n*And the kid who sat down*\n\n*right there in the dirt*\n\n*to keep them company.*"
+      "body": "*For everyone who ever fell down*\n\n*and got back up.*\n\n*And for everyone who fell down*\n\n*and sat there for a while.*\n\n*That’s okay too.*"
     },
     "03-begin.md": {
       "label": "Two fingers",
@@ -102,9 +102,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/crew.svg",
       "alt": "From left to right, Duck with his rock, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.",
       "art": "center",
-      "width": "100",
+      "width": "94",
       "density": "roomy",
-      "body": "**Roll call**\n\n“I call first!” says **Squirrel**.\n\n“I call last!” says **Turtle**.\n\n“You can’t call last,” says **Duck**.\n\n“I just did.”\n\n![art]\n\n**Kitty** wants to get all the way around one turn with both feet on the board.\n\n**Baby Skate Bunny** is teaching the class.\n\n**Jay** has an excellent outside voice.\n\n~~ You’re in charge of the wheels."
+      "body": "**Roll call**\n\n“I call first!” says **Squirrel**.\n\n“I call last!” says **Turtle**.\n\n“You can’t call last,” says **Duck**.\n\n“I just did.”\n\n![art]\n\n**Kitty** wants to get all the way around one turn with both feet on the board. So far, one foot always slips off.\n\n**Baby Skate Bunny** is teaching the class. She’s fallen down more than anybody. That’s how she learned.\n\n**Jay** has an excellent outside voice.\n\n~~ You’re in charge of the wheels."
     },
     "06-board.md": {
       "label": "The skateboard",
@@ -203,7 +203,7 @@ const CONTENT_DATA = {
       "body": "**One last check**\n\nKeep both feet on the ground. Can you do this with your eyes shut?\n\nTap your helmet. Check the buckle. Touch your elbow pads. Tap your wrist guards together. Give each knee pad a knock. Wiggle all ten toes.\n\n![art]\n\nOpen your eyes. Who’s wearing the smallest helmet?\n\n~~ Where does he keep his knees?\n\n> Grown-ups, if you’re riding too, put your gear on first. Let your kid check your buckle."
     },
     "15-helmet-poem.md": {
-      "label": "What goes back?",
+      "label": "The best thing we brought",
       "page": "15",
       "id": "helmet-poem",
       "type": "poem",
@@ -211,7 +211,7 @@ const CONTENT_DATA = {
       "alt": "Bunny brings a lunch bag. Duck stands beside the water bottle. Both have their helmets on.",
       "art": "center",
       "width": "44",
-      "body": "*Click goes Duck’s buckle.*\n*Zip goes the pack.*\n*Out comes a sandwich.*\n*Half goes back.*\n\n*Click goes Bunny’s.*\n*Zip goes the pack.*\n*Out comes the other half.*\n*What goes back?*\n\n![art]\n\n*“The crusts,” says Duck.*"
+      "body": "*A helmet on your head, my dear,*\n*and knee pads on your knees.*\n*Some wrist guards and some elbow gear,*\n*now fall down as you please!*\n\n*We packed a lunch. We packed a drink.*\n*We packed a cookie, too.*\n*The best thing that we brought, I think,*\n*is in that helmet. You.*\n\n![art]\n\n*“What kind of cookie?” asks Duck.*"
     },
     "16-stance.md": {
       "label": "Before you roll",
@@ -294,7 +294,7 @@ const CONTENT_DATA = {
       "alt": "Duck gets so low that an ant has to stop and wait.",
       "art": "center",
       "width": "70",
-      "body": "*Down goes Duck.*\n*Out go his feet.*\n*Down goes his belly.*\n\n*Beep.*\n\n![art]\n\n*Beep beep.*\n*BEEEEEEEEEP!*\n\n*“Excuse me,” says Ant.*\n*“Your tummy’s parked on my street.”*"
+      "body": "*If you should fall (and you will fall),*\n*remember what to do:*\n*Get low. Stay loose. Protect your head.*\n*We’ll come and check on you.*\n\n![art]\n\n*“Turtle!” Duck gets down so low*\n*his tummy’s on the ground.*\n*“Beep beep!” says Ant. “You’re on my road!*\n*I’ll have to go around!”*"
     },
     "24-ride.md": {
       "label": "Your first ride",
@@ -377,9 +377,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/race.svg",
       "alt": "Turtle rolls past a little snail carrying a checkered flag at the edge of the grass.",
       "art": "center",
-      "width": "75",
+      "width": "72",
       "type": "moment",
-      "body": "**The race**\n\nTurtle, who called last, just passed somebody.\n\n![art]\n\nAt the finish line he waits for Snail.\n\nAnd waits.\n\nHe takes an enormous breath.\n\n“What are you doing?” asks Duck.\n\n~~ “Saving her a hooray.”"
+      "body": "**The race**\n\nRemember how Turtle called last? He just passed somebody.\n\n![art]\n\nAt the finish line he stops and waits for Snail.\n\nAnd waits.\n\nHe takes an enormous breath.\n\n“What are you doing?” asks Duck.\n\n“Saving a hooray,” says Turtle.\n\n~~ “For when she gets here.”"
     },
     "32-hard.md": {
       "label": "The hard parts",
@@ -389,9 +389,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/paw.svg",
       "alt": "Squirrel sits in the grass with tears on her cheeks. Bunny takes her paw.",
       "art": "side",
-      "width": "43",
+      "width": "40",
       "density": "roomy",
-      "body": "**CHAPTER 6**\n\n*The hard parts*\n\n![art]\n\nSquirrel is right in the middle of saying, “This is the most fun I’ve ever…”\n\nThen she falls.\n\nShe cries while her grown-up checks her over and puts a bandage on her knee.\n\n“I’m done,” she says.\n\n“Okay,” says Bunny.\n\n“But I was having fun.”\n\n“I know.”\n\n~~ “Can I be done and still have had fun?”\n\n“Yep,” says Bunny.\n\n> Tell your grown-up what hurts before you get up. Hit your head? You’re done for the day. Ask them to check [first aid](#urgent)."
+      "body": "**CHAPTER 6**\n\n*The hard parts*\n\n![art]\n\nSquirrel is right in the middle of saying, “This is the most fun I’ve ever…”\n\nThen she falls.\n\nShe cries while her grown-up checks her over and bandages her knee.\n\n“I saw you fall,” says Bunny.\n\n“I’m done skating,” says Squirrel. “Forever.”\n\n“Okay,” says Bunny.\n\n“But I was having fun.”\n\n“I know.”\n\n~~ “Can I be done and still have had fun?”\n\n“Yep,” says Bunny.\n\n> Tell your grown-up what hurts before you get up. Hit your head? You’re done for the day. Ask them to check [first aid](#urgent)."
     },
     "33-sit.md": {
       "label": "A big bit",
@@ -401,8 +401,8 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/sit.svg",
       "alt": "Squirrel touches the bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.",
       "art": "center",
-      "width": "56",
-      "body": "*“Does it hurt a little bit?”*\n*“A big bit.”*\n\n*“Want me to sit a little bit?”*\n*“A big bit.”*\n\n![art]\n\n*“Bunny?”*\n*“Mm?”*\n*“A little bit closer.”*"
+      "width": "49",
+      "body": "*“Does it hurt a little bit?” asks Bunny.*\n*“A big bit,” says Squirrel.*\n\n*“Want me to sit a little bit?”*\n*“A big bit.”*\n\n![art]\n\n*So Bunny sits. They don’t say much.*\n*Two daisies grow nearby.*\n*And Squirrel counts the petals (ten)*\n*until her cheeks are dry.*\n\n*“Bunny? Scoot a little bit closer.”*"
     },
     "34-kitty.md": {
       "label": "One whole Kitty",
@@ -411,9 +411,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/measure.svg",
       "alt": "Kitty stretches out on the grass, her tail at the crack and her whiskers reaching for the leaf.",
       "art": "center",
-      "width": "67",
+      "width": "64",
       "density": "roomy",
-      "body": "**When everyone else can do it**\n\nKitty has been working on one turn all week.\n\nToday a kid rolled up and did it twice. While telling a story about a sandwich.\n\nKitty would like to go home.\n\n“Where did your foot come off yesterday?” asks Bunny. Kitty points to a crack in the pavement.\n\n“And today?” She points to a leaf.\n\n“How much farther?”\n\nKitty lies down on the grass to measure.\n\n![art]\n\n“One whole me,” she says. Then she stretches out her tail.\n\n~~ “Actually, one and a bit.”"
+      "body": "**When everyone else can do it**\n\nKitty’s been stuck on one turn all week. One foot always slips off.\n\nToday a kid rolled up and did it twice. While telling a story about a sandwich.\n\nKitty would like to go home.\n\n“Never mind that kid,” says Bunny. “How far did you get yesterday?”\n\nKitty points to a crack in the pavement.\n\n“And today?” She points to a leaf.\n\n“So how much farther did you get?”\n\nKitty lies down on the grass to measure.\n\n![art]\n\n“One whole me,” she says. Then she stretches out her tail.\n\n~~ “Actually, one and a bit.”"
     },
     "35-fear.md": {
       "label": "The little voice",
@@ -424,7 +424,7 @@ const CONTENT_DATA = {
       "alt": "Kitty peeks out from behind a ramp. Bunny waits with a paw outstretched.",
       "art": "side",
       "width": "45",
-      "body": "**The little voice**\n\n![art]\n\n“Go ahead,” says Kitty.\n\n“It’s your turn,” says Bunny.\n\n“I know. I’m letting you have it.”\n\nSometimes, right when it’s your turn, a little voice pipes up.\n\n*Excuse me. Are we sure about this?*\n\nYou can try something smaller. You can watch. You can go home.\n\n“Bunny?”\n\n“Mm?”\n\n“Will you stand where I can see you?”\n\n“Right here?”\n\n~~ “Right by the leaf.”\n\n> Grown-ups, pick a spot in sight and clear of the skater’s path. Let them decide when they’re ready."
+      "body": "**The little voice**\n\n![art]\n\n“Go ahead,” says Kitty.\n\n“It’s your turn,” says Bunny.\n\n“I know. I’m letting you have it.”\n\nSometimes, right when it’s your turn, a little voice in your head pipes up.\n\n*Excuse me. Are we sure about this?*\n\nYou can try something smaller. You can watch. You can go home. All of those are brave.\n\nYou can also ask a friend to stand close.\n\n“Bunny? Will you stand where I can see you?”\n\n“Right here?”\n\n~~ “Right by the leaf. That’s the hard part.”\n\n> Grown-ups, pick a spot in sight and clear of the skater’s path. Let them decide when they’re ready."
     },
     "36-park.md": {
       "label": "Your first trip to the skatepark",
@@ -435,7 +435,7 @@ const CONTENT_DATA = {
       "alt": "Duck and a grown-up Turtle watch Squirrel from the grass well away from the ramp.",
       "art": "center",
       "width": "80",
-      "body": "**CHAPTER 7**\n\n*Your first trip to the skatepark*\n\nNext Saturday, Squirrel’s back on her board.\n\n“Where do I start?” asks Duck.\n\n“On the grass,” says Turtle’s dad.\n\nSit with your grown-up out of the way. Read the park rules together. Pick one skater and watch. Where do they start? Where do they turn?\n\n![art]\n\n“See that nice empty spot?” says Duck.\n\n~~ “Wait. Where’d Squirrel go?”"
+      "body": "**CHAPTER 7**\n\n*Your first trip to the skatepark*\n\nNext Saturday, Squirrel’s back on her board. Forever turned out to be about a week.\n\n“Where do I start?” asks Duck.\n\n“On the grass,” says Turtle’s dad.\n\nSit with your grown-up out of the way. Read the park rules together. Pick one skater and watch. Where do they start? Where do they turn?\n\n![art]\n\n“See that nice empty spot?” says Duck.\n\n~~ “Wait. Where’d Squirrel go?”"
     },
     "37-rules.md": {
       "label": "Six unwritten rules",
@@ -465,7 +465,7 @@ const CONTENT_DATA = {
       "alt": "Duck carries a water bottle and two sweatshirts. His striped rock peeks out of a pocket.",
       "art": "side",
       "width": "39",
-      "body": "**4. Make room for beginners**\n\nThat includes you. You get a turn even if your entire plan is to roll ten feet and stop. Then move aside for the next skater.\n\n> Grown-ups, choose a quiet time and a flat beginner area once your child can steer and stop. Stay close, in sight and clear of the skating area. Kids can say “No thanks” to advice. Take any discomfort seriously.\n\n**5. Take your stuff home**\n\n![art]\n\nWater bottle. Snack wrappers. Sweatshirt. Other sweatshirt.\n\nHow did you get here with two sweatshirts?\n\n“One’s for my rock.”\n\n**6. Cheer for somebody**\n\nHave you got a hooray?\n\nDon’t let it out yet. We’re saving it.\n\n~~ Psst. Remember Kitty?"
+      "body": "**4. Make room for beginners**\n\nThat includes you. You get a turn even if your entire plan is to roll ten feet and stop. Then move aside for the next skater.\n\n> Grown-ups, choose a quiet time and a flat beginner area once your child can steer and stop. Stay close, in sight and clear of the skating area. Kids can say “No thanks” to advice. Take any discomfort seriously.\n\n**5. Take your stuff home**\n\n![art]\n\nWater bottle. Snack wrappers. Sweatshirt. Other sweatshirt.\n\nHow did you get here with two sweatshirts?\n\n“One’s for my rock.”\n\n**6. Cheer for somebody**\n\nHave you got a hooray?\n\nDon’t let it out yet. Save it, like Turtle did.\n\n~~ Psst. Remember Kitty?"
     },
     "40-again.md": {
       "label": "Watch her feet",
@@ -476,7 +476,7 @@ const CONTENT_DATA = {
       "art": "center",
       "width": "100",
       "type": "moment",
-      "body": "**Watch her feet.**\n\nBoth of them.\n\nKitty looks up. There’s Bunny, right by the leaf.\n\n![art]\n\nSoft knees. A little weight on her toes.\n\nThere’s the crack.\n\nThere’s the leaf.\n\nShe’s past the leaf.\n\n*Both feet are still on.*\n\nAll the way around the turn.\n\n~~ Still got that hooray?"
+      "body": "**Watch her feet.**\n\nBoth of them.\n\nKitty’s trying her turn again. She looks up. There’s Bunny, right by the leaf.\n\n![art]\n\nSoft knees. A little weight on her toes.\n\nThere’s the crack. *Both feet on.*\n\nThere’s the leaf. *Both feet on.*\n\nPast the leaf. *Both feet on!*\n\nAll the way around the turn.\n\n~~ Still got that hooray?"
     },
     "41-nice.md": {
       "label": "Remember Kitty?",
@@ -485,9 +485,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/kitty.svg",
       "alt": "Kitty rides through her turn. Bunny cheers from the side.",
       "art": "center",
-      "width": "98",
+      "width": "88",
       "type": "moment",
-      "body": "![art]\n\n~~ HOORAY!\n\n“Good one,” says Jay.\n\n“I heard you from the parking lot.”"
+      "body": "![art]\n\n~~ HOORAY!\n\n“Both feet!” says Kitty. “The whole way around!”\n\n“Good hooray,” Jay tells you. “The parking lot heard you, too.”"
     },
     "42-end.md": {
       "label": "The end, more or less",
@@ -498,7 +498,7 @@ const CONTENT_DATA = {
       "alt": "Duck stands by an open book. A smooth rock holds down a page.",
       "art": "center",
       "width": "95",
-      "body": "**CHAPTER 8**\n\n*The end, more or less*\n\n“How far can you go on one push?” asks Duck.\n\n“About one book,” says Bunny.\n\nDuck lays this book on the grass beside the path.\n\nThe wind turns a page. Duck turns it back.\n\nThe wind turns two.\n\n![art]\n\nGood thing Duck brought a rock."
+      "body": "**CHAPTER 8**\n\n*The end, more or less*\n\n“How far can you go on one push?” asks Duck.\n\n“About one book,” says Bunny.\n\nSo Duck lays this book on the grass beside the path, to measure.\n\nThe wind turns a page. Duck turns it back.\n\nThe wind turns two.\n\n![art]\n\nGood thing somebody brought a very important rock."
     },
     "43-more.md": {
       "label": "Another book",
@@ -509,7 +509,7 @@ const CONTENT_DATA = {
       "art": "center",
       "width": "99",
       "type": "moment",
-      "body": "Bunny gives the ground one little push.\n\nYou do the wheels.\n\n~~ Rrrrrrrrrrrrrrr.\n\n![art]\n\nPast the first page.\n\nPast the last page.\n\n“Duck?”\n\n~~ “I’m going to need another book.”"
+      "body": "Bunny gives the ground one little push.\n\nYou do the wheels.\n\n~~ Rrrrrrrrrrrrrrr.\n\n![art]\n\nPast the first page.\n\nPast the last page.\n\n“How far was that?” calls Bunny.\n\n~~ “I’m going to need another book.”"
     },
     "44-belong.md": {
       "label": "The two daisies",
@@ -519,8 +519,8 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/daisies.svg",
       "alt": "Two white daisies, five petals each, in the grass where Bunny and Squirrel sat together.",
       "art": "center",
-      "width": "98",
-      "body": "*“Bunny, look.”*\n\n![art]\n\n*“Remember those two daisies*\n*the day I skinned my knee?*\n*I counted all the petals*\n*while you sat there with me.”*\n\n*“Ten,” says Bunny.*"
+      "width": "90",
+      "body": "*On the way home, Squirrel stops.*\n*“Bunny, look!”*\n\n![art]\n\n*“It’s those two daisies from the day*\n*I fell and skinned my knee.*\n*I counted all the petals while*\n*you sat right there with me.”*\n\n*“Ten,” says Bunny.*\n*“I was counting, too.”*"
     },
     "45-home.md": {
       "label": "The long way home",
@@ -529,9 +529,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/together.svg",
       "alt": "Bunny and Squirrel roll past the two daisies where they sat after the fall.",
       "art": "center",
-      "width": "84",
+      "width": "68",
       "type": "poem",
-      "body": "![art]\n\n*“Want to sit a little bit?”*\n\n*“Not yet.”*\n\n*“Want to ride a little bit?”*\n\n*“A BIG bit!”*\n\n**The end**"
+      "body": "![art]\n\n*“Want to sit a little bit?” asks Bunny.*\n*“Not yet. Let’s ride a BIG bit!”*\n\n*So go. Be brave. Be safe. Be kind.*\n*Wear your helmet. Bend your knees.*\n*Remember, as you roll along:*\n*You’re doing this. You’re doing this!*\n*However wobbly, you belong.*\n\n**The end**"
     },
     "46-parents.md": {
       "label": "For the grown-ups",
@@ -542,18 +542,18 @@ const CONTENT_DATA = {
       "alt": "A grown-up Turtle holds a first aid kit and tries to look calm as little Turtle rolls by.",
       "art": "side",
       "width": "43",
-      "body": "**FOR THE GROWN-UPS**\n\n*I saw you flinch*\n\nI did too.\n\n![art]\n\nWatch Turtle’s dad. He’s taking the turn, too.\n\nWith his shoulders.\n\nUnder five, let them skate their fingers across the book. When they’re old enough and ready to ride, check the gear and the ground. Stay close and clear of their path.\n\nNow watch what they’re watching.\n\n“Yesterday you had to look down to find those bolts.”\n\n“I saw you wait for that kid.”\n\n“You stopped right where you wanted to.”\n\nIf they’re done, let them be done. Even if it took longer to get the pads on than they spent skating. Even if it’s six months before they ask to go back.\n\nKeep the board."
+      "body": "**FOR THE GROWN-UPS**\n\n*I saw you flinch*\n\nOf course you did. Skateboarding involves concrete and gravity, and your child is made of soft, breakable materials that you love very much.\n\n![art]\n\nLook at Turtle’s dad. He brought the first aid kit. When Turtle turns, so do Dad’s shoulders.\n\nUnder five, let them skate their fingers across the book. When they’re old enough and ready to ride, check the gear and the ground. Stay close and clear of their path.\n\nThen watch. They’ll ask if you saw. Pick one thing and tell them.\n\n“Yesterday you had to look down to find those bolts.”\n\n“I saw you wait for that kid.”\n\n“You stopped right where you wanted to.”\n\nIf they’re done, let them be done. Even if it took longer to get the pads on than they spent skating. Even if it’s six months before they ask to go back.\n\nKeep the board."
     },
     "47-look.md": {
-      "label": "Which bit?",
+      "label": "Look at their face",
       "page": "47",
       "id": "look",
       "type": "poem",
       "img": "assets/illustrations/smile.svg",
       "alt": "Bunny looks back at you with a wide grin and both arms out.",
       "art": "center",
-      "width": "34",
-      "body": "*“Did you see?”*\n*“I did.”*\n*“Which bit?”*\n\n*“Your back foot slipped.*\n*Your arms went FLAP.*\n*And then you got*\n*your back foot back.”*\n\n![art]\n\n*“You DID see.”*"
+      "width": "32",
+      "body": "*Watching your kid on a skateboard is hard.*\n*Your heart’s in your throat the whole way.*\n*But look at their face.*\n*LOOK at their face.*\n*“Did you see? Did you see me?” they’ll say.*\n\n![art]\n\n*“I did. I saw your back foot slip.*\n*Your arms went FLAP FLAP FLAP.*\n*And then I saw you bend your knees*\n*and get your back foot back.”*\n\n*“You DID see.”*"
     },
     "48-urgent.md": {
       "label": "First aid for emergencies",
@@ -643,9 +643,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/sunset.svg",
       "alt": "Jay, Kitty, Duck, Turtle, Squirrel and Bunny sit together on the ramp to watch the sunset.",
       "art": "center",
-      "width": "84",
+      "width": "74",
       "density": "roomy",
-      "body": "**How far is one push?**\n\nOne book? One Kitty? One Kitty and a bit?\n\nBunny’s teaching the whole crew to skateboard. Bring two fingers. You’re in charge of the wheels.\n\n![art]\n\n“Now what?” asks Duck.\n\n“Turn it over,” says Bunny.\n\n“The skateboard?”\n\n~~ “The book.”"
+      "body": "**However wobbly, you belong.**\n\nSome days you’ll fly. Some days you’ll fall.\n\nSome days you’ll coast instead.\n\nBunny’s teaching the whole crew to skateboard. Bring two fingers. You’re in charge of the wheels.\n\n![art]\n\n“Now what?” asks Duck.\n\n“Turn it over,” says Bunny.\n\n“The skateboard?”\n\n~~ “The book.”"
     },
     "98-spine.md": {
       "label": "Spine",

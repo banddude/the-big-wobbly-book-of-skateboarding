@@ -17,7 +17,7 @@ width: 95
 
 “About one book,” says Bunny.
 
-Duck lays this book on the grass beside the path.
+So Duck lays this book on the grass beside the path, to measure.
 
 The wind turns a page. Duck turns it back.
 
@@ -25,4 +25,4 @@ The wind turns two.
 
 ![art]
 
-Good thing Duck brought a rock.
+Good thing somebody brought a very important rock.

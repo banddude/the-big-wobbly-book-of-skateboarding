@@ -13,7 +13,7 @@ width: 80
 
 *Your first trip to the skatepark*
 
-Next Saturday, Squirrel’s back on her board.
+Next Saturday, Squirrel’s back on her board. Forever turned out to be about a week.
 
 “Where do I start?” asks Duck.
 

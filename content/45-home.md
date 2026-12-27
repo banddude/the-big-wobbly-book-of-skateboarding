@@ -5,18 +5,19 @@ id: home
 img: assets/illustrations/together.svg
 alt: Bunny and Squirrel roll past the two daisies where they sat after the fall.
 art: center
-width: 84
+width: 68
 type: poem
 ---
 
 ![art]
 
-*“Want to sit a little bit?”*
+*“Want to sit a little bit?” asks Bunny.*
+*“Not yet. Let’s ride a BIG bit!”*
 
-*“Not yet.”*
-
-*“Want to ride a little bit?”*
-
-*“A BIG bit!”*
+*So go. Be brave. Be safe. Be kind.*
+*Wear your helmet. Bend your knees.*
+*Remember, as you roll along:*
+*You’re doing this. You’re doing this!*
+*However wobbly, you belong.*
 
 **The end**

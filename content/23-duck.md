@@ -9,16 +9,14 @@ art: center
 width: 70
 ---
 
-*Down goes Duck.*
-*Out go his feet.*
-*Down goes his belly.*
-
-*Beep.*
+*If you should fall (and you will fall),*
+*remember what to do:*
+*Get low. Stay loose. Protect your head.*
+*We’ll come and check on you.*
 
 ![art]
 
-*Beep beep.*
-*BEEEEEEEEEP!*
-
-*“Excuse me,” says Ant.*
-*“Your tummy’s parked on my street.”*
+*“Turtle!” Duck gets down so low*
+*his tummy’s on the ground.*
+*“Beep beep!” says Ant. “You’re on my road!*
+*I’ll have to go around!”*

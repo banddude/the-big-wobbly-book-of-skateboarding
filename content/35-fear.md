@@ -19,20 +19,18 @@ width: 45
 
 “I know. I’m letting you have it.”
 
-Sometimes, right when it’s your turn, a little voice pipes up.
+Sometimes, right when it’s your turn, a little voice in your head pipes up.
 
 *Excuse me. Are we sure about this?*
 
-You can try something smaller. You can watch. You can go home.
+You can try something smaller. You can watch. You can go home. All of those are brave.
 
-“Bunny?”
+You can also ask a friend to stand close.
 
-“Mm?”
-
-“Will you stand where I can see you?”
+“Bunny? Will you stand where I can see you?”
 
 “Right here?”
 
-~~ “Right by the leaf.”
+~~ “Right by the leaf. That’s the hard part.”
 
 > Grown-ups, pick a spot in sight and clear of the skater’s path. Let them decide when they’re ready.

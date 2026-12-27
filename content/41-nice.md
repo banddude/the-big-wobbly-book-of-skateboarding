@@ -5,7 +5,7 @@ id: nice
 img: assets/illustrations/kitty.svg
 alt: Kitty rides through her turn. Bunny cheers from the side.
 art: center
-width: 98
+width: 88
 type: moment
 ---
 
@@ -13,6 +13,6 @@ type: moment
 
 ~~ HOORAY!
 
-“Good one,” says Jay.
+“Both feet!” says Kitty. “The whole way around!”
 
-“I heard you from the parking lot.”
+“Good hooray,” Jay tells you. “The parking lot heard you, too.”

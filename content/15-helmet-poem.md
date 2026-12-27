@@ -1,5 +1,5 @@
 ---
-label: What goes back?
+label: The best thing we brought
 page: 15
 id: helmet-poem
 type: poem
@@ -9,16 +9,16 @@ art: center
 width: 44
 ---
 
-*Click goes Duck’s buckle.*
-*Zip goes the pack.*
-*Out comes a sandwich.*
-*Half goes back.*
+*A helmet on your head, my dear,*
+*and knee pads on your knees.*
+*Some wrist guards and some elbow gear,*
+*now fall down as you please!*
 
-*Click goes Bunny’s.*
-*Zip goes the pack.*
-*Out comes the other half.*
-*What goes back?*
+*We packed a lunch. We packed a drink.*
+*We packed a cookie, too.*
+*The best thing that we brought, I think,*
+*is in that helmet. You.*
 
 ![art]
 
-*“The crusts,” says Duck.*
+*“What kind of cookie?” asks Duck.*

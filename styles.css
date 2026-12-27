@@ -80,6 +80,7 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .dedication p:nth-of-type(2n) {margin-bottom:1.2em}
 .back-cover {text-align:center; font-size:max(1rem,3.03cqi)}
 .back-cover h2 {color:var(--clay)}
+.back-cover p {text-wrap:balance}
 .back-cover .pull {font-size:1.35em}
 .contents a {display:flex; align-items:baseline; gap:.43em; padding:.18em 0;text-decoration:none; font-size:1.045em}
 .contents a b {color:var(--clay); min-width:1em}
@@ -116,8 +117,8 @@ body:has(#detail[open]) {overflow:hidden}
 #sit .art,#helmet-poem .art,#duck .art,#look .art {margin:.44em auto .56em}
 :is(#sit,#helmet-poem,#look,#duck,#home) .stanza {margin-bottom:.43em}
 #sit .pg,#helmet-poem .pg,#duck .pg,#look .pg {line-height:1.25}
-#look .pg {font-size:3.86cqi}
-#duck .stanza:nth-last-child(2) span:last-child {font-weight:700;letter-spacing:.03em}
+#sit .pg {font-size:3.96cqi}
+#look .pg {font-size:3.76cqi}
 #step .pg {--space:.56em}
 #protect .pg {--space:.46em}
 #protect .pull {font-size:2.6em; color:var(--clay)}
@@ -143,8 +144,10 @@ body:has(#detail[open]) {overflow:hidden}
 #urgent h2,#care h2 {font-size:max(1.64rem,4.9cqi)}
 #board .art {margin:.32em auto}
 #hard .pg,#fear .pg {font-size:max(1rem,2.82cqi);--space:.4em}
+#hard .pg {--space:.36em}
 #kitty .pg {font-size:max(1rem,2.69cqi); --space:.39em}
 #nice .art {margin:.42em auto}
+#nice p {text-wrap:balance}
 #belong .art {margin:1.24em auto}
 #belong .stanza {margin-bottom:.57em}
 #practice h2,#games h2,#ollie h2 {font-size:max(1.65rem,4.92cqi)}
@@ -162,11 +165,11 @@ body:has(#detail[open]) {overflow:hidden}
 #race .pull {margin-bottom:0}
 #more .pg {font-size:max(1rem,2.87cqi)}
 #more .pull {font-size:1.47em; margin-bottom:0}
-#home .art {margin:0 auto .78em}
-#home .pg {font-size:4.05cqi; padding-inline:4cqi}
-#home .stanza span:last-child {margin-top:.3em}
-#home .finish {margin-top:.6em}
-#home .stanza:not(:has(~ .stanza)) {font-size:1.3em}
+#home .art {margin:0 auto .5em}
+#home .pg {font-size:3.86cqi; padding-inline:4cqi; line-height:1.3}
+#home .stanza + .stanza {margin-top:.8em}
+#home .stanza + .stanza span:last-child {font-size:1.32em; margin-top:.24em; line-height:1.2}
+#home .finish {margin-top:.9em}
 #duck .pg {font-size:3.88cqi;line-height:1.29}
 #duck .art {margin-top:.6em}
 #warning .pull {font:bold 9cqi/1 var(--serif);color:var(--clay);transform:rotate(-4deg);margin:.26em auto}
@@ -188,7 +191,7 @@ body:has(#detail[open]) {overflow:hidden}
 #again .art {margin:1.36em auto}
 #begin .copy > h3 {text-align:center}
 #again .pull {margin:.48em auto 0}
-#crew .pg {--space:.64em}
+#crew .pg {--space:.5em}
 .contents a[href="#stop"] {padding-left:1.58em;color:var(--plum);font:italic 1em/1.35 var(--serif)}
 .contents a[href="#stop"] strong {font:700 1.045em var(--sans)}
 
@@ -208,7 +211,7 @@ body:has(#detail[open]) {overflow:hidden}
   .cover,.dedication {padding:0}
   .poem {padding:8cqi 3cqi 10cqi; font-size:max(4.05cqi, .95rem)}
   #belong .pg {font-size:clamp(3.6cqi,.94rem,4.88cqi)}
-  #duck .pg,#look .pg,#home .pg {font-size:clamp(4.05cqi,.95rem,4.5cqi)}
+  #duck .pg,#sit .pg,#look .pg,#home .pg {font-size:clamp(4.05cqi,.95rem,4.5cqi)}
   #helmet-poem .pg {font-size:clamp(3.85cqi,.93rem,4.22cqi);padding-bottom:11cqi}
   body:not(.jacket) .title p {font-size:max(3.07cqi,11.5px)}
   body:not(.jacket) .title strong {font-size:max(3.45cqi,12.7px)}

@@ -6,13 +6,15 @@ type: back-cover
 img: assets/illustrations/sunset.svg
 alt: Jay, Kitty, Duck, Turtle, Squirrel and Bunny sit together on the ramp to watch the sunset.
 art: center
-width: 84
+width: 74
 density: roomy
 ---
 
-**How far is one push?**
+**However wobbly, you belong.**
 
-One book? One Kitty? One Kitty and a bit?
+Some days you’ll fly. Some days you’ll fall.
+
+Some days you’ll coast instead.
 
 Bunny’s teaching the whole crew to skateboard. Bring two fingers. You’re in charge of the wheels.
 

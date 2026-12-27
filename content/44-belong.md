@@ -6,16 +6,18 @@ type: poem
 img: assets/illustrations/daisies.svg
 alt: Two white daisies, five petals each, in the grass where Bunny and Squirrel sat together.
 art: center
-width: 98
+width: 90
 ---
 
-*“Bunny, look.”*
+*On the way home, Squirrel stops.*
+*“Bunny, look!”*
 
 ![art]
 
-*“Remember those two daisies*
-*the day I skinned my knee?*
-*I counted all the petals*
-*while you sat there with me.”*
+*“It’s those two daisies from the day*
+*I fell and skinned my knee.*
+*I counted all the petals while*
+*you sat right there with me.”*
 
 *“Ten,” says Bunny.*
+*“I was counting, too.”*

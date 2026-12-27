@@ -5,7 +5,7 @@ id: crew
 img: assets/illustrations/crew.svg
 alt: From left to right, Duck with his rock, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.
 art: center
-width: 100
+width: 94
 density: roomy
 ---
 
@@ -21,9 +21,9 @@ density: roomy
 
 ![art]
 
-**Kitty** wants to get all the way around one turn with both feet on the board.
+**Kitty** wants to get all the way around one turn with both feet on the board. So far, one foot always slips off.
 
-**Baby Skate Bunny** is teaching the class.
+**Baby Skate Bunny** is teaching the class. She’s fallen down more than anybody. That’s how she learned.
 
 **Jay** has an excellent outside voice.
 

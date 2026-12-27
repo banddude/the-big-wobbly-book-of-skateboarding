@@ -28,6 +28,6 @@ How did you get here with two sweatshirts?
 
 Have you got a hooray?
 
-Don’t let it out yet. We’re saving it.
+Don’t let it out yet. Save it, like Turtle did.
 
 ~~ Psst. Remember Kitty?
