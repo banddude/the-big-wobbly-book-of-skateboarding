@@ -1,6 +1,6 @@
 ---
 label: One whole Kitty
-page: 33
+page: 34
 id: kitty
 img: assets/illustrations/measure.svg
 alt: Kitty stretches out on the grass, her tail at the crack and her whiskers reaching for the leaf.
@@ -17,7 +17,7 @@ Today a kid rolled up and did it twice. While telling a story about a sandwich.
 
 Kitty would like to go home.
 
-“Where did your foot come off yesterday?” I ask. Kitty points to a crack in the pavement.
+“Where did your foot come off yesterday?” asks Bunny. Kitty points to a crack in the pavement.
 
 “And today?” She points to a leaf.
 

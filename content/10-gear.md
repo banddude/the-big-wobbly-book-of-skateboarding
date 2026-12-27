@@ -13,13 +13,13 @@ width: 77
 
 *Safety gear*
 
-“Can I just go ride?”
+“Helmet on!” says Kitty.
 
-As soon as we get that helmet off Kitty’s tail and onto her head.
+On your *head*, Kitty.
 
 ![art]
 
-Yes, Kitty. It’s a very nice tail.
+“But I only have one tail.”
 
 Tony Hawk wore a helmet when he did his famous 900. That’s two and a half turns in the air.
 

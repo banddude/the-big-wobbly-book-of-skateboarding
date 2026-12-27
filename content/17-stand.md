@@ -5,12 +5,14 @@ id: stand
 img: assets/illustrations/steady.svg
 alt: A grown-up holds the skateboard steady on grass while Kitty stands over the bolts. Bunny gives her a thumbs-up.
 art: center
-width: 59
+width: 48
 ---
 
 **Before you climb aboard**
 
-Gear on. Check your board with your grown-up before every ride. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix any problems first.
+Under five? Use two fingers on the picture.
+
+Ready to ride? Gear on. Check your board with your grown-up before every ride. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix any problems first.
 
 Find a flat patch of dry grass or thick carpet. Have your grown-up hold the board still. Make sure it can’t roll.
 

@@ -11,7 +11,7 @@ type: journal
 
 **Draw your ride**
 
-Draw something you did today. If it took seventeen tries, you can draw all seventeen.
+Draw a trick you tried or one you made up. If it took seventeen tries, you can draw all seventeen.
 
 [sketch]
 

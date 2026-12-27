@@ -8,7 +8,7 @@ def arrange(source, output):
     if source.resolve() == output.resolve():
         raise ValueError('Choose a separate destination for the spreads')
     with pdf.open(source) as pages, pdf.open() as spreads:
-        assert len(pages) == 56
+        assert len(pages) in (36, 56)
         width, height = pages[0].rect.width, pages[0].rect.height
         numbers = [[0]] + [[i, i + 1] for i in range(1, len(pages) - 1, 2)] + [[len(pages) - 1]]
         positions = {}
@@ -41,7 +41,7 @@ def arrange(source, output):
         spreads.set_metadata({**pages.metadata, 'title': pages.metadata['title'] + ' · Facing pages'})
         spreads.save(output, deflate=True, garbage=3)
         with pdf.open(output) as saved:
-            assert len(saved) == 29 and len(saved.get_toc()) == len(pages)
+            assert len(saved) == len(numbers) and len(saved.get_toc()) == len(pages)
             for i, pair in enumerate(numbers):
                 sheet = saved[i]
                 assert not sheet.get_images(full=True)
@@ -59,7 +59,7 @@ def arrange(source, output):
                         errors = [abs(a-b) for a, b in zip(left, right) if a != b]
                         assert len(left) == len(right) and max(errors) <= 10, n
                         assert sum(errors) / len(left) < .01, n
-        print('Checked all 27 spreads, both covers and all internal links.')
+        print(f'Checked all {len(numbers)-2} spreads, both covers and all internal links.')
 
 
 if __name__ == '__main__':

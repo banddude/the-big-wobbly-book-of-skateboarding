@@ -1,22 +1,24 @@
 ---
-label: The shorter fall
+label: Beep!
 page: 23
 id: duck
 type: poem
 img: assets/illustrations/duck.svg
 alt: Duck gets so low that an ant has to stop and wait.
 art: center
-width: 78
+width: 70
 ---
 
-*If you should fall (and you will fall),*
-*get low, the way we do.*
-*Soft knees. Soft elbows. Guard your head.*
-*It looks so good on you.*
+*Down goes Duck.*
+*Out go his feet.*
+*Down goes his belly.*
 
-*“How low?” asks Duck. “As low as this?”*
-*His tummy tickles grass.*
-*“A little higher, Duck. You’ve got*
-*an ant who’d like to pass.”*
+*Beep.*
 
 ![art]
+
+*Beep beep.*
+*BEEEEEEEEEP!*
+
+*“Excuse me,” says Ant.*
+*“Your tummy’s parked on my street.”*

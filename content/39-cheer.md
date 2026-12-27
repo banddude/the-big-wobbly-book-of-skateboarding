@@ -26,6 +26,8 @@ How did you get here with two sweatshirts?
 
 **6. Cheer for somebody**
 
-Sometimes you’ve watched somebody try the same thing so many times, you hold your breath when they try again.
+Have you got a hooray?
+
+Don’t let it out yet. We’re saving it.
 
 ~~ Psst. Remember Kitty?

@@ -10,16 +10,14 @@ width: 84
 density: roomy
 ---
 
-**“How hard can it be?”**
+**How far is one push?**
 
-*(Very. The answer is very.)*
+One book? One Kitty? One Kitty and a bit?
 
-Baby Skate Bunny and her friends figure out which foot goes first, how to stop before the bushes and what to say after a really hard fall.
-
-Bring a skateboard, a helmet, pads, wrist guards, a grown-up and, for Chapter 4, your best impression of a turtle.
+Baby Skate Bunny and her friends have some measuring to do. Duck brought a rock. You bring two fingers.
 
 ![art]
 
-~~ However wobbly, you belong.
+~~ And we’ll need somebody to do the wheels.
 
-For ages 5 to 10 and the grown-ups who love them
+A read-aloud for all ages, with a skate guide for kids who are ready to ride.

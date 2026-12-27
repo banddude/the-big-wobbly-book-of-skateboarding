@@ -13,14 +13,16 @@ width: 95
 
 *The end, more or less*
 
-I brought the book outside.
+“How far can you go on one push?” asks Duck.
 
-Remember when I asked if you could ride the length of it?
+“About one book,” says Bunny.
 
-I laid it on the grass alongside the path.
+So we lay this book on the grass beside the path.
 
-The wind kept turning the pages.
+The wind turns a page. We turn it back.
+
+The wind turns two.
 
 ![art]
 
-Duck knew just what to do.
+Remember that very important rock?

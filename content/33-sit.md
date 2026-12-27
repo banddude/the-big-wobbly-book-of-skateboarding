@@ -1,20 +1,22 @@
 ---
-label: I’ll sit right here
-page: 35
+label: A big bit
+page: 33
 id: sit
 type: poem
 img: assets/illustrations/sit.svg
 alt: Squirrel touches the bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.
 art: center
-width: 66
+width: 56
 ---
 
-*You fell.*
-*I saw.*
-*That looked like it hurt quite a lot.*
+*“Does it hurt a little bit?”*
+*“A big bit.”*
 
-*I’ll sit right here beside you.*
-*We can talk.*
-*Or not.*
+*“Want me to sit a little bit?”*
+*“A big bit.”*
 
 ![art]
+
+*“Bunny?”*
+*“Mm?”*
+*“A little bit closer.”*

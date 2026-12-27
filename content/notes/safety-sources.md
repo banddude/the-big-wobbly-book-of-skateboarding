@@ -4,6 +4,8 @@ Checked December 26, 2026 for the U.S. edition. These are editorial references. 
 
 ## Before the first ride
 
+Age guidance rechecked December 27, 2026. In both editions the reader can skate with two fingers on the page.
+
 - The [American Academy of Pediatrics](https://www.healthychildren.org/English/safety-prevention/at-play/pages/Skateboard-Safety.aspx) advises against skating before age five and calls for close adult supervision at ages six through ten. The book extends close supervision to five-year-olds, too.
 - [CPSC helmet standards](https://www.cpsc.gov/s3fs-public/349-WhichHelmetBrochure_1-6-2026_WEB_508.pdf) distinguish skateboarding (ASTM F1492 is one suitable standard) from U.S. bicycle use (16 CFR 1203). [CDC’s skateboard helmet guide](https://www.cdc.gov/heads-up/media/pdfs/helmets/HeadsUp_HelmetFactSheet_Skateboard_508.pdf) covers fit, the yawn check and replacement after a serious crash or damage. No helmet prevents every concussion.
 - [AAOS OrthoInfo](https://www.orthoinfo.org/staying-healthy/home--recreational-safety/skateboarding-safety/) covers protective equipment, footwear, crouching and relaxing into a fall. [AAP summer safety guidance](https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Summer-Safety-Tips-Staying-Safe-Outdoors.aspx) recommends a soft practice surface. [BUTR’s guide to falls](https://www.butrskateboarding.com/blog/how-to-fall-safely-on-a-skateboard) describes chin position, soft elbows and controlled step-offs. The Turtle game rehearses a low stance. Shoulder rolls and knee slides are left for in-person coaching.

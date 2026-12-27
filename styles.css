@@ -113,18 +113,19 @@ body:has(#detail[open]) {overflow:hidden}
 .stanza:not(:has(~ .stanza)) span:last-child {font-weight:700}
 .poem .art {margin:1.1em auto 0}
 #helmet-poem .pg {font-size:3.85cqi; padding:6.8cqi 4cqi 7cqi}
-#helmet-poem .stanza {margin-bottom:.67em}
-#helmet-poem .art {margin-top:.68em}
+#sit .art,#helmet-poem .art,#duck .art,#look .art {margin:.44em auto .56em}
+:is(#sit,#helmet-poem,#look,#duck,#home) .stanza {margin-bottom:.43em}
+#sit .pg,#helmet-poem .pg,#duck .pg,#look .pg {line-height:1.25}
+#look .pg {font-size:3.86cqi}
+#duck .stanza:nth-last-child(2) span:last-child {font-weight:700;letter-spacing:.03em}
 #step .pg {--space:.56em}
 #protect .pg {--space:.46em}
 #protect .pull {font-size:2.6em; color:var(--clay)}
 #belong .pg {font-size:4.16cqi;line-height:1.34}
 .finish {margin:1em 0 0}
-#sit .stanza:first-child span:nth-child(-n+2) {font-weight:bold}
-#sit .stanza:first-child span:first-child {font-size:1.3em}
-#nice .pg {font-size:max(1.1rem,3.42cqi)}
-#nice .pg {text-align:center}
-#nice .pull {font:bold 8.4cqi/1 var(--serif); transform:rotate(-4deg); color:var(--clay);margin:.28em auto}
+
+#nice .pg {font-size:max(1.1rem,3.42cqi);text-align:center}
+#nice .pull {font:bold 7.7cqi/1 var(--serif); transform:rotate(-4deg); color:var(--clay);margin:.59em auto .28em}
 #urgent h3,#care h3 {font-size:1.21em; color:#922e23}
 #log h3 {clear:both;margin:.92em 0 0; padding-bottom:1.58em; border-bottom:1px solid #a59676;font-size:1em}
 #sketch .sketch {height:51cqi; margin:1em 0; border:2px dashed #b09d78; border-radius:2cqi}
@@ -144,15 +145,15 @@ body:has(#detail[open]) {overflow:hidden}
 #hard .pg,#fear .pg {font-size:max(1rem,2.82cqi);--space:.4em}
 #kitty .pg {font-size:max(1rem,2.69cqi); --space:.39em}
 #nice .art {margin:.42em auto}
-#belong .art {margin:.8em auto 0}
+#belong .art {margin:1.24em auto}
 #belong .stanza {margin-bottom:.57em}
 #practice h2,#games h2,#ollie h2 {font-size:max(1.65rem,4.92cqi)}
 
 /* Leave pauses for the reader, including the beats paired across a spread. */
 .moment {justify-content:center; text-align:center; font-size:max(1rem,3.03cqi)}
 .moment .pull {font-size:1.45em}
-#listen .pull {font:bold italic 6.1cqi/1.02 var(--serif);letter-spacing:.06em; margin:.22em 0; transform:rotate(-4deg)}
-#listen .art {margin:.62em auto}
+#listen .pull {font:bold italic 4.5cqi/1.02 var(--serif);letter-spacing:.03em; margin:.22em 0; transform:rotate(-4deg)}
+#listen .art {margin:.3em auto}
 #first .pull {font:bold 6.65cqi/1.1 var(--serif);letter-spacing:-.045em;color:var(--pine);margin:0 0 .22em}
 #first .art {margin:.28em auto .6em}
 #first p:last-child {font:bold italic max(1.3rem,4.08cqi)/1.2 var(--serif);color:var(--plum)}
@@ -164,7 +165,8 @@ body:has(#detail[open]) {overflow:hidden}
 #home .art {margin:0 auto .78em}
 #home .pg {font-size:4.05cqi; padding-inline:4cqi}
 #home .stanza span:last-child {margin-top:.3em}
-#home .finish {margin-top:1.45em}
+#home .finish {margin-top:.6em}
+#home .stanza:not(:has(~ .stanza)) {font-size:1.3em}
 #duck .pg {font-size:3.88cqi;line-height:1.29}
 #duck .art {margin-top:.6em}
 #warning .pull {font:bold 9cqi/1 var(--serif);color:var(--clay);transform:rotate(-4deg);margin:.26em auto}
@@ -184,6 +186,8 @@ body:has(#detail[open]) {overflow:hidden}
 #tricks .art {margin:1.45em auto}
 #tricks .pg {font-size:max(1rem,2.94cqi); --space:.66em}
 #again .art {margin:1.36em auto}
+#begin .copy > h3 {text-align:center}
+#again .pull {margin:.48em auto 0}
 #crew .pg {--space:.64em}
 .contents a[href="#stop"] {padding-left:1.58em;color:var(--plum);font:italic 1em/1.35 var(--serif)}
 .contents a[href="#stop"] strong {font:700 1.045em var(--sans)}
@@ -238,4 +242,27 @@ body:has(#detail[open]) {overflow:hidden}
   .jacket .leaf {width:auto;break-before:auto}
   .jacket .pg {min-height:100cqi}
   .jacket .back-cover {padding:5.95cqi 7.2cqi 7.7cqi}
+}
+
+/* The two ways through the book use the same pictures and paper. */
+.shortcuts .mode-link {color:var(--pine);text-decoration:underline;text-underline-offset:.2em}
+.read-aloud .tale {
+  text-align:center;justify-content:center;font:400 max(1.1rem,3.82cqi)/1.25 var(--serif);
+  --space:.48em; padding:5.6cqi 6cqi;
+}
+.read-aloud .tale p {text-wrap:balance}
+.read-aloud .tale .art {margin:.57em auto}
+.read-aloud .tale .pull {font-size:1.21em;margin:.55em auto 0}
+.read-aloud .tale strong {color:var(--pine)}
+.read-aloud :is(#begin,#hard,#kitty,#race,#fear,#end) .tale {font-size:max(1rem,3.38cqi);--space:.42em}
+.read-aloud #again .tale {font-size:max(1.08rem,3.78cqi)}
+.read-aloud #first .pull {font-size:6.4cqi}
+.read-aloud :is(#home,#look,#sit,#duck,#helmet-poem) .pg {padding-top:4.6cqi;padding-bottom:4.6cqi}
+.read-aloud #nice .pull {font-size:8cqi;margin-top:.61em}
+.read-aloud #warning .pull {font-size:8cqi;margin:.23em auto}
+.read-aloud #back .tale p:last-child {font:400 max(.95rem,2.5cqi)/1.35 var(--sans);margin-top:1.6em}
+.read-aloud #back .pull {font-size:1.7em}
+@media screen and (max-width:560px) {
+  .shortcuts {gap:0 .6rem;flex-wrap:wrap}
+  .read-aloud .tale {padding-block:2rem}
 }

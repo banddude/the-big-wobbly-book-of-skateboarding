@@ -13,8 +13,8 @@ type: moment
 
 ![art]
 
-When you’re ready, stop the way you practiced.
+“Did you see me?” asks Bunny.
 
-You get to say it now.
+We saw you. We heard you, too.
 
-*I rode a skateboard.*
+*All four wheels.*

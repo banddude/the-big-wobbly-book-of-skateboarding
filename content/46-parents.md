@@ -17,11 +17,11 @@ I did too.
 
 ![art]
 
-Skateboarding involves concrete and gravity, and your child is made of soft, breakable materials that you love very much.
+You’re watching the wheels. You’re watching the crack. You’re doing quite a bit of steering with your own shoulders.
 
-Get the gear right. Check the ground. Stay close enough to help and clear of their path. Set limits, especially for the kid who’s certain they’re ready for the big ramp.
+Under five, let them skate their fingers across the book. When they’re old enough and ready to ride, check the gear and the ground. Stay close and clear of their path.
 
-Then try to catch the little things.
+Now watch what they’re watching.
 
 “Yesterday you had to look down to find those bolts.”
 

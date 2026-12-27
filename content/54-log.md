@@ -17,7 +17,7 @@ density: roomy
 
 Ask the person who came with you what they saw. You might remember different things.
 
-**I skated with**
+**I read or skated with**
 
 **The part I want to remember**
 
@@ -25,4 +25,4 @@ Ask the person who came with you what they saw. You might remember different thi
 
 **Next time I’d like to**
 
-~~ How far did you go? I measured in books. Kitty measured in Kitties. You get to pick.
+~~ How far did you go? We measured in books. Kitty measured in Kitties. You get to pick.

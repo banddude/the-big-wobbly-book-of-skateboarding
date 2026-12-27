@@ -36,10 +36,26 @@ for (const { id, body } of Object.values(files)) {
     if (!ids.has(target)) throw Error('Missing link from ' + id + ' to ' + target);
   }
 }
+// The read-aloud follows the same cast and art. A bare heading uses the
+// full page's words. A heading can also specify a larger picture or new copy.
+const story = read('content/story.md').trim().split(/^## /m).slice(1).map(entry => {
+  const [heading, ...lines] = entry.trim().split('\n');
+  const [id, width, extra] = heading.split(/ +/);
+  const source = Object.values(files).find(page => page.id === id);
+  if (!source?.img || extra || (width && !/^(100|[1-9]\d?)$/.test(width)))
+    throw Error('Invalid read-aloud heading ' + heading);
+  const body = lines.join('\n').trim();
+  if (body && (body.match(/!\[art\]/g) || []).length !== Number(Boolean(source.art)))
+    throw Error('Check read-aloud art placement for ' + id);
+  return {id, ...(width && {width}), ...(body && {body})};
+});
+if (story.length !== 36 || new Set(story.map(p => p.id)).size !== story.length ||
+    story[0].id !== 'cover' || story.at(-1).id !== 'back')
+  throw Error('Check the read-aloud sequence');
 const output = '// Generated from content/ by node build-content-data.js\nconst CONTENT_DATA = ' +
-  JSON.stringify({ manifest, files }, null, 2) + ';\n';
+  JSON.stringify({ manifest, files, story }, null, 2) + ';\n';
 const target = path.join(__dirname, 'content-data.js');
 if (process.argv.includes('--check')) {
   if (read('content-data.js') !== output) throw Error('Run node build-content-data.js and commit the updated copy');
 } else fs.writeFileSync(target, output);
-console.log(count + ' pages checked.');
+console.log(count + ' guide pages and ' + story.length + ' read-aloud pages checked.');

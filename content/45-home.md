@@ -1,19 +1,22 @@
 ---
-label: However wobbly, you belong
+label: The long way home
 page: 45
 id: home
 img: assets/illustrations/together.svg
 alt: Bunny and Squirrel roll past the two daisies where they sat after the fall.
 art: center
-width: 89
+width: 84
 type: poem
 ---
 
 ![art]
 
-*Two daisies nod as we roll by.*
-*Your wheels have learned a song.*
-*You’re doing this. You’re doing this!*
-*However wobbly, you belong.*
+*“Want to sit a little bit?”*
+
+*“Not yet.”*
+
+*“Want to ride a little bit?”*
+
+*“A BIG bit!”*
 
 **The end**

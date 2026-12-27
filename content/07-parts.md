@@ -14,7 +14,7 @@ width: 43
 
 **Deck.** The part you stand on. It’s often seven thin layers of maple. The front is the **nose**. The back is the **tail**.
 
-Turtle has been standing like that for six minutes.
+Turtle has been nose to nose with it for six minutes.
 
 He’s waiting for it to sneeze.
 

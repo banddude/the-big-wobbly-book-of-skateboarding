@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/water.svg
 alt: Squirrel stops for a drink.
 art: side
-width: 24
+width: 23
 ---
 
 **APPENDIX**
@@ -15,9 +15,7 @@ width: 24
 
 ![art]
 
-You can spend all of week three doing week one. Who’s going to know?
-
-Me, I suppose. I won’t tell.
+Under five? Stick to finger rides in the book. For kids ready to skate with a grown-up, take as long as you like on each step.
 
 **Every time you skate**
 

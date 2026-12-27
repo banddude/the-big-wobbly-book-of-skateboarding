@@ -15,14 +15,14 @@ density: roomy
 
 **Duck** brought a very important rock.
 
-**Kitty** is working on a turn. You’ll know when she gets it. We’ll all know.
+**Kitty** is working on one particular turn.
 
-**Baby Skate Bunny** can spot a wobble from clear across the park.
+**Baby Skate Bunny** can spot a wobble from across the park.
 
 **Turtle** would like to go a little faster. A *little*.
 
-**Squirrel** would very much like to go first.
+**Squirrel** called first before anybody asked.
 
-**Jay** has an excellent outside voice. We’re going to need it.
+**Jay** has an excellent outside voice.
 
-~~ And you? We saved you a spot.
+~~ You’re in charge of the wheels.

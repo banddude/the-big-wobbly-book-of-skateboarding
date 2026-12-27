@@ -1,10 +1,16 @@
 # The Big Wobbly Book of Skateboarding
 
-A read-aloud beginner’s guide by Mike Shaffer. Open [index.html](index.html) locally with its assets beside it. The reader works offline. Select **Jacket** to see the back, spine and front as one spread. Select a page number to return to the contents.
+A picture book and beginner’s guide by Mike Shaffer. Open [index.html](index.html) with its assets beside it. Both ways through the book work offline.
+
+- **Read aloud** opens the 36-page story. Children can skate two fingers across the page, make wheel noises and save a cheer for Kitty. For children under five, keep the skating on the page.
+- **Full guide** returns to the 56-page book. It includes the same six poems, the skateboard and truck diagrams, riding lessons, practice games and notes for grown-ups. Select a page number to return to the contents.
+- **Jacket** shows the back, spine and front of the full guide together.
 
 ## Editing the book
 
 The [manifest](content/manifest.json) orders the 56 pages, including the covers. The spine is used only in the jacket preview. Each page has a stable ID for links. Numbered Markdown files supply the text, illustration path and alt text. The earlier editorial reviews in [content/notes](content/notes/) refer to the draft’s filenames and numbering.
+
+[The read-aloud manuscript](content/story.md) sets the order for `index.html?story`. Each `##` heading gives the full guide’s page ID and an optional illustration width in percent. Leave the section empty to share the guide’s text. Add a body to supply shorter copy. Both versions use the same illustrations and alt text.
 
 Run `node build-content-data.js` after editing the manuscript. Commit the regenerated `content-data.js` with the source changes. Run `node build-content-data.js --check` to verify the manifest, page sequence, assets, links and generated copy.
 
@@ -35,13 +41,14 @@ With Node.js and Python 3.10 or newer, run these commands in a virtual environme
 python -m pip install playwright pymupdf
 python -m playwright install chromium
 python tests/proof.py
-python tests/proof.py reading-copy.pdf
+python tests/proof.py reading-copy.pdf read-aloud.pdf
 python export-spreads.py reading-copy.pdf facing-pages.pdf
+python export-spreads.py read-aloud.pdf story-spreads.pdf
 ```
 
-The optional `CHROMIUM` environment variable points to an existing browser executable. The check loads the book and jacket offline across phone, tablet and desktop sizes. It checks layout, numbered headings, internal links, verse breaks, the exported text, page size and paper color. It verifies the three original PNGs against their hashes and checks all 17 labels and arrows on the two charts.
+The optional `CHROMIUM` environment variable points to an existing browser executable. The check loads both reading modes and the jacket offline across phone, tablet and desktop sizes. It checks layout, numbered headings, internal links, verse breaks, the exported text, page size and paper color. It verifies the three original PNGs against their hashes and checks all 17 labels and arrows on the two charts.
 
-The spread export places the 54 interior pages in 27 pairs between standalone covers. It retains the original page geometry, checks all internal destinations and compares each rendered half with the corresponding single page. The single-page edition has the original reading order and tags.
+The spread export puts 27 pairs of guide pages or 17 pairs of read-aloud pages between standalone covers. It retains the original page geometry, checks all internal destinations and compares each rendered half with the corresponding single page. The single-page edition has the original reading order and tags.
 
 The PDF check requires vector curves and shading on every illustrated page. It checks for raster objects and inline images in addition to testing the SVG sources. The proof command with an output filename writes a bookmarked 8½-inch square reading copy. A printer’s bleed, binding and spine specifications are separate from this preview.
 

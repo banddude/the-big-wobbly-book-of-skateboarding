@@ -23,6 +23,6 @@ A tiny rock can stop a wheel. The rest of you keeps going.
 
 “No. Mine’s much bigger.”
 
-“That’s a mountain,” says the ant.
+“That’s a mountain,” says Ant.
 
 ~~ Ready? First, let’s learn to stop.

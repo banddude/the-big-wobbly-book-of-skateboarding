@@ -5,20 +5,22 @@ id: listen
 img: assets/illustrations/coast.svg
 alt: Bunny coasts to the right, both feet planted, with a little smile.
 art: center
-width: 34
+width: 33
 type: moment
 ---
 
-Listen.
+Shhh.
 
-~~ Rrrrrrrrrr.
+I think somebody’s moving.
 
 ![art]
 
-Did you hear that?
+Remember your job?
 
-Four little wheels.
+~~ Rrrrrrrrrrrrrrr.
 
-And look. You’re a little farther down the path than you were a second ago.
+A little louder.
 
-Do you know what that means?
+~~ RRRRRRRRRRRR.
+
+Hear that, Bunny?

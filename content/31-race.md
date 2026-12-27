@@ -11,16 +11,16 @@ type: moment
 
 **The race**
 
-Turtle has been trying to go a little faster.
-
-Today, for the first time in his whole life, Turtle passed somebody.
+Today, for the first time in his life, Turtle passed somebody.
 
 ![art]
 
-The snail waved her flag.
+At the finish line he waited for Snail.
 
-Turtle stopped at the end of the path and waited. And waited.
+And waited.
 
-“Why did you stop?” I asked.
+Then he took an enormous breath.
 
-~~ “I want to see her finish.”
+“What are you doing?” asked Duck.
+
+~~ “Saving her a hooray.”

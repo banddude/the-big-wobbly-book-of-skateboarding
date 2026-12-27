@@ -24,3 +24,5 @@ She’s past the leaf.
 *Both feet are still on.*
 
 All the way around the turn.
+
+~~ Still got that hooray?

@@ -1,21 +1,23 @@
 ---
-label: Look at their face
+label: Which bit?
 page: 47
 id: look
 type: poem
 img: assets/illustrations/smile.svg
 alt: Bunny looks back at you with a wide grin and both arms out.
 art: center
-width: 40
+width: 34
 ---
 
-*They push. You hold your breath. They roll*
-*a foot. Or maybe two.*
+*“Did you see?”*
+*“I did.”*
+*“Which bit?”*
 
-*They stop. You breathe.*
-*Now look at their face.*
-*LOOK at their face.*
-
-*They’re looking back at you.*
+*“Your back foot slipped.*
+*Your arms went FLAP.*
+*And then you got*
+*your back foot back.”*
 
 ![art]
+
+*“You DID see.”*

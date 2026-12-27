@@ -10,14 +10,14 @@ width: 55
 
 **One last check**
 
-Can you do this one with your eyes shut? Keep both feet on the ground.
+Keep both feet on the ground. Can you do this with your eyes shut?
 
 Tap your helmet. Check the buckle. Touch your elbow pads. Tap your wrist guards together. Give each knee pad a knock. Wiggle all ten toes.
 
 ![art]
 
-Open your eyes. Who’s watching you ride?
+Open your eyes. Who’s wearing the smallest helmet?
 
-~~ Point to your grown-up.
+~~ Where does he keep his knees?
 
-> Grown-ups, if you’re riding too, put your gear on first. Make it normal. Make it boring. Boring is the goal.
+> Grown-ups, if you’re riding too, put your gear on first. Let your kid check your buckle.

@@ -9,16 +9,18 @@ width: 99
 type: moment
 ---
 
-Your grown-up was right there.
+Bunny gives the ground one little push.
 
-Helmet buckled. Pads and wrist guards on. Board checked. Path clear.
+You do the wheels.
 
-You bent your knees.
-
-You gave the ground one little push.
+~~ Rrrrrrrrrrrrrrr.
 
 ![art]
 
-And do you know what?
+Past the first page.
 
-~~ I’m going to need another book.
+Past the last page.
+
+“Duck?”
+
+~~ “I’m going to need another book.”

@@ -150,7 +150,7 @@ def check_paper(page, entry, paper):
         assert color == paper, (entry['id'], x, y, color, paper)
 
 
-def check_pdf(tab):
+def check_pdf(tab, output=None, *, story=False):
     tab.set_viewport_size({"width": 1440, "height": 900})
     tab.emulate_media(media='print')
     settle(tab)
@@ -168,11 +168,14 @@ def check_pdf(tab):
     }})""")
     data = tab.pdf(prefer_css_page_size=True, print_background=True, tagged=True)
     pdf = pymupdf.open(stream=data, filetype='pdf')
-    assert len(pdf) == len(expected) == 56
+    count = 36 if story else 56
+    assert len(pdf) == len(expected) == count
     ids = [x['id'] for x in expected]
-    assert ids[7:9] == list(CHARTS)
-    for left, right in [('anatomy','truck'), ('listen','first'), ('fear','sit'),
-                        ('again','nice'), ('end','more'), ('belong','home'), ('parents','look')]:
+    if not story:
+        assert ids[7:9] == list(CHARTS)
+    pairs = [('listen','first'), ('hard','sit'), ('kitty','fear'), ('again','nice'),
+             ('end','more'), ('belong','home'), ('parents','look')]
+    for left, right in pairs + ([] if story else [('anatomy','truck')]):
         pos = ids.index(left)
         assert pos % 2 == 1 and ids[pos+1] == right, (left, right)
     bookmarks = []
@@ -203,18 +206,18 @@ def check_pdf(tab):
         assert not missing, (exp['id'], 'missing text', missing)
         dest = {link.get('page') for link in page.get_links()}
         assert dest == {ids.index(target) for target in exp['links']}, (exp['id'], dest)
-        bookmarks.append([1 if exp['id'] in ('cover','back','dedication','begin','contents','crew')
+        bookmarks.append([1 if story or exp['id'] in ('cover','back','dedication','begin','contents','crew')
                           or exp['id'] in expected[3]['links'] else 2, exp['label'], i+1])
     pdf.set_toc(bookmarks)
     pdf.set_metadata({**pdf.metadata, 'author': 'Mike Shaffer', 'title': tab.title()})
-    if len(sys.argv) == 2:
-        pdf.save(sys.argv[1], garbage=3, deflate=True)
-        with pymupdf.open(sys.argv[1]) as saved:
-            assert len(saved) == len(saved.get_toc()) == 56
+    if output:
+        pdf.save(output, garbage=3, deflate=True)
+        with pymupdf.open(output) as saved:
+            assert len(saved) == len(saved.get_toc()) == count
             assert all(saved.xref_get_key(i, 'Subtype')[1] != '/Image'
                        for i in range(1, saved.xref_length()))
             assert all(0 <= link['page'] < len(saved) for p in saved for link in p.get_links())
-    print('PDF passed. All 56 pages, vector art, paper colors, text, sizes and destinations checked.')
+    print(f'PDF passed. All {count} pages, vector art, paper colors, text, sizes and destinations checked.')
 
 
 def main():
@@ -239,6 +242,8 @@ def main():
         assert tab.locator('.leaf').count() == 56
         check_vectors(tab)
         assert tab.locator('.poem').count() == 6
+        assert tab.locator('#home .finish').inner_text().lower() == 'the end'
+        poems = tab.locator('.stanza').all_text_contents()
         assert tab.locator('.stanza span').count() == sum(
             len(re.findall(r'^\*[^*]+\*$', f.read_text(), re.M))
             for f in (ROOT / 'content').glob('*.md') if 'type: poem' in f.read_text())
@@ -272,7 +277,26 @@ def main():
             tab.locator(f'.shortcuts a[href="#{target}"]').click()
             assert 0 <= tab.locator('#' + target).bounding_box()['y'] <= 100
         print(f'Reader and jacket passed at {len(VIEWPORTS)} viewport sizes.')
-        check_pdf(tab)
+        check_pdf(tab, sys.argv[1] if len(sys.argv) > 1 else None)
+        tab.emulate_media(media='screen')
+        tab.locator('.mode-link').click()
+        settle(tab)
+        assert tab.locator('body.read-aloud .leaf').count() == 36
+        assert tab.locator('.leaf img').count() == 36
+        assert tab.locator('.finish').count() == 0
+        assert tab.locator('.stanza').all_text_contents() == poems
+        assert tab.locator('.poem').count() == 6
+        for width, height in VIEWPORTS:
+            tab.set_viewport_size({'width': width, 'height': height})
+            issues = tab.evaluate(MEASURE)
+            assert not issues, ('story', width, issues)
+        print(f'Read-aloud passed at {len(VIEWPORTS)} viewport sizes.')
+        check_pdf(tab, sys.argv[2] if len(sys.argv) > 2 else None, story=True)
+        tab.emulate_media(media='screen')
+        tab.locator('.mode-link').click()
+        settle(tab)
+        assert tab.locator('.leaf').count() == 56
+        assert not errors, errors
         browser.close()
 
 

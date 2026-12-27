@@ -11,6 +11,8 @@ type: moment
 
 ![art]
 
-~~ NICE!
+~~ HOORAY!
 
-Sorry. I seem to have borrowed Jay’s outside voice.
+“Good one,” says Jay.
+
+“I heard you from the parking lot.”

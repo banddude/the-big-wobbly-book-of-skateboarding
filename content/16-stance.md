@@ -27,6 +27,4 @@ The way you stand is your **stance**. Left foot in front is *regular*. Right foo
 
 You can be plenty goofy with your left foot in front. I’ve seen it done.
 
-Can’t decide? Try both on the real board.
-
-Yes. Finally. The real board.
+Can’t decide? Try both ways again. A pair of fingers works, too.

@@ -1,31 +1,31 @@
 ---
-label: A note before we begin
+label: Two fingers
 page: 3
 id: begin
 img: assets/illustrations/pebble.svg
 alt: Duck studies a striped rock in the grass beside a skateboard.
 art: side
-width: 37
+width: 35
 ---
 
-**A note before we begin**
+**Can I borrow two fingers?**
 
 ![art]
 
-Ever looked at a skateboard and thought, *How hard can it be?*
+Put them on this page, right by Duck’s rock.
 
-Very.
+Those are your feet. The book’s your skateboard.
 
-How far do you have to go before you can say, “I rode a skateboard”?
+Ready? Slide your fingers all the way across. I’ll do the wheels.
 
-Across the park? All the way down the path? From here to that funny little rock over there?
+~~ Rrrrrrrrrrrrrrr.
 
-What if you only went the length of this book?
+How far did you go?
 
-~~ That counts.
+**One whole book.**
 
-Read this with a grown-up. A parent, a cool aunt, a slightly nervous grandfather. Somebody who can come outside and see it happen.
+“Does that count?” asks Duck.
 
-Especially that first little bit. It goes by awfully fast.
+Of course it counts. Now give me my turn. You do the wheels.
 
-> Grown-ups, wait until age five to start. For ages five through ten, stay close and watch every ride. Gear on, even on grass. [First aid is on page 48.](#urgent)
+> Grown-ups, you can read this together at any age. Under five, stick to finger rides on the page. For real rides, wait until at least five. Stay close, supervise every ride and check all the gear first. [First aid is on page 48.](#urgent)

@@ -1,22 +1,21 @@
 ---
-label: Where we sat
+label: The two daisies
 page: 44
 id: belong
 type: poem
 img: assets/illustrations/daisies.svg
-alt: Two white daisies in the patch of grass where Bunny and Squirrel sat together.
+alt: Two white daisies, five petals each, in the grass where Bunny and Squirrel sat together.
 art: center
-width: 82
+width: 98
 ---
 
-*A board beneath your feet, my dear,*
-*the whole wide world ahead.*
-*Some days you’ll fly. Some days you’ll fall.*
-*Some days you’ll coast instead.*
+*“Bunny, look.”*
 
 ![art]
 
-*One push. A wobble. One more push.*
-*And would you look at that?*
-*You just rolled past the very spot*
-*where you and I once sat.*
+*“Remember those two daisies*
+*the day I skinned my knee?*
+*I counted all the petals*
+*while you sat there with me.”*
+
+*“Ten,” says Bunny.*
