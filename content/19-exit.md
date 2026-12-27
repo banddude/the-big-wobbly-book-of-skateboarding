@@ -10,7 +10,7 @@ width: 100
 
 **4. Get off on purpose**
 
-“Show me with your fingers,” says Bunny.
+“Show me with your two fingers first,” says Bunny.
 
 Keep the board on the grass. Your grown-up holds it steady.
 

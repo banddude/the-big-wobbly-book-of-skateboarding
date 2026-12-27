@@ -24,4 +24,4 @@ Ask a skate coach to show you one of these on flat ground.
 
 Cover the first picture. Which foot is in front now?
 
-If that feels like starting all over again, welcome to switch.
+It can feel like learning to skate all over again. That’s how you know it’s switch.

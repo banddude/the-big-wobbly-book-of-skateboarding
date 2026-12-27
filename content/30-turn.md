@@ -10,18 +10,18 @@ width: 38
 
 **Turning**
 
-“Show me the turn,” says Kitty.
+“Now show me the turn,” says Kitty.
 
-Can you stop where you want to? Find a wide, clear space. Roll slowly, both feet across the board. Bend your knees.
+Once you can stop where you want to, find a wide, clear space. Roll slowly, both feet across the board. Bend your knees.
 
 **Look where you want to go.** Let your shoulders follow.
 
 ![art]
 
-Remember the worm? Press gently through your toes to curve that way. Back to the middle. Press through your heels to turn the other way.
+Remember tipping the board on the grass? Same thing, but now you’re rolling. Press gently through your toes to curve that way. Back to the middle. Press through your heels to turn the other way.
 
-Big, lazy **carving turns**. Link two. What did you draw?
+Make two big, lazy **carving turns**, one each way. What letter is that?
 
 ~~ A great big invisible S.
 
-Skate it with two fingers. Toes. Middle. Heels. Middle.
+Now skate it with two fingers. Toes. Middle. Heels. Middle.

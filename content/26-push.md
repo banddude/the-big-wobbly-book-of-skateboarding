@@ -20,4 +20,4 @@ Gear on? Board checked? Grown-up right there? Clear, flat path? Practiced [both 
 
 “How far?” asks Duck.
 
-~~ “One book is plenty.”
+~~ “About as long as this book.”

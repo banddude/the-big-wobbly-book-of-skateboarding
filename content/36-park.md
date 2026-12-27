@@ -23,6 +23,6 @@ Sit with your grown-up out of the way. Read the park rules together. Pick one sk
 
 ![art]
 
-“See that nice empty spot?” says Duck.
+“That spot’s empty!” says Duck. “I’m going there!”
 
-~~ “Wait. Where’d Squirrel go?”
+~~ “Wait,” says Turtle’s dad. “Watch Squirrel first.”

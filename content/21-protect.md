@@ -10,7 +10,7 @@ art: center
 
 **3. Protect your head**
 
-Tuck your chin a little. Stay loose. Try to land on the soft side of your thigh and roll with the fall. That saves one little wrist a whole body’s worth of work.
+Tuck your chin a little. Stay loose. Try to land on the soft side of your thigh and roll with the fall. That way one little wrist doesn’t have to catch all of you.
 
 Save shoulder rolls and knee slides for a lesson with a skate coach who can show you in person. No somersaults, please.
 

@@ -5,17 +5,15 @@ id: listen
 img: assets/illustrations/coast.svg
 alt: Bunny coasts to the right, both feet planted, with a little smile.
 art: center
-width: 33
+width: 38
 type: moment
 ---
 
-Shhh.
-
-I think somebody’s moving.
+Shhh. Bunny’s rolling.
 
 ![art]
 
-Two fingers on the page. Remember your job?
+Skate your two fingers along with her. You make the noise.
 
 ~~ Rrrrrrrrrrrrrrr.
 
@@ -23,4 +21,4 @@ A little louder.
 
 ~~ RRRRRRRRRRRR.
 
-Hear that, Bunny?
+Bunny hears you!

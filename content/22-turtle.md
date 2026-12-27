@@ -14,7 +14,7 @@ Tell your grown-up what happened and how you feel before you get up. Hit your he
 
 **The Turtle game**
 
-Soft, level grass. No rocks or holes. Gear on. Board to one side. Your grown-up calls out one of these three.
+Soft, level grass. No rocks or holes. Gear on. Board to one side. It’s like Simon Says. Your grown-up calls out one of these three.
 
 ![art]
 

@@ -10,7 +10,7 @@ width: 100
 
 **Both feet aboard**
 
-Walk two fingers through the pictures.
+Walk your two fingers through the pictures.
 
 ![art]
 

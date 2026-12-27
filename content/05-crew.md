@@ -27,4 +27,4 @@ density: roomy
 
 **Jay** has an excellent outside voice.
 
-~~ You’re in charge of the wheels.
+~~ You’re in charge of the wheel noise.

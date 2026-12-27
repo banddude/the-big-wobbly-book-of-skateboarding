@@ -14,9 +14,9 @@ width: 36
 
 ![art]
 
-“Bunny, are your feet glued on?”
+“Are your feet glued on?” asks Duck.
 
-“No.”
+“No,” says Bunny.
 
 “Suction cups?”
 

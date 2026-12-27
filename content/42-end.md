@@ -15,9 +15,9 @@ width: 95
 
 “How far can you go on one push?” asks Duck.
 
-“About one book,” says Bunny.
+“About as long as this book,” says Bunny.
 
-So Duck lays this book on the grass beside the path, to measure.
+So Duck lays it on the grass beside the path, to measure.
 
 The wind turns a page. Duck turns it back.
 

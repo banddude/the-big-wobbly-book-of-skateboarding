@@ -9,16 +9,16 @@ width: 89
 type: moment
 ---
 
-~~ You’re skateboarding!
+~~ “You’re skateboarding!”
 
 ![art]
 
-Front toes forward. Front knee bent. Bunny brushes the ground with her back shoe.
+Now stop with her. Front toes forward. Front knee bent. Bunny brushes the ground with her back shoe.
 
-Stop your fingers. Stop the wheels.
+Stop your fingers. Stop the noise.
 
-“Did you hear me stop?” whispers Bunny.
+“Hear that?” whispers Bunny.
 
-*“I didn’t hear a thing.”*
+“I don’t hear anything,” says Duck.
 
-“Exactly.”
+“That means we stopped.”

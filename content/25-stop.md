@@ -11,7 +11,7 @@ toc: yes
 
 **Stopping on purpose**
 
-“Before we go?” asks Duck.
+“Stop? Before we go?” asks Duck.
 
 “Especially before we go,” says Bunny.
 

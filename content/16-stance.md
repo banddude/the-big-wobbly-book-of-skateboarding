@@ -15,9 +15,9 @@ width: 92
 
 “Where’s my skateboard?” asks Kitty.
 
-“You’re on it,” says Bunny.
+“Pretend you’re standing on it,” says Bunny.
 
-Kitty looks down. “Oh. An invisible one.”
+Kitty looks down. “It’s beautiful.”
 
 Pick a spot across the room. Stand sideways, left foot closer to that spot. Bend your knees. Look where you want to go.
 

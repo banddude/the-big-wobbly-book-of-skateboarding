@@ -18,6 +18,6 @@ Tap your helmet. Check the buckle. Touch your elbow pads. Tap your wrist guards 
 
 Open your eyes. Who’s wearing the smallest helmet?
 
-~~ Where does he keep his knees?
+~~ Where would he put his knee pads?
 
 > Grown-ups, if you’re riding too, put your gear on first. Let your kid check your buckle.

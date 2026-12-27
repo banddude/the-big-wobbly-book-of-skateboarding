@@ -23,6 +23,6 @@ width: 80
 
 ![art]
 
-Duck has been practicing.
+Duck found that out yesterday.
 
-> Grown-ups, a *complete* comes assembled. Ask a skate shop to help find the right width and check that your child can turn the board.
+> Grown-ups, a *complete* is a board that comes assembled. Ask a skate shop to help find the right width and check that your child can turn the board.

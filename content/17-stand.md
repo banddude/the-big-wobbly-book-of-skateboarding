@@ -10,7 +10,7 @@ width: 46
 
 **Before you climb aboard**
 
-Put two fingers where Kitty’s shoes go.
+Stand two fingers on Kitty’s shoes below. That’s where your feet go.
 
 On a real board? Gear on. Before every ride, check with your grown-up. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix those first.
 
@@ -24,4 +24,4 @@ Front foot over the front bolts. Back foot over the back bolts. Both shoes acros
 
 “Bunny? Am I wobbling?”
 
-~~ “A little bit.”
+~~ “A little bit. Everybody does.”

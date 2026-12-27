@@ -1,5 +1,5 @@
 ---
-label: Two fingers
+label: Skate with two fingers
 page: 3
 id: begin
 img: assets/illustrations/pebble.svg
@@ -8,24 +8,24 @@ art: side
 width: 35
 ---
 
-**Can I borrow two fingers?**
+**Skate with two fingers**
+
+You can start skating right now. No board needed.
 
 ![art]
 
-Put them right here, beside Duck’s very important rock.
+Stand two fingers on this page, like a pair of legs. They’re on a tiny invisible skateboard.
 
-Those are your feet. This book is your skateboard.
+Slide them all the way across. Go around Duck’s rock. It’s a very important rock.
 
-Ready? Slide your fingers all the way across. I’ll do the wheels.
+Somebody has to make the wheel noise.
 
 ~~ Rrrrrrrrrrrrrrr.
 
-How far did you go?
+“Does that count as skating?” asks Duck.
 
-**One whole book.**
+It sure does. Some skaters ride tiny real boards with two fingers. It’s called **fingerboarding**.
 
-“Does that count?” asks Duck.
+Your fingers can ride along through the whole book. When you see *Rrrrr*, you make the noise.
 
-Of course it counts. My turn. You do the wheels.
-
-> Grown-ups, if your child is under five, keep the skating on the page. Wait until at least five for a real board. Check the gear first and stay close for every ride. [First aid is on page 48.](#urgent)
+> Grown-ups, this is how kids under five can skate along. Wait until at least five for a real board. Check the gear first and stay close for every ride. [First aid is on page 48.](#urgent)

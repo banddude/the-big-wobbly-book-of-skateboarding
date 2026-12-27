@@ -19,7 +19,7 @@ On your *head*, Kitty.
 
 ![art]
 
-“But I only have one tail.”
+“But what if I land on my tail?”
 
 Tony Hawk wore a helmet when he did his famous 900. That’s two and a half turns in the air.
 

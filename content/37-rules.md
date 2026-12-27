@@ -18,9 +18,9 @@ Follow the dots with your finger. From the ramp, around the box…
 
 ![art]
 
-Right through Duck’s nice empty spot.
+Right through Duck’s empty spot.
 
-That’s Squirrel’s **line**. Cutting in or taking her turn is *snaking*. Look both ways. Wait for your turn and a clear path. Ask, “Who’s next?”
+That’s Squirrel’s **line**, the path she’s about to skate. Cutting in or taking her turn is *snaking*. Look both ways. Wait for your turn and a clear path. Ask, “Who’s next?”
 
 **2. Give people room**
 

@@ -190,7 +190,6 @@ body:has(#detail[open]) {overflow:hidden}
 #tricks .art {margin:1.45em auto}
 #tricks .pg {font-size:max(1rem,2.94cqi); --space:.66em}
 #again .art {margin:1.36em auto}
-#begin .copy > h3 {text-align:center}
 #again .pull {margin:.48em auto 0}
 #crew .pg {--space:.5em}
 .contents a[href="#stop"] {padding-left:1.58em;color:var(--plum);font:italic 1em/1.35 var(--serif)}

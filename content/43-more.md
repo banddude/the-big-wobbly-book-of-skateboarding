@@ -11,7 +11,7 @@ type: moment
 
 Bunny gives the ground one little push.
 
-You do the wheels.
+You make the noise.
 
 ~~ Rrrrrrrrrrrrrrr.
 

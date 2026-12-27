@@ -16,7 +16,7 @@ Some days you’ll fly. Some days you’ll fall.
 
 Some days you’ll coast instead.
 
-Bunny’s teaching the whole crew to skateboard. Bring two fingers. You’re in charge of the wheels.
+Bunny’s teaching the whole crew to skateboard. Too little for a board? Ride along with two fingers.
 
 ![art]
 
