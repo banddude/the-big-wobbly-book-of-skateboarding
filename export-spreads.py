@@ -4,6 +4,12 @@ import argparse
 import pymupdf as pdf
 
 
+def words(page, clip=None):
+    """Each word with its position, measured from the left edge of its own page."""
+    offset = clip.x0 if clip else 0
+    return [(w[4], w[0] - offset, w[1], w[2] - offset, w[3]) for w in page.get_text('words', clip=clip)]
+
+
 def arrange(source, output):
     if source.resolve() == output.resolve():
         raise ValueError('Choose a separate destination for the spreads')
@@ -51,14 +57,22 @@ def arrange(source, output):
                 assert actual == expected
                 for slot, n in enumerate(pair):
                     clip = pdf.Rect(slot * width, 0, (slot + 1) * width, height)
-                    # Translating the right-hand form changes how the PDF
-                    # renderer rounds a few antialiased edges and gradients.
+                    # Every word has to land in the same place on its half of the sheet.
+                    placed, source_words = words(sheet, clip), words(pages[n])
+                    assert [w[0] for w in placed] == [w[0] for w in source_words], (n + 1, 'text')
+                    assert all(abs(a - b) < .05 for p, q in zip(placed, source_words)
+                               for a, b in zip(p[1:], q[1:])), (n + 1, 'moved text')
+                    # Translating the right-hand form changes how the PDF renderer
+                    # rounds antialiased edges and gradients. It can also nudge a
+                    # letter by a fraction of a pixel. Allow a scattering of those,
+                    # but no change that covers part of a drawing.
                     left = sheet.get_pixmap(clip=clip).samples
                     right = pages[n].get_pixmap().samples
+                    assert len(left) == len(right), (n + 1, 'size')
                     if left != right:
                         errors = [abs(a-b) for a, b in zip(left, right) if a != b]
-                        assert len(left) == len(right) and max(errors) <= 10, n
-                        assert sum(errors) / len(left) < .01, n
+                        assert sum(e > 10 for e in errors) / len(left) < .0005, (n + 1, 'drawing')
+                        assert sum(errors) / len(left) < .01, (n + 1, 'color')
         print(f'Checked all {len(numbers)-2} spreads, both covers and all internal links.')
 
 
