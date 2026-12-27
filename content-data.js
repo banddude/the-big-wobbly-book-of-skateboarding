@@ -79,14 +79,14 @@ const CONTENT_DATA = {
       "body": "*For everyone who ever fell down*\n\n*and got back up.*\n\n*And for everyone who fell down*\n\n*and sat there for a while.*\n\n*That’s okay too.*"
     },
     "03-begin.md": {
-      "label": "Skate with two fingers",
+      "label": "Before we begin",
       "page": "3",
       "id": "begin",
       "img": "assets/illustrations/pebble.svg",
       "alt": "Duck studies a striped rock in the grass beside a skateboard.",
       "art": "side",
-      "width": "35",
-      "body": "**Skate with two fingers**\n\nYou can start skating right now. No board needed.\n\n![art]\n\nStand two fingers on this page, like a pair of legs. They’re on a tiny invisible skateboard.\n\nSlide them all the way across. Go around Duck’s rock. It’s a very important rock.\n\nSomebody has to make the wheel noise.\n\n~~ Rrrrrrrrrrrrrrr.\n\n“Does that count as skating?” asks Duck.\n\nIt sure does. Some skaters ride tiny real boards with two fingers. It’s called **fingerboarding**.\n\nYour fingers can ride along through the whole book. When you see *Rrrrr*, you make the noise.\n\n> Grown-ups, this is how kids under five can skate along. Wait until at least five for a real board. Check the gear first and stay close for every ride. [First aid is on page 48.](#urgent)"
+      "width": "25",
+      "body": "**A NOTE BEFORE WE BEGIN**\n\n*Please actually read this part*\n\nThis is a real book about skateboarding. It will teach you real things about a real sport that real people do on real concrete.\n\n![art]\n\nIt’s for little kids, big kids and the grown-ups who love them. Skating is more fun when somebody’s cheering. Or at least standing nearby with a first aid kit and a concerned expression.\n\nIt’s going to be hard. You’re going to fall. You’re going to want to quit. And the difference between the people who become skateboarders and the people who don’t is not talent.\n\nIt’s stubbornness.\n\nAnd maybe this book.\n\n“And maybe a rock,” says Duck. “A very important rock.”\n\n~~ Let’s begin.\n\n> Grown-ups, check the gear and stay close. [First aid is on page 48.](#urgent)"
     },
     "04-contents.md": {
       "label": "Contents",
@@ -102,9 +102,8 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/crew.svg",
       "alt": "From left to right, Duck with his rock, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.",
       "art": "center",
-      "width": "94",
-      "density": "roomy",
-      "body": "**Roll call**\n\n“I call first!” says **Squirrel**.\n\n“I call last!” says **Turtle**.\n\n“You can’t call last,” says **Duck**.\n\n“I just did.”\n\n![art]\n\n**Kitty** wants to get all the way around one turn with both feet on the board. So far, one foot always slips off.\n\n**Baby Skate Bunny** is teaching the class. She’s fallen down more than anybody. That’s how she learned.\n\n**Jay** has an excellent outside voice.\n\n~~ You’re in charge of the wheel noise."
+      "width": "82",
+      "body": "**Roll call**\n\n“I call first!” says **Squirrel**.\n\n“I call last!” says **Turtle**.\n\n“You can’t call last,” says **Duck**.\n\n“I just did.”\n\n![art]\n\n**Kitty** wants to get all the way around one turn with both feet on the board. So far, one foot always slips off.\n\n**Baby Skate Bunny** is teaching the class. She’s fallen down more than anybody. That’s how she learned.\n\n**Jay** has an excellent outside voice.\n\n**You** make the wheel noise whenever somebody rolls.\n\n~~ Rrrrrrrrrrrrrrr."
     },
     "06-board.md": {
       "label": "The skateboard",
@@ -231,8 +230,8 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/steady.svg",
       "alt": "A grown-up holds the skateboard steady on grass while Kitty stands over the bolts. Bunny gives her a thumbs-up.",
       "art": "center",
-      "width": "46",
-      "body": "**Before you climb aboard**\n\nStand two fingers on Kitty’s shoes below. That’s where your feet go.\n\nOn a real board? Gear on. Before every ride, check with your grown-up. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix those first.\n\nFind flat, dry grass or thick carpet. Have your grown-up hold the board still so it can’t roll.\n\n**1. Stand on it**\n\nFront foot over the front bolts. Back foot over the back bolts. Both shoes across the board. Keep your weight in the middle.\n\n![art]\n\n“Bunny? Am I wobbling?”\n\n~~ “A little bit. Everybody does.”"
+      "width": "50",
+      "body": "**Before you climb aboard**\n\nLook at Kitty’s shoes below. That’s where your feet go.\n\nGear on. Before every ride, check with your grown-up. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix those first.\n\nFind flat, dry grass or thick carpet. Have your grown-up hold the board still so it can’t roll.\n\n**1. Stand on it**\n\nFront foot over the front bolts. Back foot over the back bolts. Both shoes across the board. Keep your weight in the middle.\n\n![art]\n\n“Bunny? Am I wobbling?”\n\n~~ “A little bit. Everybody does.”"
     },
     "18-step.md": {
       "label": "Bend and tip",
@@ -252,7 +251,7 @@ const CONTENT_DATA = {
       "alt": "Seen from above, both feet start across the board. The left shoe turns toward the nose. The right foot steps down beside the board.",
       "art": "center",
       "width": "100",
-      "body": "**4. Get off on purpose**\n\n“Show me with your two fingers first,” says Bunny.\n\nKeep the board on the grass. Your grown-up holds it steady.\n\nTurn your front toes toward the nose. Bend that knee. Step down *beside* the board with your back foot first. Bring your other foot along and walk forward.\n\n![art]\n\nWhich shoe turned? Which one stepped down first?\n\nNow try it with your feet. Step on. Step off. See if you can land as quietly as Kitty.\n\n“Was that quiet?” asks Duck.\n\n~~ “I heard it,” says the worm.\n\n> Grown-ups, keep holding the board until both feet are on the ground."
+      "body": "**4. Get off on purpose**\n\n“Anybody can fall off,” says Bunny. “Let’s *step* off.”\n\nKeep the board on the grass. Your grown-up holds it steady.\n\nTurn your front toes toward the nose. Bend that knee. Step down *beside* the board with your back foot first. Bring your other foot along and walk forward.\n\n![art]\n\nWhich shoe turned? Which one stepped down first?\n\nNow you try. Step on. Step off. See if you can land as quietly as Kitty.\n\n“Was that quiet?” asks Duck.\n\n~~ “I heard it,” says the worm.\n\n> Grown-ups, keep holding the board until both feet are on the ground."
     },
     "20-fall.md": {
       "label": "How to fall",
@@ -336,7 +335,7 @@ const CONTENT_DATA = {
       "alt": "Traveling right in regular stance, the mint left shoe points forward. The pink right shoe comes across the back bolts. The left shoe pivots across the front bolts.",
       "art": "center",
       "width": "100",
-      "body": "**Both feet aboard**\n\nWalk your two fingers through the pictures.\n\n![art]\n\n**1. Point.** Front toes toward the nose as you push.\n\n**2. Place.** Put your back foot across the back bolts.\n\n**3. Pivot.** Swivel on the ball of your front foot. Now both shoes go across the board.\n\nSoft knees. Weight in the middle. Eyes ahead. Coast.\n\n**4. Stop.** Front toes back toward the nose. Bend that knee. Use your [foot brake](#stop). Slower than a walk? You can step off, back foot first.\n\n> Rolling right in regular stance. Ride goofy? Your right foot leads and your left foot pushes."
+      "body": "**Both feet aboard**\n\nFollow the shoes. Mint is the left foot. Pink is the right.\n\n![art]\n\n**1. Point.** Front toes toward the nose as you push.\n\n**2. Place.** Put your back foot across the back bolts.\n\n**3. Pivot.** Swivel on the ball of your front foot. Now both shoes go across the board.\n\nSoft knees. Weight in the middle. Eyes ahead. Coast.\n\n**4. Stop.** Front toes back toward the nose. Bend that knee. Use your [foot brake](#stop). Slower than a walk? You can step off, back foot first.\n\n> Rolling right in regular stance. Ride goofy? Your right foot leads and your left foot pushes."
     },
     "28-listen.md": {
       "label": "Listen to the wheels",
@@ -347,7 +346,7 @@ const CONTENT_DATA = {
       "art": "center",
       "width": "38",
       "type": "moment",
-      "body": "Shhh. Bunny’s rolling.\n\n![art]\n\nSkate your two fingers along with her. You make the noise.\n\n~~ Rrrrrrrrrrrrrrr.\n\nA little louder.\n\n~~ RRRRRRRRRRRR.\n\nBunny hears you!"
+      "body": "“Oh no,” says Duck. “It’s moving.”\n\n![art]\n\n“It’s supposed to,” says Bunny.\n\nYou make the noise.\n\n~~ Rrrrrrrrrrrrrrr.\n\nA little louder.\n\n~~ RRRRRRRRRRRR.\n\nBunny hears you!"
     },
     "29-first.md": {
       "label": "You’re skateboarding!",
@@ -356,9 +355,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/first.svg",
       "alt": "Bunny rolls past Kitty, Squirrel, Duck and a grown-up Turtle with a huge smile. Jay flies overhead.",
       "art": "center",
-      "width": "89",
+      "width": "87",
       "type": "moment",
-      "body": "~~ “You’re skateboarding!”\n\n![art]\n\nNow stop with her. Front toes forward. Front knee bent. Bunny brushes the ground with her back shoe.\n\nStop your fingers. Stop the noise.\n\n“Hear that?” whispers Bunny.\n\n“I don’t hear anything,” says Duck.\n\n“That means we stopped.”"
+      "body": "~~ “You’re skateboarding!”\n\n![art]\n\nThat’s what we’ll all yell the first time you roll.\n\nNow Bunny stops. Front toes forward. Front knee bent. She brushes the ground with her back shoe. Stop the noise.\n\n“Hear that?” whispers Bunny.\n\n“I don’t hear anything,” says Duck.\n\n“That means we stopped.”"
     },
     "30-turn.md": {
       "label": "Turning",
@@ -367,8 +366,8 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/carve.svg",
       "alt": "Bunny leans into a broad turn around a pair of cones.",
       "art": "center",
-      "width": "38",
-      "body": "**Turning**\n\n“Now show me the turn,” says Kitty.\n\nOnce you can stop where you want to, find a wide, clear space. Roll slowly, both feet across the board. Bend your knees.\n\n**Look where you want to go.** Let your shoulders follow.\n\n![art]\n\nRemember tipping the board on the grass? Same thing, but now you’re rolling. Press gently through your toes to curve that way. Back to the middle. Press through your heels to turn the other way.\n\nMake two big, lazy **carving turns**, one each way. What letter is that?\n\n~~ A great big invisible S.\n\nNow skate it with two fingers. Toes. Middle. Heels. Middle."
+      "width": "40",
+      "body": "**Turning**\n\n“Now show me the turn,” says Kitty.\n\nOnce you can stop where you want to, find a wide, clear space. Roll slowly, both feet across the board. Bend your knees.\n\n**Look where you want to go.** Let your shoulders follow.\n\n![art]\n\nRemember tipping the board on the grass? Same thing, but now you’re rolling. Press gently through your toes to curve that way. Back to the middle. Press through your heels to turn the other way.\n\nMake two big, lazy **carving turns**, one each way. What letter is that?\n\n~~ A great big invisible S.\n\nSay it while you steer. Toes. Middle. Heels. Middle."
     },
     "31-race.md": {
       "label": "The race",
@@ -542,7 +541,7 @@ const CONTENT_DATA = {
       "alt": "A grown-up Turtle holds a first aid kit and tries to look calm as little Turtle rolls by.",
       "art": "side",
       "width": "43",
-      "body": "**FOR THE GROWN-UPS**\n\n*I saw you flinch*\n\nOf course you did. Skateboarding involves concrete and gravity, and your child is made of soft, breakable materials that you love very much.\n\n![art]\n\nLook at Turtle’s dad. He brought the first aid kit. When Turtle turns, so do Dad’s shoulders.\n\nUnder five, let them skate their fingers across the book. When they’re old enough and ready to ride, check the gear and the ground. Stay close and clear of their path.\n\nThen watch. They’ll ask if you saw. Pick one thing and tell them.\n\n“Yesterday you had to look down to find those bolts.”\n\n“I saw you wait for that kid.”\n\n“You stopped right where you wanted to.”\n\nIf they’re done, let them be done. Even if it took longer to get the pads on than they spent skating. Even if it’s six months before they ask to go back.\n\nKeep the board."
+      "body": "**FOR THE GROWN-UPS**\n\n*I saw you flinch*\n\nOf course you did. Skateboarding involves concrete and gravity, and your child is made of soft, breakable materials that you love very much.\n\n![art]\n\nLook at Turtle’s dad. He brought the first aid kit. When Turtle turns, so do Dad’s shoulders.\n\nHowever little they are, your job’s the same. Check the gear and the ground. Stay close and clear of their path.\n\nThen watch. They’ll ask if you saw. Pick one thing and tell them.\n\n“Yesterday you had to look down to find those bolts.”\n\n“I saw you wait for that kid.”\n\n“You stopped right where you wanted to.”\n\nIf they’re done, let them be done. Even if it took longer to get the pads on than they spent skating. Even if it’s six months before they ask to go back.\n\nKeep the board."
     },
     "47-look.md": {
       "label": "Look at their face",
@@ -578,8 +577,8 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/water.svg",
       "alt": "Squirrel stops for a drink.",
       "art": "side",
-      "width": "23",
-      "body": "**PRACTICE**\n\n*Your next ride*\n\n![art]\n\nUnder five? Skate two fingers across the pictures.\n\n**Every time you skate**\n\n- With a grown-up, check your [gear](#gear) and [board](#stand).\n- Find a flat, dry spot away from cars. Clear the path.\n- Warm up with a walk and [the Turtle game](#turtle).\n\n**Can you get off when you mean to?**\n\nOn grass, have your grown-up hold the board. [Find your stance](#stance). Try [stepping off](#exit) and the [foot brake](#stop).\n\n**Can you ride straight and stop?**\n\nOn smooth pavement, try [one tiny push](#push). [Coast, then stop](#feet). Once you can stop where you want, try a big [turn](#turn) each way.\n\n**Ready for a second push?**\n\nCoasting? Turn your front toes forward. Shift your weight onto that bent leg. Push again with your back foot.\n\nWater break! Tired? Call it a day."
+      "width": "28",
+      "body": "**PRACTICE**\n\n*Your next ride*\n\n![art]\n\n**Every time you skate**\n\n- With a grown-up, check your [gear](#gear) and [board](#stand).\n- Find a flat, dry spot away from cars. Clear the path.\n- Warm up with a walk and [the Turtle game](#turtle).\n\n**Can you get off when you mean to?**\n\nOn grass, have your grown-up hold the board. [Find your stance](#stance). Try [stepping off](#exit) and the [foot brake](#stop).\n\n**Can you ride straight and stop?**\n\nOn smooth pavement, try [one tiny push](#push). [Coast, then stop](#feet). Once you can stop where you want, try a big [turn](#turn) each way.\n\n**Ready for a second push?**\n\nCoasting? Turn your front toes forward. Shift your weight onto that bent leg. Push again with your back foot.\n\nWater break! Tired? Call it a day."
     },
     "51-games.md": {
       "label": "Turtle’s parking game",
@@ -589,7 +588,7 @@ const CONTENT_DATA = {
       "alt": "Turtle draws a big parking space in chalk.",
       "art": "center",
       "width": "80",
-      "body": "**WHEN YOU CAN STEER AND STOP**\n\n*Turtle’s parking game*\n\n“I need a parking spot,” says Duck.\n\n![art]\n\nWhere chalk is allowed, draw a space like Turtle’s. Make it huge. Leave lots of clear ground past it.\n\n- Skate two fingers into the picture. Can you stop inside the lines?\n- Roll slowly toward your chalk spot. Start braking early. Use your [foot brake](#stop) to stop inside it.\n- Draw dots far apart. Weave around them in big S-turns. Park again.\n\nDuck draws one more spot. The size of a cracker.\n\n~~ “It’s just right for my rock.”"
+      "body": "**WHEN YOU CAN STEER AND STOP**\n\n*Turtle’s parking game*\n\n“I need a parking spot,” says Duck.\n\n![art]\n\nWhere chalk is allowed, draw a space like Turtle’s. Make it huge. Leave lots of clear ground past it.\n\n- Walk it first. Point to the spot where you’ll start to brake.\n- Roll slowly toward your chalk spot. Start braking early. Use your [foot brake](#stop) to stop inside it.\n- Draw dots far apart. Weave around them in big S-turns. Park again.\n\nDuck draws one more spot. The size of a cracker.\n\n~~ “It’s just right for my rock.”"
     },
     "52-tricks.md": {
       "label": "Pick a new trick",
@@ -645,7 +644,7 @@ const CONTENT_DATA = {
       "art": "center",
       "width": "74",
       "density": "roomy",
-      "body": "**However wobbly, you belong.**\n\nSome days you’ll fly. Some days you’ll fall.\n\nSome days you’ll coast instead.\n\nBunny’s teaching the whole crew to skateboard. Too little for a board? Ride along with two fingers.\n\n![art]\n\n“Now what?” asks Duck.\n\n“Turn it over,” says Bunny.\n\n“The skateboard?”\n\n~~ “The book.”"
+      "body": "**However wobbly, you belong.**\n\nSome days you’ll fly. Some days you’ll fall.\n\nSome days you’ll coast instead.\n\nBunny’s teaching the whole crew to skateboard. She saved you a spot.\n\n![art]\n\n“Now what?” asks Duck.\n\n“Turn it over,” says Bunny.\n\n“The skateboard?”\n\n~~ “The book.”"
     },
     "98-spine.md": {
       "label": "Spine",

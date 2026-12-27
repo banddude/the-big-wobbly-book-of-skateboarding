@@ -9,11 +9,13 @@ width: 38
 type: moment
 ---
 
-Shhh. Bunny’s rolling.
+“Oh no,” says Duck. “It’s moving.”
 
 ![art]
 
-Skate your two fingers along with her. You make the noise.
+“It’s supposed to,” says Bunny.
+
+You make the noise.
 
 ~~ Rrrrrrrrrrrrrrr.
 

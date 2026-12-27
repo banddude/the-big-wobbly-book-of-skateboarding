@@ -10,7 +10,7 @@ width: 100
 
 **4. Get off on purpose**
 
-“Show me with your two fingers first,” says Bunny.
+“Anybody can fall off,” says Bunny. “Let’s *step* off.”
 
 Keep the board on the grass. Your grown-up holds it steady.
 
@@ -20,7 +20,7 @@ Turn your front toes toward the nose. Bend that knee. Step down *beside* the boa
 
 Which shoe turned? Which one stepped down first?
 
-Now try it with your feet. Step on. Step off. See if you can land as quietly as Kitty.
+Now you try. Step on. Step off. See if you can land as quietly as Kitty.
 
 “Was that quiet?” asks Duck.
 

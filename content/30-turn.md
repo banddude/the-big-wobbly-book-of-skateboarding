@@ -5,7 +5,7 @@ id: turn
 img: assets/illustrations/carve.svg
 alt: Bunny leans into a broad turn around a pair of cones.
 art: center
-width: 38
+width: 40
 ---
 
 **Turning**
@@ -24,4 +24,4 @@ Make two big, lazy **carving turns**, one each way. What letter is that?
 
 ~~ A great big invisible S.
 
-Now skate it with two fingers. Toes. Middle. Heels. Middle.
+Say it while you steer. Toes. Middle. Heels. Middle.

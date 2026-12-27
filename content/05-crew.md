@@ -5,8 +5,7 @@ id: crew
 img: assets/illustrations/crew.svg
 alt: From left to right, Duck with his rock, Kitty, Baby Skate Bunny, Turtle, Squirrel and Jay.
 art: center
-width: 94
-density: roomy
+width: 82
 ---
 
 **Roll call**
@@ -27,4 +26,6 @@ density: roomy
 
 **Jay** has an excellent outside voice.
 
-~~ You’re in charge of the wheel noise.
+**You** make the wheel noise whenever somebody rolls.
+
+~~ Rrrrrrrrrrrrrrr.

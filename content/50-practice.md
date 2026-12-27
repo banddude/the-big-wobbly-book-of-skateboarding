@@ -6,7 +6,7 @@ toc: yes
 img: assets/illustrations/water.svg
 alt: Squirrel stops for a drink.
 art: side
-width: 23
+width: 28
 ---
 
 **PRACTICE**
@@ -14,8 +14,6 @@ width: 23
 *Your next ride*
 
 ![art]
-
-Under five? Skate two fingers across the pictures.
 
 **Every time you skate**
 

@@ -10,7 +10,7 @@ width: 100
 
 **Both feet aboard**
 
-Walk your two fingers through the pictures.
+Follow the shoes. Mint is the left foot. Pink is the right.
 
 ![art]
 

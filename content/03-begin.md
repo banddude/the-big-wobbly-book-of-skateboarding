@@ -1,31 +1,31 @@
 ---
-label: Skate with two fingers
+label: Before we begin
 page: 3
 id: begin
 img: assets/illustrations/pebble.svg
 alt: Duck studies a striped rock in the grass beside a skateboard.
 art: side
-width: 35
+width: 25
 ---
 
-**Skate with two fingers**
+**A NOTE BEFORE WE BEGIN**
 
-You can start skating right now. No board needed.
+*Please actually read this part*
+
+This is a real book about skateboarding. It will teach you real things about a real sport that real people do on real concrete.
 
 ![art]
 
-Stand two fingers on this page, like a pair of legs. They’re on a tiny invisible skateboard.
+It’s for little kids, big kids and the grown-ups who love them. Skating is more fun when somebody’s cheering. Or at least standing nearby with a first aid kit and a concerned expression.
 
-Slide them all the way across. Go around Duck’s rock. It’s a very important rock.
+It’s going to be hard. You’re going to fall. You’re going to want to quit. And the difference between the people who become skateboarders and the people who don’t is not talent.
 
-Somebody has to make the wheel noise.
+It’s stubbornness.
 
-~~ Rrrrrrrrrrrrrrr.
+And maybe this book.
 
-“Does that count as skating?” asks Duck.
+“And maybe a rock,” says Duck. “A very important rock.”
 
-It sure does. Some skaters ride tiny real boards with two fingers. It’s called **fingerboarding**.
+~~ Let’s begin.
 
-Your fingers can ride along through the whole book. When you see *Rrrrr*, you make the noise.
-
-> Grown-ups, this is how kids under five can skate along. Wait until at least five for a real board. Check the gear first and stay close for every ride. [First aid is on page 48.](#urgent)
+> Grown-ups, check the gear and stay close. [First aid is on page 48.](#urgent)

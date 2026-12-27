@@ -18,7 +18,7 @@ width: 80
 
 Where chalk is allowed, draw a space like Turtle’s. Make it huge. Leave lots of clear ground past it.
 
-- Skate two fingers into the picture. Can you stop inside the lines?
+- Walk it first. Point to the spot where you’ll start to brake.
 - Roll slowly toward your chalk spot. Start braking early. Use your [foot brake](#stop) to stop inside it.
 - Draw dots far apart. Weave around them in big S-turns. Park again.
 
