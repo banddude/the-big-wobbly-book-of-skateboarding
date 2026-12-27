@@ -2,10 +2,10 @@
 label: However wobbly, you belong
 page: 45
 id: home
-img: assets/illustrations/home.svg
-alt: Squirrel leads Bunny around the bend at sunset, past the two white daisies.
+img: assets/illustrations/together.svg
+alt: Bunny and Squirrel roll past the two daisies where they sat after the fall.
 art: center
-width: 100
+width: 81
 type: poem
 ---
 

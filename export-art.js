@@ -26,10 +26,7 @@ const width = 4400, gap = 54, margin = 18;
 const layers = [];
 // Inkscape displays these labels in its Layers and Objects panel.
 function partLabel(part) {
-  const cast = { B: 'Bunny', S: 'Squirrel', K: 'Kitty' };
-  const duck = ['ride', 'stand', 'pebble', 'watch', 'lunch', 'low', 'shirts', 'plan', 'class'];
-  if (duck.includes(part)) return 'Duck ' + part;
-  return part.replace(/^([BSK])-/, (_, code) => cast[code] + ' ')
+  return part.replace(/^s(\d+)-/, 'Group $1 · ')
     .replaceAll('-', ' ').replace(/^./, c => c.toUpperCase());
 }
 let top = 0;
@@ -43,7 +40,10 @@ for (const size of rows) {
     const scale = height / f.h;
     const pageW = f.w * scale + 2 * margin;
     // Localize paint servers, reusable parts and their references across pages.
-    const content = f.body.replace(/\bid="([^"]+)"/g, 'id="' + prefix + '-$1"')
+    const content = f.body
+      .replace(/<g id="([^"]+)"/g, (tag, part) =>
+        tag + ' inkscape:label="' + escape(partLabel(part)) + '"')
+      .replace(/\bid="([^"]+)"/g, 'id="' + prefix + '-$1"')
       .replace(/url\(#/g, 'url(#' + prefix + '-')
       .replace(/href="#/g, 'href="#' + prefix + '-')
       .replace(/<g data-part="([^"]+)"/g, (tag, part) =>

@@ -3,6 +3,7 @@ from pathlib import Path
 from hashlib import sha256
 import os
 import sys
+import tempfile
 import subprocess
 import re
 from collections import Counter
@@ -29,16 +30,31 @@ def check_vectors(tab):
     paths = tab.locator('.leaf img').evaluate_all(
         "images => images.map(img => img.getAttribute('src').split('?')[0])")
     assert len(paths) == len(set(paths)) == 53
-    for path in paths:
+    assert {ROOT / path for path in paths} == set((ROOT / 'assets/illustrations').glob('*.svg'))
+    # Inspect the combined master too. Namespacing is essential when many
+    # drawings have their own gradients and reusable components.
+    with tempfile.TemporaryDirectory() as tmp:
+        sheet = Path(tmp) / 'sheet.svg'
+        subprocess.run(['node', 'export-art.js', str(sheet)], cwd=ROOT, check=True)
+        master = ET.parse(sheet).getroot()
+        layer_ids = ['art-p' + num.zfill(2) for num in tab.locator('.leaf').evaluate_all(
+            "els => els.map((el, i) => el.querySelector('img') ? String(i + 1) : '').filter(Boolean)")]
+        layers = master.findall('{*}g')
+        assert [layer.get('id') for layer in layers] == layer_ids
+        assert all(layer.get('{http://www.inkscape.org/namespaces/inkscape}groupmode') == 'layer'
+                   for layer in layers)
+    for path in paths + ['sheet.svg']:
         asset = ROOT / path
         assert asset.suffix == '.svg', path
-        svg = ET.parse(asset).getroot()
+        svg = master if path == 'sheet.svg' else ET.parse(asset).getroot()
         assert svg.get('viewBox') and svg.find('{*}title') is not None, path
-        ids = [el.get('id') for el in svg.iter() if el.get('id')]
-        assert len(ids) == len(set(ids)), (path, 'duplicate ID')
+        names = [el.get('id') for el in svg.iter() if el.get('id')]
+        ids = set(names)
+        assert len(names) == len(ids), (path, 'duplicate ID')
         assert svg.findall('.//{*}path'), path
         for el in svg.iter():
             tag = el.tag.split('}')[-1]
+            assert all('data:' not in value for value in el.attrib.values()), (path, tag)
             assert tag not in ('image', 'feImage', 'filter', 'foreignObject',
                                'script', 'style', 'text'), (path, tag)
             for attr, value in el.attrib.items():
@@ -54,7 +70,7 @@ def check_vectors(tab):
     original = ROOT / 'assets/illustrations/04-turtle.png'
     assert sha256(original.read_bytes()).hexdigest() == (
         '72d1c1ebf8b55e18b675b233e03c569b177c43d962d352d301938da424beea48')
-    print('All 53 standalone SVGs and both sets of lettering and arrows passed.')
+    print('All 53 standalone SVGs, the layered sheet and both sets of lettering and arrows passed.')
 
 
 VIEWPORTS = [(320, 640), (360, 800), (375, 812), (390, 844), (430, 932),

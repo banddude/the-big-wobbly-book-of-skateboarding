@@ -3,7 +3,7 @@ label: Six unwritten rules
 page: 37
 id: rules
 img: assets/illustrations/lines.svg
-alt: An overhead view of a skatepark. A dotted line curls past a ledge and back to a ramp. Friends wait on the grass.
+alt: The dotted line starts at a ramp and curves around a ledge. Duck and Turtle wait on the grass.
 art: center
 width: 79
 ---

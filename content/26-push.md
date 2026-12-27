@@ -3,7 +3,7 @@ label: One little push
 page: 26
 id: push
 img: assets/illustrations/push.svg
-alt: Bunny rolls to the right, front foot over the front bolts and back foot pushing on the ground.
+alt: Bunny rolls to the right with her front foot on the deck and her back foot stretched out behind her.
 art: center
 width: 44
 ---

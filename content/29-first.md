@@ -3,7 +3,7 @@ label: You’re skateboarding!
 page: 29
 id: first
 img: assets/illustrations/first.svg
-alt: Bunny rides down the path while friends cheer from the grass and a grown-up Turtle watches.
+alt: Bunny rolls between her friends and a grown-up Turtle. Jay flies above Kitty and Squirrel.
 art: center
 width: 98
 type: moment

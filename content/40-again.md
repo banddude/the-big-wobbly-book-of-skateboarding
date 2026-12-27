@@ -2,8 +2,8 @@
 label: Watch her feet
 page: 40
 id: again
-img: assets/illustrations/kitty.svg
-alt: Kitty rolls toward a familiar crack and a leaf. Her eyes are on the turn.
+img: assets/illustrations/approach.svg
+alt: A close look at Kitty’s feet. Both shoes stay planted as her wheels pass a crack and a leaf.
 art: center
 width: 96
 type: moment

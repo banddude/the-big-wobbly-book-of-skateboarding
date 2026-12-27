@@ -3,7 +3,7 @@ label: Jay’s outside voice
 page: 38
 id: warning
 img: assets/illustrations/shout.svg
-alt: Jay calls a warning as a loose skateboard zooms past. Duck watches from a bench off the path.
+alt: Jay calls a warning as a loose board zooms past. Duck watches from the grass.
 art: center
 width: 85
 ---

@@ -4,7 +4,7 @@ page: 23
 id: duck
 type: poem
 img: assets/illustrations/duck.svg
-alt: Duck crouches until his belly touches the grass. An ant is waiting to get by.
+alt: Duck crouches so low his belly touches the grass. Bunny giggles.
 art: center
 width: 54
 ---

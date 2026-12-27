@@ -2,10 +2,10 @@
 label: Pick a new trick
 page: 52
 id: tricks
-img: assets/illustrations/together.svg
-alt: Bunny and Squirrel roll past the daisies together.
+img: assets/illustrations/switch.svg
+alt: The boards travel to the right. The first rider leads with the left foot. The second leads with the right.
 art: center
-width: 65
+width: 84
 ---
 
 **WEEKS 5 TO 8**

@@ -4,7 +4,7 @@ page: 42
 id: end
 toc: yes
 img: assets/illustrations/book.svg
-alt: An open book on the grass by the path, with a little rock to hold the pages down.
+alt: Duck stands by an open book. A smooth rock holds down a page.
 art: center
 width: 87
 ---

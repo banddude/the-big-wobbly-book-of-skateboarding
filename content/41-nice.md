@@ -2,10 +2,10 @@
 label: Remember Kitty?
 page: 41
 id: nice
-img: assets/illustrations/turn.svg
-alt: Kitty carves all the way around the turn with both feet on her board. Bunny and Jay cheer.
+img: assets/illustrations/kitty.svg
+alt: Kitty rides through her turn. Bunny cheers from the side.
 art: center
-width: 100
+width: 94
 type: moment
 ---
 
