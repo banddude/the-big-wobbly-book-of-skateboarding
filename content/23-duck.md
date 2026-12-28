@@ -12,6 +12,7 @@ width: 70
 *If you should fall (and you will fall),*
 *remember what to do:*
 *Get low. Stay loose. Protect your head.*
+*Get small. Get round. Protect your crown.*
 *We’ll come and check on you.*
 
 ![art]

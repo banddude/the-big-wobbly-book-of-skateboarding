@@ -6,7 +6,7 @@ type: poem
 img: assets/illustrations/daisies.svg
 alt: Two white daisies, five petals each, in the grass where Bunny and Squirrel sat together.
 art: center
-width: 82
+width: 49
 ---
 
 *On the way home, Squirrel stops.*
@@ -21,3 +21,9 @@ width: 82
 
 *“Ten,” says Bunny.*
 *“I was counting, too.”*
+
+*You fell.*
+*I saw.*
+*That looked like it hurt quite a lot.*
+*But here’s the remarkable, wonderful thing:*
+*You are tougher than you thought.*

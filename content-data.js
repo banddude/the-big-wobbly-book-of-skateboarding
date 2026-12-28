@@ -295,7 +295,7 @@ const CONTENT_DATA = {
       "alt": "Duck gets so low that an ant has to stop and wait.",
       "art": "center",
       "width": "70",
-      "body": "*If you should fall (and you will fall),*\n*remember what to do:*\n*Get low. Stay loose. Protect your head.*\n*We’ll come and check on you.*\n\n![art]\n\n*“Turtle!” Duck gets down so low*\n*his tummy’s on the ground.*\n*“Beep beep!” says Ant. “You’re on my road!*\n*I’ll have to go around!”*"
+      "body": "*If you should fall (and you will fall),*\n*remember what to do:*\n*Get low. Stay loose. Protect your head.*\n*Get small. Get round. Protect your crown.*\n*We’ll come and check on you.*\n\n![art]\n\n*“Turtle!” Duck gets down so low*\n*his tummy’s on the ground.*\n*“Beep beep!” says Ant. “You’re on my road!*\n*I’ll have to go around!”*"
     },
     "24-ride.md": {
       "label": "Your first ride",
@@ -520,8 +520,8 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/daisies.svg",
       "alt": "Two white daisies, five petals each, in the grass where Bunny and Squirrel sat together.",
       "art": "center",
-      "width": "82",
-      "body": "*On the way home, Squirrel stops.*\n*“Bunny, look!”*\n\n![art]\n\n*“It’s those two daisies from the day*\n*I fell and skinned my knee.*\n*I counted all the petals while*\n*you sat right there with me.”*\n\n*“Ten,” says Bunny.*\n*“I was counting, too.”*"
+      "width": "49",
+      "body": "*On the way home, Squirrel stops.*\n*“Bunny, look!”*\n\n![art]\n\n*“It’s those two daisies from the day*\n*I fell and skinned my knee.*\n*I counted all the petals while*\n*you sat right there with me.”*\n\n*“Ten,” says Bunny.*\n*“I was counting, too.”*\n\n*You fell.*\n*I saw.*\n*That looked like it hurt quite a lot.*\n*But here’s the remarkable, wonderful thing:*\n*You are tougher than you thought.*"
     },
     "45-home.md": {
       "label": "The long way home",
@@ -530,9 +530,9 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/together.svg",
       "alt": "Bunny and Squirrel roll past the two daisies where they sat after the fall. Bunny holds out a paw.",
       "art": "center",
-      "width": "68",
+      "width": "41",
       "type": "poem",
-      "body": "![art]\n\n*“Want to sit a little bit?” asks Bunny.*\n*“Not yet. Let’s ride a BIG bit!”*\n\n*So go. Be brave. Be safe. Be kind.*\n*Wear your helmet. Bend your knees.*\n*Remember, as you roll along:*\n*You’re doing this. You’re doing this!*\n*However wobbly, you belong.*\n\n**The end**"
+      "body": "![art]\n\n*“Want to sit a little bit?” asks Bunny.*\n*“Not yet. Let’s ride a BIG bit!”*\n\n*Every push is forward*\n*(even when it doesn’t feel that way).*\n*And every fall’s a story*\n*that you’ll tell someone someday.*\n\n*So go. Be brave. Be safe. Be kind.*\n*Wear your helmet. Bend your knees.*\n*Remember, as you roll along:*\n*You’re doing this. You’re doing this!*\n*However wobbly, you belong.*\n\n**The end**"
     },
     "46-parents.md": {
       "label": "For the grown-ups",
