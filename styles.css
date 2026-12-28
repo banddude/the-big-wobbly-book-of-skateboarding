@@ -74,17 +74,16 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .title span:nth-child(4) {font-size:1.16em; color:var(--pine)}
 .title p {margin:2.1cqi 0 1.2cqi; font-size:3.07cqi; line-height:1.2; font-style:italic}
 .title strong {font-size:3.45cqi}
-/* The copy keeps its own height, so the small print always starts below the picture. */
-.dedication .full {left:55%;width:42%;top:12cqi;height:55cqi}
-.smallprint {margin:auto 7.2cqi 5cqi; font:max(.72rem,1.55cqi)/1.38 var(--sans); color:#6f5a4d; text-align:left; text-wrap:pretty}
-.dedication .copy {display:flex; flex-direction:column; justify-content:center; min-height:79cqi; padding:0 0 0 4cqi; width:54%;font:italic 3.3cqi/1.32 var(--serif); color:var(--plum)}
+.dedication .full {left:55%;width:42%;top:24%;height:55%}
+.dedication .copy {padding:0 0 0 4cqi; width:54%;font:italic 3.3cqi/1.32 var(--serif); color:var(--plum)}
 .dedication p {margin-bottom:.15em}
 .dedication p:nth-of-type(2n) {margin-bottom:1.2em}
 .back-cover {text-align:center; font-size:max(1rem,3.03cqi)}
 .back-cover h2 {color:var(--clay)}
 .back-cover p {text-wrap:balance}
 .back-cover .pull {font-size:1.35em}
-.contents a {display:flex; align-items:baseline; gap:.43em; padding:.18em 0;text-decoration:none; font-size:1.045em}
+.contents a {display:flex; align-items:baseline; gap:.43em; padding:.075em 0;text-decoration:none; font-size:1.045em; line-height:1.24}
+.smallprint {margin-top:auto; padding-top:max(.9rem,1.6cqi); font:max(.72rem,1.5cqi)/1.36 var(--sans); color:#6f5a4d; text-wrap:pretty}
 .contents a b {color:var(--clay); min-width:1em}
 .contents a span {text-wrap:balance}
 .contents a i {flex:1; min-width:.9em; border-bottom:2px dotted #b9a591}
@@ -224,7 +223,7 @@ body:has(#detail[open]) {overflow:hidden}
   #stop .art.side {float:none; width:64%;margin:.8em auto}
   #helmet-poem .art.center {width:48%}
   .side {width:max(var(--size),33%)}
-  .contents a {padding:.5em 0}
+  .contents a {padding:.5em 0;line-height:1.35}
   .chart .copy {gap:3.8cqi}
   .chart .art.center {width:100%}
   #truck .art.center {width:96%}
