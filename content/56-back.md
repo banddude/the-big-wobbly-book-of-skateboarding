@@ -16,7 +16,7 @@ Some days you’ll fly. Some days you’ll fall.
 
 Some days you’ll coast instead.
 
-Bunny’s teaching the whole crew to skateboard. She saved you a spot.
+Everyone can skate. Bunny saved you a spot.
 
 ![art]
 

@@ -85,8 +85,9 @@ function leaf(page) {
   const showNumber = page.page > 2 && page.type !== 'back-cover';
   const footer = showNumber ? '<footer><a href="#contents" aria-label="Page ' +
     page.page + ', return to contents">' + page.page + '</a></footer>' : '';
+  const small = page.smallprint ? '<div class="smallprint">' + inline(page.smallprint) + '</div>' : '';
   el.innerHTML = '<div class="pg ' + (page.type || '') + ' ' + (page.density || '') +
-    '"><div class="copy">' + compose(page) + '</div>' + footer + '</div>';
+    '"><div class="copy">' + compose(page) + '</div>' + small + footer + '</div>';
   return el;
 }
 

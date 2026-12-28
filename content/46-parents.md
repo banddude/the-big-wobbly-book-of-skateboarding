@@ -19,7 +19,7 @@ Of course you did. Skateboarding involves concrete and gravity, and your child i
 
 Look at Turtle’s dad. He brought the first aid kit. When Turtle turns, so do Dad’s shoulders.
 
-However little they are, your job’s the same. Check the gear and the ground. Stay close and clear of their path.
+You know your kid. When they’re ready, check the gear and the ground. Stay close and clear of their path.
 
 Then watch. They’ll ask if you saw. Pick one thing and tell them.
 

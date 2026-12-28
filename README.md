@@ -2,7 +2,7 @@
 
 A 56-page picture book by Mike Shaffer that teaches kids to skateboard. Open [index.html](index.html) with its assets beside it. The reader works offline. Select a page number to return to the contents or **Jacket** to see the back, spine and front together.
 
-Everybody follows Kitty through the same lesson. The reader makes the wheel noise, spots what the shoes are doing and helps cheer Kitty on. The book is for little kids, big kids and the grown-ups beside them, and it sets no minimum age. The practice games build on what a rider can already do, with a grown-up there to help.
+Everybody follows Kitty through the same lesson. The reader makes the wheel noise, spots what the shoes are doing and helps cheer Kitty on. Everyone can skate, so the book is for little kids, big kids and the grown-ups beside them. The practice games build on what a rider can already do, with a grown-up there to help.
 
 ## Editing the book
 
@@ -10,6 +10,7 @@ The [manifest](content/manifest.json) orders the 56 pages, including the covers.
 
 Run `node build-content-data.js` after editing the manuscript. Commit the regenerated `content-data.js` with the source changes. Run `node build-content-data.js --check` to verify the manifest, page sequence, assets, links and generated copy.
 
+- The safety small print on page 2 comes from `smallprint` in that page’s settings. The note to grown-ups on page 3 says the same thing in everyday words. Change them together, and have a publishing lawyer approve both before print.
 - The reader makes the wheel noise. Page 5 explains it. Pages 28, 29 and 43 use it, so spell it the same way there. Duck’s “very important rock” starts on page 3 and pays off on page 42.
 - Some lines set up later ones, so change them together. On page 5, Bunny has fallen down more than anybody and one of Kitty’s feet always slips off the board. Turtle saves a hooray on page 31, and the reader lets one out on page 41. Squirrel is done “forever” on page 32 and back on page 36. She counts ten petals on page 33, and Bunny knows the number on page 44.
 - The dedication and the poems on pages 15, 23, 45 and 47 are built on Mike’s original lines. The story ends on “However wobbly, you belong,” and “LOOK at their face” comes right after it for the grown-ups. Both are author decisions in the [editorial review](content/notes/editorial-review-synthesis.md).

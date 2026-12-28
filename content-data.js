@@ -76,6 +76,7 @@ const CONTENT_DATA = {
       "type": "dedication",
       "img": "assets/illustrations/rest.svg",
       "alt": "Bunny sits quietly on her skateboard with her eyes closed.",
+      "smallprint": "Skateboarding can cause serious injury, even with safety gear. Children should skate only with an adult watching and a helmet, pads and wrist guards on. A parent or guardian should decide when a child is ready. If you aren’t sure, ask the child’s doctor. This book is not a substitute for in-person lessons or medical care. The author and publisher make no guarantees about the information in it and are not responsible for any injury or loss that results from using it.",
       "body": "*For everyone who ever fell down*\n\n*and got back up.*\n\n*And for everyone who fell down*\n\n*and sat there for a while.*\n\n*That’s okay too.*"
     },
     "03-begin.md": {
@@ -86,7 +87,8 @@ const CONTENT_DATA = {
       "alt": "Duck studies a striped rock in the grass beside a skateboard.",
       "art": "side",
       "width": "25",
-      "body": "**A NOTE BEFORE WE BEGIN**\n\n*Please actually read this part*\n\nThis is a real book about skateboarding. It will teach you real things about a real sport that real people do on real concrete.\n\n![art]\n\nIt’s for little kids, big kids and the grown-ups who love them. Skating is more fun when somebody’s cheering. Or at least standing nearby with a first aid kit and a concerned expression.\n\nIt’s going to be hard. You’re going to fall. You’re going to want to quit. And the difference between the people who become skateboarders and the people who don’t is not talent.\n\nIt’s stubbornness.\n\nAnd maybe this book.\n\n“And maybe a rock,” says Duck. “A very important rock.”\n\n~~ Let’s begin.\n\n> Grown-ups, check the gear and stay close. [First aid is on page 48.](#urgent)"
+      "density": "compact",
+      "body": "**A NOTE BEFORE WE BEGIN**\n\n*Please actually read this part*\n\nThis is a real book about skateboarding. It will teach you real things about a real sport that real people do on real concrete.\n\n![art]\n\n**Everyone can skate.** Little kids, big kids and the grown-ups who love them. It’s more fun when somebody’s cheering. Or at least standing nearby with a first aid kit and a concerned expression.\n\nIt’s going to be hard. You’re going to fall. You’re going to want to quit. And the difference between the people who become skateboarders and the people who don’t is not talent.\n\nIt’s stubbornness.\n\nAnd maybe this book.\n\n“And maybe a rock,” says Duck. “A very important rock.”\n\n~~ Let’s begin.\n\n> Grown-ups, skateboarding can cause serious injuries, even with gear on. You know your kid, so you decide when they’re ready. Check the gear and stay close. [First aid is on page 48.](#urgent)"
     },
     "04-contents.md": {
       "label": "Contents",
@@ -541,7 +543,7 @@ const CONTENT_DATA = {
       "alt": "A grown-up Turtle holds a first aid kit and tries to look calm as little Turtle rolls by.",
       "art": "side",
       "width": "43",
-      "body": "**FOR THE GROWN-UPS**\n\n*I saw you flinch*\n\nOf course you did. Skateboarding involves concrete and gravity, and your child is made of soft, breakable materials that you love very much.\n\n![art]\n\nLook at Turtle’s dad. He brought the first aid kit. When Turtle turns, so do Dad’s shoulders.\n\nHowever little they are, your job’s the same. Check the gear and the ground. Stay close and clear of their path.\n\nThen watch. They’ll ask if you saw. Pick one thing and tell them.\n\n“Yesterday you had to look down to find those bolts.”\n\n“I saw you wait for that kid.”\n\n“You stopped right where you wanted to.”\n\nIf they’re done, let them be done. Even if it took longer to get the pads on than they spent skating. Even if it’s six months before they ask to go back.\n\nKeep the board."
+      "body": "**FOR THE GROWN-UPS**\n\n*I saw you flinch*\n\nOf course you did. Skateboarding involves concrete and gravity, and your child is made of soft, breakable materials that you love very much.\n\n![art]\n\nLook at Turtle’s dad. He brought the first aid kit. When Turtle turns, so do Dad’s shoulders.\n\nYou know your kid. When they’re ready, check the gear and the ground. Stay close and clear of their path.\n\nThen watch. They’ll ask if you saw. Pick one thing and tell them.\n\n“Yesterday you had to look down to find those bolts.”\n\n“I saw you wait for that kid.”\n\n“You stopped right where you wanted to.”\n\nIf they’re done, let them be done. Even if it took longer to get the pads on than they spent skating. Even if it’s six months before they ask to go back.\n\nKeep the board."
     },
     "47-look.md": {
       "label": "Look at their face",
@@ -644,7 +646,7 @@ const CONTENT_DATA = {
       "art": "center",
       "width": "74",
       "density": "roomy",
-      "body": "**However wobbly, you belong.**\n\nSome days you’ll fly. Some days you’ll fall.\n\nSome days you’ll coast instead.\n\nBunny’s teaching the whole crew to skateboard. She saved you a spot.\n\n![art]\n\n“Now what?” asks Duck.\n\n“Turn it over,” says Bunny.\n\n“The skateboard?”\n\n~~ “The book.”"
+      "body": "**However wobbly, you belong.**\n\nSome days you’ll fly. Some days you’ll fall.\n\nSome days you’ll coast instead.\n\nEveryone can skate. Bunny saved you a spot.\n\n![art]\n\n“Now what?” asks Duck.\n\n“Turn it over,” says Bunny.\n\n“The skateboard?”\n\n~~ “The book.”"
     },
     "98-spine.md": {
       "label": "Spine",

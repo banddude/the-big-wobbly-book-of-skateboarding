@@ -74,8 +74,10 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .title span:nth-child(4) {font-size:1.16em; color:var(--pine)}
 .title p {margin:2.1cqi 0 1.2cqi; font-size:3.07cqi; line-height:1.2; font-style:italic}
 .title strong {font-size:3.45cqi}
-.dedication .full {left:55%;width:42%;top:24%;height:55%}
-.dedication .copy {padding:0 0 0 4cqi; width:54%;font:italic 3.3cqi/1.32 var(--serif); color:var(--plum)}
+/* The copy keeps its own height, so the small print always starts below the picture. */
+.dedication .full {left:55%;width:42%;top:12cqi;height:55cqi}
+.smallprint {margin:auto 7.2cqi 5cqi; font:max(.72rem,1.55cqi)/1.38 var(--sans); color:#6f5a4d; text-align:left; text-wrap:pretty}
+.dedication .copy {display:flex; flex-direction:column; justify-content:center; min-height:79cqi; padding:0 0 0 4cqi; width:54%;font:italic 3.3cqi/1.32 var(--serif); color:var(--plum)}
 .dedication p {margin-bottom:.15em}
 .dedication p:nth-of-type(2n) {margin-bottom:1.2em}
 .back-cover {text-align:center; font-size:max(1rem,3.03cqi)}
