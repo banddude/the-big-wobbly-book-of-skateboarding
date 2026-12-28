@@ -3,7 +3,7 @@ label: One little push
 page: 26
 id: push
 img: assets/illustrations/push.svg
-alt: Bunny rolls right with her front foot on the board. Her back foot swings up behind her after one little push.
+alt: Bunny rolls right with her front foot on the board. Her back foot is just leaving the ground after one little push.
 art: center
 width: 29
 ---

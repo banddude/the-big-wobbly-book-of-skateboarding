@@ -3,9 +3,9 @@ label: One whole Kitty
 page: 34
 id: kitty
 img: assets/illustrations/measure.svg
-alt: Kitty stretches out on the grass, her tail at the crack and her whiskers reaching for the leaf.
+alt: Seen from above, Kitty lies stretched out on the grass. Her helmet is level with the leaf, and her tail reaches back to the crack.
 art: center
-width: 64
+width: 58
 density: roomy
 ---
 

@@ -5,7 +5,7 @@ id: stand
 img: assets/illustrations/steady.svg
 alt: Turtle’s dad crouches on the grass and holds the skateboard steady while Kitty stands over the bolts. Bunny gives her a thumbs-up.
 art: center
-width: 64
+width: 52
 ---
 
 **Before you climb aboard**

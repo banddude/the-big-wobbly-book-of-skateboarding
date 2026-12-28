@@ -3,7 +3,7 @@ label: One last check
 page: 14
 id: check
 img: assets/illustrations/check.svg
-alt: Bunny closes her eyes and touches her helmet while a tiny worm in a tiny helmet watches.
+alt: Bunny closes her eyes and feels for her helmet buckle while a tiny worm in a tiny helmet watches.
 art: center
 width: 62
 ---

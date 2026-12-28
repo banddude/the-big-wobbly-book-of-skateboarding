@@ -3,7 +3,7 @@ label: Room for everyone
 page: 39
 id: cheer
 img: assets/illustrations/shirts.svg
-alt: Duck carries a water bottle and two sweatshirts. His striped rock peeks out of a pocket.
+alt: Duck carries a water bottle and two sweatshirts, one tied around his middle and one hung over his wing. His striped rock peeks out of its pocket.
 art: side
 width: 39
 ---

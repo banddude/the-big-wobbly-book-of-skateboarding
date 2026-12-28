@@ -198,7 +198,7 @@ const CONTENT_DATA = {
       "page": "14",
       "id": "check",
       "img": "assets/illustrations/check.svg",
-      "alt": "Bunny closes her eyes and touches her helmet while a tiny worm in a tiny helmet watches.",
+      "alt": "Bunny closes her eyes and feels for her helmet buckle while a tiny worm in a tiny helmet watches.",
       "art": "center",
       "width": "62",
       "body": "**One last check**\n\nKeep both feet on the ground. Can you do this with your eyes shut?\n\nTap your helmet. Check the buckle. Touch your elbow pads. Tap your wrist guards together. Give each knee pad a knock. Wiggle all ten toes.\n\n![art]\n\nOpen your eyes. Who’s wearing the smallest helmet?\n\n~~ Where would he put his knee pads?\n\n> Grown-ups, if you’re riding too, put your gear on first. Let your kid check your buckle."
@@ -232,7 +232,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/steady.svg",
       "alt": "Turtle’s dad crouches on the grass and holds the skateboard steady while Kitty stands over the bolts. Bunny gives her a thumbs-up.",
       "art": "center",
-      "width": "64",
+      "width": "52",
       "body": "**Before you climb aboard**\n\nLook at Kitty’s shoes below. That’s where your feet go.\n\nGear on. Before every ride, check with your grown-up. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix those first.\n\nFind flat, dry grass or thick carpet. Have your grown-up hold the board still so it can’t roll.\n\n**1. Stand on it**\n\nFront foot over the front bolts. Back foot over the back bolts. Both shoes across the board. Keep your weight in the middle.\n\n![art]\n\n“Bunny? Am I wobbling?”\n\n~~ “A little bit. Everybody does.”"
     },
     "18-step.md": {
@@ -305,7 +305,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/search.svg",
       "alt": "Duck studies a tiny pebble through a magnifying glass. An ant studies it from the other side.",
       "art": "center",
-      "width": "83",
+      "width": "59",
       "body": "**CHAPTER 5**\n\n*Your first ride*\n\nFind a wide, flat, dry place where skating is allowed and cars can’t go. Walk it with your grown-up. Look for cracks, sand, grates and wet spots. Sweep away the pebbles.\n\nA tiny rock can stop a wheel. The rest of you keeps going.\n\n![art]\n\n“Is that your rock, Duck?”\n\n“No. Mine’s much bigger.”\n\n“That’s a mountain,” says Ant.\n\n~~ Ready? First, let’s learn to stop."
     },
     "25-stop.md": {
@@ -324,7 +324,7 @@ const CONTENT_DATA = {
       "page": "26",
       "id": "push",
       "img": "assets/illustrations/push.svg",
-      "alt": "Bunny rolls right with her front foot on the board. Her back foot swings up behind her after one little push.",
+      "alt": "Bunny rolls right with her front foot on the board. Her back foot is just leaving the ground after one little push.",
       "art": "center",
       "width": "29",
       "body": "**One little push**\n\nGear on? Board checked? Grown-up right there? Clear, flat path? Practiced [both stops](#stop)?\n\n**Front foot on.** Over the front bolts, toes toward the nose. Bend that knee. Look ahead.\n\n![art]\n\n**Back foot on the ground.** Keep your weight on your front foot. Push the ground backward once, like you’re on a scooter.\n\n“How far?” asks Duck.\n\n~~ “About as long as this book.”"
@@ -400,7 +400,7 @@ const CONTENT_DATA = {
       "id": "sit",
       "type": "poem",
       "img": "assets/illustrations/sit.svg",
-      "alt": "Squirrel has a bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.",
+      "alt": "Squirrel has a bandage on her knee. Bunny sits beside her with a paw on her shoulder. Two daisies grow beside the ramp.",
       "art": "center",
       "width": "49",
       "body": "*“Does it hurt a little bit?” asks Bunny.*\n*“A big bit,” says Squirrel.*\n\n*“Want me to sit a little bit?”*\n*“A big bit.”*\n\n![art]\n\n*So Bunny sits. They don’t say much.*\n*Two daisies grow nearby.*\n*And Squirrel counts the petals (ten)*\n*until her cheeks are dry.*\n\n*“Bunny? Scoot a little bit closer.”*"
@@ -410,9 +410,9 @@ const CONTENT_DATA = {
       "page": "34",
       "id": "kitty",
       "img": "assets/illustrations/measure.svg",
-      "alt": "Kitty stretches out on the grass, her tail at the crack and her whiskers reaching for the leaf.",
+      "alt": "Seen from above, Kitty lies stretched out on the grass. Her helmet is level with the leaf, and her tail reaches back to the crack.",
       "art": "center",
-      "width": "64",
+      "width": "58",
       "density": "roomy",
       "body": "**When everyone else can do it**\n\nKitty’s been stuck on one turn all week. One foot always slips off.\n\nToday a kid rolled up and did it twice. While telling a story about a sandwich.\n\nKitty would like to go home.\n\n“Never mind that kid,” says Bunny. “How far did you get yesterday?”\n\nKitty points to a crack in the pavement.\n\n“And today?” She points to a leaf.\n\n“So how much farther did you get?”\n\nKitty lies down on the grass to measure.\n\n![art]\n\n“One whole me,” she says. Then she stretches out her tail.\n\n~~ “Actually, one and a bit.”"
     },
@@ -443,7 +443,7 @@ const CONTENT_DATA = {
       "page": "37",
       "id": "rules",
       "img": "assets/illustrations/lines.svg",
-      "alt": "A dotted line leads from the ramp around a ledge to Squirrel. Duck and Turtle wait on the grass.",
+      "alt": "Squirrel waits at the top of the ramp. A dotted line runs down the ramp, around the box and through an empty circle. Duck and Turtle wait on the grass.",
       "art": "center",
       "width": "65",
       "body": "**Six unwritten rules**\n\n(Well, now they’re written.)\n\n**1. Don’t snake**\n\nFollow the dots with your finger. From the ramp, around the box…\n\n![art]\n\nRight through Duck’s empty spot.\n\nThat’s Squirrel’s **line**, the path she’s about to skate. Cutting in or taking her turn is *snaking*. Look both ways. Wait for your turn and a clear path. Ask, “Who’s next?”\n\n**2. Give people room**\n\nKeep ramps, rails and ledges clear. See a dip like a swimming pool? That’s a **bowl**. Skaters zoom up the walls. Stay well back from the edge."
@@ -463,7 +463,7 @@ const CONTENT_DATA = {
       "page": "39",
       "id": "cheer",
       "img": "assets/illustrations/shirts.svg",
-      "alt": "Duck carries a water bottle and two sweatshirts. His striped rock peeks out of a pocket.",
+      "alt": "Duck carries a water bottle and two sweatshirts, one tied around his middle and one hung over his wing. His striped rock peeks out of its pocket.",
       "art": "side",
       "width": "39",
       "body": "**4. Make room for beginners**\n\nThat includes you. You get a turn even if your entire plan is to roll ten feet and stop. Then move aside for the next skater.\n\n> Grown-ups, choose a quiet time and a flat beginner area once your child can steer and stop. Stay close, in sight and clear of the skating area. Kids can say “No thanks” to advice. Take any discomfort seriously.\n\n**5. Take your stuff home**\n\n![art]\n\nWater bottle. Snack wrappers. Sweatshirt. Other sweatshirt.\n\nHow did you get here with two sweatshirts?\n\n“One’s for my rock.”\n\n**6. Cheer for somebody**\n\nHave you got a hooray?\n\nDon’t let it out yet. Save it, like Turtle did.\n\n~~ Psst. Remember Kitty?"
