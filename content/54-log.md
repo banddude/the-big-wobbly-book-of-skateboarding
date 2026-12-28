@@ -5,7 +5,7 @@ id: log
 type: journal
 toc: yes
 img: assets/illustrations/plan.svg
-alt: Bunny holds up a clipboard with three check marks.
+alt: Bunny gives a thumbs-up and holds a clipboard with three check marks.
 art: side
 width: 19
 density: roomy

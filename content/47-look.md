@@ -4,7 +4,7 @@ page: 47
 id: look
 type: poem
 img: assets/illustrations/smile.svg
-alt: Bunny looks back at you with a wide grin and both arms out.
+alt: Bunny laughs with her eyes shut and both arms out above a bank of pink clouds.
 art: center
 width: 32
 ---

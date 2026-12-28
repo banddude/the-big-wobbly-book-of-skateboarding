@@ -4,7 +4,7 @@ page: 10
 id: gear
 toc: yes
 img: assets/illustrations/gear.svg
-alt: Kitty has an elbow pad on her head and her lilac helmet on the tip of her tail. Bunny holds another pad.
+alt: Kitty has an elbow pad on her head and her lilac helmet on the tip of her tail. Bunny holds out the other lilac pad.
 art: center
 width: 77
 ---

@@ -3,7 +3,7 @@ label: The long way home
 page: 45
 id: home
 img: assets/illustrations/together.svg
-alt: Bunny and Squirrel roll past the two daisies where they sat after the fall.
+alt: Bunny and Squirrel roll past the two daisies where they sat after the fall. Bunny holds out a paw.
 art: center
 width: 68
 type: poem
