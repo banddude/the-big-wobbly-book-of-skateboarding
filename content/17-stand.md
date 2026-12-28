@@ -3,9 +3,9 @@ label: Standing on the board
 page: 17
 id: stand
 img: assets/illustrations/steady.svg
-alt: A grown-up holds the skateboard steady on grass while Kitty stands over the bolts. Bunny gives her a thumbs-up.
+alt: Turtle’s dad crouches on the grass and holds the skateboard steady while Kitty stands over the bolts. Bunny gives her a thumbs-up.
 art: center
-width: 50
+width: 64
 ---
 
 **Before you climb aboard**

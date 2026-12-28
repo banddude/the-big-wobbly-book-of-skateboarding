@@ -230,9 +230,9 @@ const CONTENT_DATA = {
       "page": "17",
       "id": "stand",
       "img": "assets/illustrations/steady.svg",
-      "alt": "A grown-up holds the skateboard steady on grass while Kitty stands over the bolts. Bunny gives her a thumbs-up.",
+      "alt": "Turtle’s dad crouches on the grass and holds the skateboard steady while Kitty stands over the bolts. Bunny gives her a thumbs-up.",
       "art": "center",
-      "width": "50",
+      "width": "64",
       "body": "**Before you climb aboard**\n\nLook at Kitty’s shoes below. That’s where your feet go.\n\nGear on. Before every ride, check with your grown-up. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix those first.\n\nFind flat, dry grass or thick carpet. Have your grown-up hold the board still so it can’t roll.\n\n**1. Stand on it**\n\nFront foot over the front bolts. Back foot over the back bolts. Both shoes across the board. Keep your weight in the middle.\n\n![art]\n\n“Bunny? Am I wobbling?”\n\n~~ “A little bit. Everybody does.”"
     },
     "18-step.md": {
