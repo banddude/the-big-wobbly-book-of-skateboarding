@@ -31,6 +31,6 @@ You can also ask a friend to stand close.
 
 “Right here?”
 
-~~ “Right by the leaf. That’s the hard part.”
+“Right by the leaf,” says Kitty. “That’s the hard part.”
 
 > Grown-ups, pick a spot in sight and clear of the skater’s path. Let them decide when they’re ready.

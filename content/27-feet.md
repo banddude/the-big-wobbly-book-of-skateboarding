@@ -10,18 +10,18 @@ width: 100
 
 **Both feet aboard**
 
-Follow the shoes. Mint is the left foot. Pink is the right.
+Follow the shoes. Mint is the left foot, and pink is the right.
 
 ![art]
 
-**1. Point.** Front toes toward the nose as you push.
+**1. Point.** Keep your front toes toward the nose as you push.
 
 **2. Place.** Put your back foot across the back bolts.
 
 **3. Pivot.** Swivel on the ball of your front foot. Now both shoes go across the board.
 
-Soft knees. Weight in the middle. Eyes ahead. Coast.
+Bend your knees, stay in the middle, look ahead and coast.
 
-**4. Stop.** Front toes back toward the nose. Bend that knee. Use your [foot brake](#stop). Slower than a walk? You can step off, back foot first.
+**4. Stop.** Turn your front toes back toward the nose, bend that knee and use your [foot brake](#stop). If you’re going slower than a walk, you can step off, back foot first.
 
-> Rolling right in regular stance. Ride goofy? Your right foot leads and your left foot pushes.
+> The pictures show regular stance, rolling to the right. If you ride goofy, your right foot leads and your left foot pushes.

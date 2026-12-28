@@ -26,4 +26,4 @@ Everyone can skate. Bunny saved you a spot.
 
 “The skateboard?”
 
-~~ “The book.”
+“The book.”

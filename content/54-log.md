@@ -25,4 +25,4 @@ Ask the person who came with you what they saw. You might remember different thi
 
 **Next time I’d like to**
 
-~~ How far did you go? Duck measures in books. Kitty measures in Kitties. What will you use?
+Duck measures his rides in books. Kitty measures hers in Kitties. You can use anything you like.

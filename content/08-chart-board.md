@@ -14,4 +14,4 @@ width: 98
 
 ![art]
 
-*Find the pink riser pad. It gives the wheels a little more room under the deck. Some boards go without it.*
+*The pink piece is the riser pad. It gives the wheels a little more room under the deck. Some boards go without one.*

@@ -13,7 +13,7 @@ density: roomy
 
 Kitty’s been stuck on one turn all week. One foot always slips off.
 
-Today a kid rolled up and did it twice. While telling a story about a sandwich.
+Today a kid rolled up and did it twice while telling a story about a sandwich.
 
 Kitty would like to go home.
 
@@ -21,7 +21,7 @@ Kitty would like to go home.
 
 Kitty points to a crack in the pavement.
 
-“And today?” She points to a leaf.
+“And today?” asks Bunny. Kitty points to a leaf.
 
 “So how much farther did you get?”
 
@@ -31,4 +31,4 @@ Kitty lies down on the grass to measure.
 
 “One whole me,” she says. Then she stretches out her tail.
 
-~~ “Actually, one and a bit.”
+“Actually, one and a bit.”

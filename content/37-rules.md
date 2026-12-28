@@ -14,14 +14,12 @@ width: 65
 
 **1. Don’t snake**
 
-Follow the dots with your finger. From the ramp, around the box…
+The dots show where Squirrel’s about to go. She’ll roll down the ramp, around the box and right through Duck’s empty spot.
 
 ![art]
 
-Right through Duck’s empty spot.
-
-That’s Squirrel’s **line**, the path she’s about to skate. Cutting in or taking her turn is *snaking*. Look both ways. Wait for your turn and a clear path. Ask, “Who’s next?”
+That’s her **line**, the path she’s going to skate. Cutting in or taking her turn is called *snaking*. Look both ways, and wait for your turn and a clear path. You can always ask, “Who’s next?”
 
 **2. Give people room**
 
-Keep ramps, rails and ledges clear. See a dip like a swimming pool? That’s a **bowl**. Skaters zoom up the walls. Stay well back from the edge.
+Keep ramps, rails and ledges clear. A dip like an empty swimming pool is called a **bowl**. Skaters zoom up the walls, so stay well back from the edge.

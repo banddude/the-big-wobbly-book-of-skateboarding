@@ -17,7 +17,7 @@ function inline(s) {
 }
 
 function art(page, kind = page.art) {
-  return '<img class="art ' + kind + '" src="' + escapeHTML(page.img) + '?v=19' +
+  return '<img class="art ' + kind + '" src="' + escapeHTML(page.img) + '?v=20' +
     '" alt="' + escapeHTML(page.alt) + '" style="--size:' + (Number(page.width) || 100) + '%">';
 }
 
@@ -57,7 +57,7 @@ function compose(page) {
     }
     if (block === '[sketch]') return '<div class="sketch" aria-hidden="true"></div>';
     if (block.startsWith('> ')) return '<aside>' + inline(block.slice(2)) + '</aside>';
-    if (block.startsWith('~~ ')) return '<p class="pull">' + inline(block.slice(3)) + '</p>';
+    if (block.startsWith('~~ ')) return '<p class="yell">' + inline(block.slice(3)) + '</p>';
     if (block.startsWith('- ')) {
       const items = block.split(/\n- /).map((item, i) => inline(i ? item : item.slice(2)));
       return '<ul><li>' + items.join('</li><li>') + '</li></ul>';
@@ -114,7 +114,7 @@ if (jacket) {
 }
 // Inspect the original lettering and small movement sequences in place.
 const detail = document.getElementById('detail');
-for (const item of book.querySelectorAll('.chart button, #stance img, #exit img, #feet img, #stop img, #rules img, #again img, #tricks img')) {
+for (const item of book.querySelectorAll('.chart button, #stance img, #exit img, #feet img, #stop img, #rules img, #again img, #tricks img, #ollie img')) {
   const figure = item.matches('img') ? item : item.querySelector('img');
   const label = item.closest('.leaf').getAttribute('aria-label').replace(/^\d+\. /, '');
   const openDetail = () => {

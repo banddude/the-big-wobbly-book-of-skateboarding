@@ -12,16 +12,14 @@ width: 40
 
 “Now show me the turn,” says Kitty.
 
-Once you can stop where you want to, find a wide, clear space. Roll slowly, both feet across the board. Bend your knees.
+Once you can stop where you want to, find a wide, clear space. Roll slowly, with both feet across the board and your knees bent.
 
-**Look where you want to go.** Let your shoulders follow.
+**Look where you want to go,** and let your shoulders follow.
 
 ![art]
 
-Remember tipping the board on the grass? Same thing, but now you’re rolling. Press gently through your toes to curve that way. Back to the middle. Press through your heels to turn the other way.
+This is just like tipping the board on the grass, but now you’re rolling. Press gently through your toes to curve that way. Come back to the middle. Then press through your heels to turn the other way.
 
-Make two big, lazy **carving turns**, one each way. What letter is that?
+Big, lazy curves like these are called **carving turns**. Do one each way, and you’ve made a great big S.
 
-~~ A great big invisible S.
-
-Say it while you steer. Toes. Middle. Heels. Middle.
+It helps to say it while you steer. Toes, middle, heels, middle.

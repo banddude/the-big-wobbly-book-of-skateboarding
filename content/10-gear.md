@@ -23,6 +23,4 @@ On your *head*, Kitty.
 
 Tony Hawk wore a helmet when he did his famous 900. That’s two and a half turns in the air.
 
-How many turns do you have to do before you need a helmet?
-
-~~ Zero.
+Kitty thinks it over. Then she moves her helmet to the other end.

@@ -11,7 +11,7 @@ type: moment
 
 **The race**
 
-Remember how Turtle called last? He just passed somebody.
+Turtle called last. Now he’s passing somebody.
 
 ![art]
 
@@ -23,6 +23,4 @@ He takes an enormous breath.
 
 “What are you doing?” asks Duck.
 
-“Saving a hooray,” says Turtle.
-
-~~ “For when he gets here.”
+“I’m saving a hooray,” says Turtle, “for when he gets here.”

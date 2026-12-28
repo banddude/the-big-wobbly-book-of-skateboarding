@@ -12,14 +12,12 @@ width: 78
 
 Your elbows are pointy and would like to be protected, please.
 
-Center each pad over the part that bends. Fasten the straps. Bend your knees. Flap your elbows like a chicken.
+Center each pad over the part that bends, and fasten the straps. Then bend your knees and flap your elbows like a chicken.
 
 ![art]
 
-Are the pads still in place? Can you bend everything without a pinch? Good.
+If the pads stay in place and nothing pinches, they fit.
 
-You may stop being a chicken now.
+“You can stop being chickens now,” says Bunny.
 
-Jay, you can stop too.
-
-~~ “This is how I get home.”
+Jay keeps flapping. “This is how I get home.”

@@ -15,16 +15,16 @@ toc: yes
 
 “Especially before we go,” says Bunny.
 
-On grass, have your grown-up hold the board still. Point your front toes toward the nose. Bend that knee. Put your weight over that foot. Can you lift your back foot a little?
+On grass, have your grown-up hold the board still. Point your front toes toward the nose and bend that knee. Put your weight over that foot, and practice lifting your back foot a little.
 
 **Step off**
 
-Practice [stepping off](#exit) beside the board, back foot first. Walk forward. When you try it rolling, go slower than a walk. Leave lots of room.
+Practice [stepping off](#exit) beside the board, back foot first, and walk forward. When you try it rolling, go slower than a walk and leave lots of room.
 
-That stops *you*. Board getting away? Yell “BOARD!”
+That stops *you*. If your board keeps going, yell “BOARD!”
 
 **The foot brake**
 
 ![art]
 
-Keep your weight on your front foot, knee bent. Lower your back foot beside the board, toes forward. Brush the ground with your flat sole. Add pressure slowly until you stop. No stomping.
+Keep your weight on your front foot, knee bent. Lower your back foot beside the board, toes forward. Brush the ground with your flat sole, and add pressure slowly until you stop. No stomping.

@@ -3,29 +3,27 @@ label: The ollie
 page: 53
 id: ollie
 img: assets/illustrations/ollie.svg
-alt: Bunny and her skateboard are both in the air.
-art: side
-width: 36
+alt: An ollie in three steps. Bunny crouches with her back foot on the tail. She jumps, front knee first, as the tail pops off the ground. She levels the board in the air.
+art: center
+width: 63
 ---
 
 **THE OLLIE**
 
 *How does the board come with you?*
 
-![art]
-
 “Are your feet glued on?” asks Duck.
 
-“No,” says Bunny.
+“No,” says Bunny. “I jump, and the board jumps with me.”
 
-“Suction cups?”
+![art]
 
-When Bunny jumps, her back foot snaps the tail against the ground. *Pop!* Up comes the nose. The tail bounces up. Her front foot slides toward the nose to level the board as she lifts her back knee.
+**1. Bend.** Her back foot waits on the tail.
 
-That’s an **ollie**. No hands.
+**2. Jump.** Her front knee comes up first, and the nose comes up with it. Her back foot leaves last and pops the tail off the ground.
 
-In 1977, Alan “Ollie” Gelfand did one on a skatepark wall in Florida. Some skaters really did check his shoes for suction cups. In 1982, Rodney Mullen took the ollie to flat ground.
+**3. Level.** She pushes her front foot forward, and up comes the tail.
 
-Comfortable pushing, turning and stopping? Ask a skate coach to teach you. An ollie can take a long time.
+That’s an **ollie**. In 1977, Alan “Ollie” Gelfand did one on a skatepark wall in Florida. Some skaters really did check his shoes for suction cups. In 1982, Rodney Mullen took the ollie to flat ground.
 
-Or spend the afternoon writing invisible S’s. That’s skating, too.
+When you can push, turn and stop, ask a skate coach to teach you. It will take weeks of practice. This is normal.

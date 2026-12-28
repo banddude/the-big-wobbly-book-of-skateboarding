@@ -14,11 +14,11 @@ Wear closed shoes with flat, grippy soles so you can feel the board under your f
 
 ![art]
 
-Now empty your pockets. Imagine landing on a rock.
+Now empty your pockets. Nobody wants to land on a rock.
 
-“Even a very important rock?” asks Duck.
+“Not even a very important rock?” asks Duck.
 
-Especially a very important rock.
+“Especially not a very important rock,” says Bunny.
 
 Duck hands it to his grown-up.
 

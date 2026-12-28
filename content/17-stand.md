@@ -10,18 +10,16 @@ width: 52
 
 **Before you climb aboard**
 
-Look at Kitty’s shoes below. That’s where your feet go.
-
-Gear on. Before every ride, check with your grown-up. Wheels spin freely? Trucks firmly attached? Any loose bolts, cracks or broken parts? Fix those first.
+Put your gear on. Then check the board with your grown-up, every time you ride. The wheels should spin freely, and the trucks should be firmly attached. If you find loose bolts, cracks or broken parts, fix those first.
 
 Find flat, dry grass or thick carpet. Have your grown-up hold the board still so it can’t roll.
 
 **1. Stand on it**
 
-Front foot over the front bolts. Back foot over the back bolts. Both shoes across the board. Keep your weight in the middle.
+Put your front foot over the front bolts and your back foot over the back bolts. Both shoes go across the board, like Kitty’s. Keep your weight in the middle.
 
 ![art]
 
-“Bunny? Am I wobbling?”
+“Bunny? Am I wobbling?” asks Kitty.
 
-~~ “A little bit. Everybody does.”
+“A little bit,” says Bunny. “Everybody does.”

@@ -10,9 +10,9 @@ width: 29
 
 **One little push**
 
-Gear on? Board checked? Grown-up right there? Clear, flat path? Practiced [both stops](#stop)?
+Put your gear on and check your board. Make sure your grown-up is right there and your path is clear and flat. By now you’ve practiced [both ways to stop](#stop).
 
-**Front foot on.** Over the front bolts, toes toward the nose. Bend that knee. Look ahead.
+**Front foot on.** Put it over the front bolts, toes toward the nose. Bend that knee and look ahead.
 
 ![art]
 
@@ -20,4 +20,4 @@ Gear on? Board checked? Grown-up right there? Clear, flat path? Practiced [both 
 
 “How far?” asks Duck.
 
-~~ “About as long as this book.”
+“About as long as this book,” says Bunny.

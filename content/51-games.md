@@ -16,12 +16,12 @@ width: 80
 
 ![art]
 
-Where chalk is allowed, draw a space like Turtle’s. Make it huge. Leave lots of clear ground past it.
+Where chalk is allowed, draw a space like Turtle’s. Make it huge, and leave lots of clear ground past it.
 
 - Walk it first. Point to the spot where you’ll start to brake.
 - Roll slowly toward your chalk spot. Start braking early. Use your [foot brake](#stop) to stop inside it.
 - Draw dots far apart. Weave around them in big S-turns. Park again.
 
-Duck draws one more spot. The size of a cracker.
+Duck draws one more spot. It’s the size of a cracker.
 
-~~ “It’s just right for my rock.”
+“It’s just right for my rock,” he says.

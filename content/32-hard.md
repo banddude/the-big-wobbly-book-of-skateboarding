@@ -32,8 +32,8 @@ She cries while her grown-up checks her over and bandages her knee.
 
 “I know.”
 
-~~ “Can I be done and still have had fun?”
+“Can I be done and still have had fun?”
 
 “Yep,” says Bunny.
 
-> Tell your grown-up what hurts before you get up. Hit your head? You’re done for the day. Ask them to check [first aid](#urgent).
+> Tell your grown-up what hurts before you get up. If you hit your head, you’re done for the day. Ask them to check [first aid](#urgent).

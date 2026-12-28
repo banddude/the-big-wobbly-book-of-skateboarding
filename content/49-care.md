@@ -23,7 +23,7 @@ Never put a baby tooth back. Call the dentist. For a permanent tooth, hold only 
 
 **Overheating**
 
-Dizzy or weak in the heat? Rest in shade. Wet skin with cool water and fan it.
+If somebody’s dizzy or weak in the heat, have them rest in shade. Wet their skin with cool water and fan it.
 
 **Call 911** for confusion, fainting, nausea, vomiting, trouble drinking or no improvement. Keep cooling. Give nothing by mouth while awaiting help.
 

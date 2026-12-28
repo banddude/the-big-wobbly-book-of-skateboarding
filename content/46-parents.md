@@ -4,7 +4,7 @@ page: 46
 id: parents
 toc: yes
 img: assets/illustrations/parent.svg
-alt: A grown-up Turtle holds a first aid kit and tries to look calm as little Turtle rolls by.
+alt: Turtle’s dad holds a first aid kit and tries to look calm as little Turtle rolls by.
 art: side
 width: 43
 ---

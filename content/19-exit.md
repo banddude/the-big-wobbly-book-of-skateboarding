@@ -14,16 +14,14 @@ width: 100
 
 Keep the board on the grass. Your grown-up holds it steady.
 
-Turn your front toes toward the nose. Bend that knee. Step down *beside* the board with your back foot first. Bring your other foot along and walk forward.
+Turn your front toes toward the nose and bend that knee. Step down *beside* the board with your back foot first. Then bring your other foot along and walk forward.
 
 ![art]
 
-Which shoe turned? Which one stepped down first?
-
-Now you try. Step on. Step off. See if you can land as quietly as Kitty.
+Now you try it. Step on, step off, and land as quietly as Kitty.
 
 “Was that quiet?” asks Duck.
 
-~~ “I heard it,” says the worm.
+“I heard it,” says the worm.
 
 > Grown-ups, keep holding the board until both feet are on the ground.

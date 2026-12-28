@@ -15,7 +15,7 @@ width: 46
 
 “How close can you get to the grass without sitting on it?” asks Turtle.
 
-Soft grass. Gear on. Board to one side. Try it.
+Find some soft grass, put your gear on and set your board to one side. Then try it.
 
 ![art]
 
@@ -25,6 +25,4 @@ Bend your knees and sink down over your feet. You might get your balance back. I
 
 **2. Keep your elbows soft**
 
-Stiff arms can hurt your wrists, even in wrist guards.
-
-Wiggle your elbows. See? Still a little chicken in there.
+Stiff arms can hurt your wrists, even in wrist guards. Give your elbows a wiggle. There’s still a little chicken in there.

@@ -17,7 +17,7 @@ This is a real book about skateboarding. It will teach you real things about a r
 
 ![art]
 
-**Everyone can skate.** Little kids, big kids and the grown-ups who love them. It’s more fun when somebody’s cheering. Or at least standing nearby with a first aid kit and a concerned expression.
+**Everyone can skate.** Little kids, big kids and the grown-ups who love them. It’s more fun when somebody’s cheering, or at least standing nearby with a first aid kit and a concerned expression.
 
 It’s going to be hard. You’re going to fall. You’re going to want to quit. And the difference between the people who become skateboarders and the people who don’t is not talent.
 
@@ -27,6 +27,6 @@ And maybe this book.
 
 “And maybe a rock,” says Duck. “A very important rock.”
 
-~~ Let’s begin.
+Let’s begin.
 
 > Grown-ups, skateboarding can cause serious injuries, even with gear on. You know your kid, so you decide when they’re ready. Check the gear and stay close. [First aid is on page 48.](#urgent)

@@ -48,11 +48,12 @@ ul {padding-left:1.25em}
 li {padding-left:.16em; margin-bottom:.25em}
 li::marker {color:var(--clay)}
 .copy a {text-decoration-color:var(--clay); text-decoration-thickness:.08em}
-h2,h3,.pull {font-family:var(--serif); text-wrap:balance}
+h2,h3,.yell {font-family:var(--serif); text-wrap:balance}
 h2 {font-size:max(1.66rem,5.3cqi); line-height:1.06; letter-spacing:-.03em; margin-bottom:.4em}
 h3 {font-size:max(1.21rem,3.43cqi); color:var(--pine); line-height:1.15; margin:.58em 0 .23em}
 .kicker,.finish {color:var(--clay); font:bold max(.85rem,2.33cqi)/1.25 var(--sans); letter-spacing:.088em; text-transform:uppercase; margin-bottom:.4em}
-.pull {font-size:1.23em; font-style:italic; font-weight:bold; color:var(--plum); line-height:1.24; margin:.65em auto; text-align:center}
+/* Big letters are only for somebody yelling. */
+.yell {font:bold 6.7cqi/1 var(--serif); color:var(--clay); text-align:center; transform:rotate(-4deg); margin:.42em auto .4em}
 aside {
   clear:both; font:italic max(.93rem,2.5cqi)/1.32 var(--serif);
   border-left:.28em solid #789d8b; padding:.32em 0 .32em .86em; margin-top:.82em; color:#31473d;
@@ -81,7 +82,6 @@ footer a {display:block; padding:.45em; margin:-.45em; text-decoration:none}
 .back-cover {text-align:center; font-size:max(1rem,3.03cqi)}
 .back-cover h2 {color:var(--clay)}
 .back-cover p {text-wrap:balance}
-.back-cover .pull {font-size:1.35em}
 .contents a {display:flex; align-items:baseline; gap:.43em; padding:.075em 0;text-decoration:none; font-size:1.045em; line-height:1.24}
 .smallprint {margin-top:auto; padding-top:max(.9rem,1.6cqi); font:max(.72rem,1.5cqi)/1.36 var(--sans); color:#6f5a4d; text-wrap:pretty}
 .contents a b {color:var(--clay); min-width:1em}
@@ -112,7 +112,6 @@ body:has(#detail[open]) {overflow:hidden}
 .poem {text-align:center; color:var(--plum); font:italic 4.12cqi/1.37 var(--serif)}
 .stanza {margin:0 auto .86em}
 .stanza span {display:block}
-.stanza:not(:has(~ .stanza)) span:last-child {font-weight:700}
 .poem .art {margin:1.1em auto 0}
 #helmet-poem .pg {font-size:3.85cqi; padding:6.8cqi 4cqi 7cqi}
 #sit .art,#helmet-poem .art,#duck .art,#belong .art,#look .art {margin:.44em auto .56em}
@@ -122,16 +121,14 @@ body:has(#detail[open]) {overflow:hidden}
 #belong .pg,#look .pg {font-size:3.76cqi}
 #step .pg {--space:.56em}
 #protect .pg {--space:.46em}
-#protect .pull {font-size:2.6em; color:var(--clay)}
 .finish {margin:1em 0 0}
 
 #nice .pg {font-size:max(1.1rem,3.42cqi);text-align:center}
-#nice .pull {font:bold 7.7cqi/1 var(--serif); transform:rotate(-4deg); color:var(--clay);margin:.59em auto .28em}
+#nice .yell {font-size:7.7cqi; margin:.59em auto .28em}
 #urgent h3,#care h3 {font-size:1.21em; color:#922e23}
 #log h3 {clear:both;margin:.92em 0 0; padding-bottom:1.58em; border-bottom:1px solid #a59676;font-size:1em}
+#log p:last-child {margin-top:1.5em}
 #sketch .sketch {height:51cqi; margin:1em 0; border:2px dashed #b09d78; border-radius:2cqi}
-#log .pull {font-size:1.05em; margin-top:1.3em}
-#gear .pull {font-size:1.66em; margin:.15em 0}
 #gear .art {margin:.4em auto}
 
 .jacket .pg {font-size:3cqi}
@@ -153,42 +150,36 @@ body:has(#detail[open]) {overflow:hidden}
 
 /* Leave pauses for the reader, including the beats paired across a spread. */
 .moment {justify-content:center; text-align:center; font-size:max(1rem,3.03cqi)}
-.moment .pull {font-size:1.45em}
-#listen .pull {font:bold italic 4.5cqi/1.02 var(--serif);letter-spacing:.03em; margin:.22em 0; transform:rotate(-4deg)}
+.moment p {text-wrap:balance}
 #listen .art {margin:.3em auto}
-#first .pull {font:bold 6.65cqi/1.1 var(--serif);letter-spacing:-.045em;color:var(--pine);margin:0 0 .22em}
+#first .yell {font-size:6.65cqi; line-height:1.1; letter-spacing:-.045em; color:var(--pine); transform:none; margin:0 0 .22em}
 #first .art {margin:.28em auto .6em}
-#first p:last-child {font:bold italic max(1.3rem,4.08cqi)/1.2 var(--serif);color:var(--plum)}
 #again .pg {font-size:max(1rem,3.22cqi)}
-#again p:nth-last-child(2) {color:var(--plum);font-weight:700}
-#race .pull {margin-bottom:0}
 #more .pg {font-size:max(1rem,2.87cqi)}
-#more .pull {font-size:1.47em; margin-bottom:0}
 #home .art {margin:0 auto .5em}
 #home .pg {font-size:3.76cqi; padding:6cqi 4cqi 6.3cqi; line-height:1.25}
 #home .stanza + .stanza {margin-top:.56em}
-#home .stanza:not(:has(~ .stanza)) span:last-child {font-size:1.32em; margin-top:.24em; line-height:1.2}
+#home .stanza:not(:has(~ .stanza)) span:last-child {font-weight:700; font-size:1.32em; margin-top:.24em; line-height:1.2}
 #home .finish {margin-top:.9em}
 #duck .pg {font-size:3.88cqi;line-height:1.29}
 #duck .art {margin-top:.6em}
-#warning .pull {font:bold 9cqi/1 var(--serif);color:var(--clay);transform:rotate(-4deg);margin:.26em auto}
+#warning .yell {font-size:9cqi; margin:.26em auto}
 #warning .art {margin:1em auto .52em}
-#warning .copy>p:not(.pull) {text-align:center}
+#warning .copy>p:not(.yell) {text-align:center}
 #warning h3 {margin-bottom:.8em}
 #feet .art {margin:.9em 0}
-#feet strong {font-family:var(--serif); color:var(--pine)}
+#feet strong,#ollie p:nth-of-type(n+4):nth-of-type(-n+6) > strong {font-family:var(--serif); color:var(--pine)}
+#ollie .art {margin:.5em auto .6em}
 #feet .copy>p:nth-of-type(n+2) {margin-bottom:.68em}
-#exit .pg,#turtle .pg,#stance .pg,#stand .pg,#fall .pg,#stop .pg,#turn .pg,#rules .pg,#parents .pg,#practice .pg,#park .pg,#games .pg {font-size:max(1rem,2.66cqi);--space:.42em; line-height:1.32}
+#exit .pg,#turtle .pg,#stance .pg,#stand .pg,#fall .pg,#stop .pg,#turn .pg,#rules .pg,#parents .pg,#practice .pg,#park .pg,#games .pg,#ollie .pg {font-size:max(1rem,2.66cqi);--space:.42em; line-height:1.32}
 #begin .pg,#flap .pg,#pads .pg,#check .pg,#push .pg,#tricks .pg {--space:.45em}
 #check .art,#protect .art,#fall .art,#exit .art,#turtle .art,#stand .art,#tricks .art,#games .art {margin:.5em auto}
 #check .art,#flap .art,#duck .art {max-width:100%}
-#check .pull {margin:.35em auto}
 #begin .pg {--space:.59em}
 #exit .art {margin:1.34em auto}
 #tricks .art {margin:1.45em auto}
 #tricks .pg {font-size:max(1rem,2.94cqi); --space:.66em}
 #again .art {margin:1.36em auto}
-#again .pull {margin:.48em auto 0}
 #crew .pg {--space:.5em}
 .contents a[href="#stop"] {padding-left:1.58em;color:var(--plum);font:italic 1em/1.35 var(--serif)}
 .contents a[href="#stop"] strong {font:700 1.045em var(--sans)}

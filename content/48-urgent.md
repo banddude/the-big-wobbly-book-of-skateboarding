@@ -24,6 +24,6 @@ Follow the dispatcher’s instructions. Keep a child with a possible head, neck 
 
 Even a jolt to the body can cause one. Watch for dizziness, headache, nausea, fogginess or changes in balance. Signs can take hours or days to appear.
 
-A hit to the head ends today’s session, helmet or no helmet. **Suspect a concussion? Get medical care promptly.** A clinician must clear and guide a gradual return to sports.
+A hit to the head ends today’s session, helmet or no helmet. **If you suspect a concussion, get medical care promptly.** A clinician must clear and guide a gradual return to sports.
 
 *This guide can’t replace medical care.*

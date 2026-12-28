@@ -22,6 +22,6 @@ Ask a skate coach to show you one of these on flat ground.
 
 ![art]
 
-Cover the first picture. Which foot is in front now?
+If the first picture is how you ride, the second one is switch.
 
 It can feel like learning to skate all over again. That’s how you know it’s switch.

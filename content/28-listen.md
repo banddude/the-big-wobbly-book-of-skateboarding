@@ -1,9 +1,9 @@
 ---
-label: Listen to the wheels
+label: Oh no, it’s moving
 page: 28
 id: listen
 img: assets/illustrations/coast.svg
-alt: Bunny coasts to the right, both feet planted, with a little smile.
+alt: Bunny coasts to the right with her knees bent, both arms out and a big smile.
 art: center
 width: 38
 type: moment
@@ -15,12 +15,10 @@ type: moment
 
 “It’s supposed to,” says Bunny.
 
-You make the noise.
+~~ “BEND YOUR KNEES!”
 
-~~ Rrrrrrrrrrrrrrr.
+yells everybody.
 
-A little louder.
+Bunny bends hers.
 
-~~ RRRRRRRRRRRR.
-
-Bunny hears you!
+Duck bends his, too, and he isn’t even on a board.

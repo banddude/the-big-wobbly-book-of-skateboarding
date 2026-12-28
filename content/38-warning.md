@@ -10,12 +10,12 @@ width: 94
 
 **3. Warn everybody**
 
-When a board gets loose, what do we yell, Jay?
+When a board gets loose, everybody needs to know.
 
-~~ BOARD!
+~~ “BOARD!”
 
 ![art]
 
-Thank you, Jay. The parking lot heard you, too.
+“Thank you, Jay,” says Bunny. “The parking lot heard you, too.”
 
-Wait until it’s safe to get your board. Leave your headphones off. Somebody else might need to yell.
+Wait until it’s safe to get your board. Leave your headphones off, because somebody else might need to yell.

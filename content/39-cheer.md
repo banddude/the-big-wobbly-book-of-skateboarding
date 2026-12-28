@@ -18,16 +18,14 @@ That includes you. You get a turn even if your entire plan is to roll ten feet a
 
 ![art]
 
-Water bottle. Snack wrappers. Sweatshirt. Other sweatshirt.
+That means your water bottle, your snack wrappers, your sweatshirt and your other sweatshirt.
 
-How did you get here with two sweatshirts?
+“Why do you have two sweatshirts?” asks Bunny.
 
-“One’s for my rock.”
+“One’s for my rock,” says Duck.
 
 **6. Cheer for somebody**
 
-Have you got a hooray?
+When somebody’s trying something hard, save them a hooray, like Turtle did.
 
-Don’t let it out yet. Save it, like Turtle did.
-
-~~ Psst. Remember Kitty?
+Kitty’s going to need one.

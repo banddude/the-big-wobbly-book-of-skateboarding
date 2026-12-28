@@ -12,20 +12,16 @@ width: 50
 
 ![art]
 
-**Deck.** The board you stand on. Usually seven thin layers of maple. The front is the **nose**. The back is the **tail**.
+The **deck** is the board you stand on. It’s usually seven thin layers of maple. The front is the **nose**. The back is the **tail**.
 
-Turtle’s been nose to nose with it for six minutes.
+Turtle’s been nose to nose with it for six minutes. He’s waiting for it to sneeze.
 
-He’s waiting for it to sneeze.
+The **griptape** is the rough stuff on top. It grips your shoes. It also eats them, very slowly.
 
-**Griptape.** The rough stuff on top. It grips your shoes. It also eats them. Very slowly.
+The **trucks** are the two metal parts underneath. They hold the wheels, and they let you steer when you lean.
 
-**Trucks.** Two metal parts underneath hold the wheels and let you steer when you lean.
+The **wheels** are round, thank goodness. Softer ones help smooth out the bumps.
 
-**Wheels.** Four of them. Softer wheels help smooth out bumps.
+The **bearings** help the wheels spin. There are two inside each wheel. Keep them dry. Puddles are for Duck.
 
-**Bearings.** Two inside each wheel help it spin. Keep them dry. Puddles are for Duck.
-
-**Hardware.** Find the two sets of four bolts on top. The bolts and the nuts underneath hold the trucks to the deck.
-
-Remember those bolts. That’s where your feet go.
+The **hardware** is the bolts and nuts that hold the trucks to the deck. You can see two sets of four bolts on top. Remember those bolts. That’s where your feet go.

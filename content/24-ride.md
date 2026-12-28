@@ -13,16 +13,16 @@ width: 59
 
 *Your first ride*
 
-Find a wide, flat, dry place where skating is allowed and cars can’t go. Walk it with your grown-up. Look for cracks, sand, grates and wet spots. Sweep away the pebbles.
+Find a wide, flat, dry place where skating is allowed and cars can’t go. Walk it with your grown-up. Look for cracks, sand, grates and wet spots, and sweep away the pebbles.
 
 A tiny rock can stop a wheel. The rest of you keeps going.
 
 ![art]
 
-“Is that your rock, Duck?”
+“Is that your rock, Duck?” asks Bunny.
 
-“No. Mine’s much bigger.”
+“No,” says Duck. “Mine’s much bigger.”
 
 “That’s a mountain,” says Ant.
 
-~~ Ready? First, let’s learn to stop.
+Before anybody rolls, let’s learn to stop.

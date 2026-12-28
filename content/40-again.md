@@ -1,5 +1,5 @@
 ---
-label: Watch her feet
+label: Kitty’s turn
 page: 40
 id: again
 img: assets/illustrations/approach.svg
@@ -9,15 +9,15 @@ width: 100
 type: moment
 ---
 
-**Watch her feet.**
+**Kitty’s turn**
 
-Both of them.
+Kitty’s trying again. She looks up, and there’s Bunny, right by the leaf.
 
-Kitty’s trying her turn again. She looks up. There’s Bunny, right by the leaf.
+“Bend your knees!” yells everybody.
 
 ![art]
 
-Soft knees. A little weight on her toes.
+Kitty bends them. She leans on her toes, just a little.
 
 There’s the crack. *Both feet on.*
 
@@ -26,5 +26,3 @@ There’s the leaf. *Both feet on.*
 Past the leaf. *Both feet on!*
 
 All the way around the turn.
-
-~~ Still got that hooray?

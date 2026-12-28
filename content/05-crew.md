@@ -26,6 +26,4 @@ width: 82
 
 **Jay** has an excellent outside voice.
 
-**You** make the wheel noise whenever somebody rolls.
-
-~~ Rrrrrrrrrrrrrrr.
+And **you** are right on time.

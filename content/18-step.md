@@ -10,20 +10,18 @@ width: 84
 
 **2. Bend your knees**
 
-Sink a little. Shoulders over your feet. Arms out.
+Sink down a little, with your shoulders over your feet and your arms out. Leave some wiggle in your knees.
 
-Can you wiggle your knees? Good. Leave some wiggle.
+This one’s so important that the whole class yells it whenever somebody rolls.
 
 **3. Tip it a little**
 
-Your grown-up still has the board. Press gently through your toes. Feel the edge dip? Back to the middle. Try your heels. Keep all four wheels down.
+Your grown-up still has the board. Press gently through your toes, and the edge will dip. Come back to the middle. Now try your heels. Keep all four wheels down.
 
 That’s how you’ll steer when you roll.
 
 ![art]
 
-Kitty tries her toes. *Squish.* Her heels. *Squish.*
+Kitty tries her toes. *Squish.* She tries her heels. *Squish.*
 
-“Again,” says a very small voice.
-
-~~ Who said that?
+“Do that again,” says the worm.

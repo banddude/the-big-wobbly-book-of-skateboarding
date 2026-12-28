@@ -14,14 +14,14 @@ width: 46
 
 “Check mine,” says Kitty. “Then I’ll check yours.”
 
-**Look.** With a grown-up, check the mirror. Snug all around? Level, just above your eyebrows? Can you see ahead and to both sides?
+**Look.** Check the mirror with a grown-up. Your helmet should be snug all around and level, just above your eyebrows. You should see ahead and to both sides.
 
 **Buckle.** The straps make a V under each ear. Only one or two fingers fit between your chin and the snug strap.
 
-**Yawn.** A big one. Feel the helmet pull down a little? Good. Turn your head. It should stay put.
+**Yawn.** Make it a big one. You’ll feel the helmet pull down a little. Then turn your head. It should stay put.
 
 > Grown-ups, look for ASTM F1492 on the label. For biking too, check for CPSC bicycle certification. Replace a damaged helmet or one worn in a serious crash, even if it looks fine. Follow the maker’s instructions. No helmet prevents every concussion.
 
 **Wrist guards**
 
-Your hands like to get to the ground first. Wear a guard on each wrist. Have your grown-up check the fit.
+Your hands like to get to the ground first. Wear a guard on each wrist, and have your grown-up check the fit.
