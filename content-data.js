@@ -125,7 +125,7 @@ const CONTENT_DATA = {
       "img": "assets/illustrations/04-turtle.svg",
       "alt": "Turtle leans in for a nose-to-nose meeting with the skateboard.",
       "art": "side",
-      "width": "43",
+      "width": "50",
       "body": "**Meet your board**\n\n![art]\n\n**Deck.** The board you stand on. Usually seven thin layers of maple. The front is the **nose**. The back is the **tail**.\n\nTurtle’s been nose to nose with it for six minutes.\n\nHe’s waiting for it to sneeze.\n\n**Griptape.** The rough stuff on top. It grips your shoes. It also eats them. Very slowly.\n\n**Trucks.** Two metal parts underneath hold the wheels and let you steer when you lean.\n\n**Wheels.** Four of them. Softer wheels help smooth out bumps.\n\n**Bearings.** Two inside each wheel help it spin. Keep them dry. Puddles are for Duck.\n\n**Hardware.** Find the two sets of four bolts on top. The bolts and the nuts underneath hold the trucks to the deck.\n\nRemember those bolts. That’s where your feet go."
     },
     "08-chart-board.md": {
@@ -400,7 +400,7 @@ const CONTENT_DATA = {
       "id": "sit",
       "type": "poem",
       "img": "assets/illustrations/sit.svg",
-      "alt": "Squirrel touches the bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.",
+      "alt": "Squirrel has a bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.",
       "art": "center",
       "width": "49",
       "body": "*“Does it hurt a little bit?” asks Bunny.*\n*“A big bit,” says Squirrel.*\n\n*“Want me to sit a little bit?”*\n*“A big bit.”*\n\n![art]\n\n*So Bunny sits. They don’t say much.*\n*Two daisies grow nearby.*\n*And Squirrel counts the petals (ten)*\n*until her cheeks are dry.*\n\n*“Bunny? Scoot a little bit closer.”*"
@@ -484,7 +484,7 @@ const CONTENT_DATA = {
       "page": "41",
       "id": "nice",
       "img": "assets/illustrations/kitty.svg",
-      "alt": "Kitty rides through her turn. Bunny cheers from the side.",
+      "alt": "Kitty rides through her turn with both feet on the board. Bunny gives her a thumbs-up from the side.",
       "art": "center",
       "width": "88",
       "type": "moment",
@@ -577,7 +577,7 @@ const CONTENT_DATA = {
       "id": "practice",
       "toc": "yes",
       "img": "assets/illustrations/water.svg",
-      "alt": "Squirrel stops for a drink.",
+      "alt": "Squirrel stops for a long drink of water.",
       "art": "side",
       "width": "28",
       "body": "**PRACTICE**\n\n*Your next ride*\n\n![art]\n\n**Every time you skate**\n\n- With a grown-up, check your [gear](#gear) and [board](#stand).\n- Find a flat, dry spot away from cars. Clear the path.\n- Warm up with a walk and [the Turtle game](#turtle).\n\n**Can you get off when you mean to?**\n\nOn grass, have your grown-up hold the board. [Find your stance](#stance). Try [stepping off](#exit) and the [foot brake](#stop).\n\n**Can you ride straight and stop?**\n\nOn smooth pavement, try [one tiny push](#push). [Coast, then stop](#feet). Once you can stop where you want, try a big [turn](#turn) each way.\n\n**Ready for a second push?**\n\nCoasting? Turn your front toes forward. Shift your weight onto that bent leg. Push again with your back foot.\n\nWater break! Tired? Call it a day."
@@ -642,7 +642,7 @@ const CONTENT_DATA = {
       "id": "back",
       "type": "back-cover",
       "img": "assets/illustrations/sunset.svg",
-      "alt": "Jay, Kitty, Duck, Turtle, Squirrel and Bunny sit together on the ramp to watch the sunset.",
+      "alt": "Jay, Kitty, Duck, Turtle, Squirrel and Bunny sit together on the ramp to watch the sunset. An empty yellow helmet waits between Squirrel and Bunny.",
       "art": "center",
       "width": "74",
       "density": "roomy",

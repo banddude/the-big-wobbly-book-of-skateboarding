@@ -5,7 +5,7 @@ id: parts
 img: assets/illustrations/04-turtle.svg
 alt: Turtle leans in for a nose-to-nose meeting with the skateboard.
 art: side
-width: 43
+width: 50
 ---
 
 **Meet your board**

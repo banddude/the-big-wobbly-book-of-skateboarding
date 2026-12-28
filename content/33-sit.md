@@ -4,7 +4,7 @@ page: 33
 id: sit
 type: poem
 img: assets/illustrations/sit.svg
-alt: Squirrel touches the bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.
+alt: Squirrel has a bandage on her knee. Bunny sits beside her with an arm around her. Two daisies grow beside the ramp.
 art: center
 width: 49
 ---

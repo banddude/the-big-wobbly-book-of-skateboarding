@@ -4,7 +4,7 @@ page: 56
 id: back
 type: back-cover
 img: assets/illustrations/sunset.svg
-alt: Jay, Kitty, Duck, Turtle, Squirrel and Bunny sit together on the ramp to watch the sunset.
+alt: Jay, Kitty, Duck, Turtle, Squirrel and Bunny sit together on the ramp to watch the sunset. An empty yellow helmet waits between Squirrel and Bunny.
 art: center
 width: 74
 density: roomy

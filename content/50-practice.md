@@ -4,7 +4,7 @@ page: 50
 id: practice
 toc: yes
 img: assets/illustrations/water.svg
-alt: Squirrel stops for a drink.
+alt: Squirrel stops for a long drink of water.
 art: side
 width: 28
 ---
