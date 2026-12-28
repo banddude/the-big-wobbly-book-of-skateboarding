@@ -380,7 +380,7 @@ const CONTENT_DATA = {
       "art": "center",
       "width": "72",
       "type": "moment",
-      "body": "**The race**\n\nRemember how Turtle called last? He just passed somebody.\n\n![art]\n\nAt the finish line he stops and waits for Snail.\n\nAnd waits.\n\nHe takes an enormous breath.\n\n“What are you doing?” asks Duck.\n\n“Saving a hooray,” says Turtle.\n\n~~ “For when she gets here.”"
+      "body": "**The race**\n\nRemember how Turtle called last? He just passed somebody.\n\n![art]\n\nAt the finish line he stops and waits for Snail.\n\nAnd waits.\n\nHe takes an enormous breath.\n\n“What are you doing?” asks Duck.\n\n“Saving a hooray,” says Turtle.\n\n~~ “For when he gets here.”"
     },
     "32-hard.md": {
       "label": "The hard parts",

@@ -25,4 +25,4 @@ He takes an enormous breath.
 
 “Saving a hooray,” says Turtle.
 
-~~ “For when she gets here.”
+~~ “For when he gets here.”
