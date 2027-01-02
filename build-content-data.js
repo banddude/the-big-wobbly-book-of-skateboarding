@@ -1,59 +1,45 @@
 #!/usr/bin/env node
-
-const fs = require('fs');
-const path = require('path');
-
-const projectDir = __dirname;
-const contentDir = path.join(projectDir, 'content');
-const manifestPath = path.join(contentDir, 'manifest.json');
-const outputPath = path.join(projectDir, 'content-data.js');
-
-// Read manifest
-const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-
-// Read each file listed in the manifest
+// Offline copy of the source pages. Illustrations stay in assets/ alongside the HTML.
+const fs = require('node:fs');
+const path = require('node:path');
+const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8').replace(/\r\n/g, '\n');
+const manifest = JSON.parse(read('content/manifest.json'));
 const files = {};
-const images = {};
-for (const filename of manifest) {
-  const filePath = path.join(contentDir, filename);
-  let content = fs.readFileSync(filePath, 'utf8');
-  // Check frontmatter for img references and embed as base64
-  const imgMatch = content.match(/^img:\s*(.+)$/m);
-  if (imgMatch) {
-    const imgPath = path.join(projectDir, imgMatch[1].trim());
-    if (fs.existsSync(imgPath)) {
-      const imgData = fs.readFileSync(imgPath);
-      const ext = path.extname(imgPath).slice(1);
-      const mime = ext === 'jpg' ? 'image/jpeg' : 'image/' + ext;
-      const dataUrl = 'data:' + mime + ';base64,' + imgData.toString('base64');
-      images[imgMatch[1].trim()] = dataUrl;
-    }
-  }
-  // Escape backslashes, backticks, and template literal expressions
-  content = content.replace(/\\/g, '\\\\').replace(/`/g, '\\`').replace(/\$\{/g, '\\${');
-  files[filename] = content;
+const ids = new Set();
+let count = 0;
+for (const file of manifest) {
+  const raw = read('content/' + file);
+  const match = raw.match(/^---\n([\s\S]*?)\n---\n\n([\s\S]*)$/);
+  if (!match) throw Error('Missing frontmatter in ' + file);
+  const [, head, body] = match;
+  const meta = Object.fromEntries(head.split('\n').map(line => {
+    const sep = line.indexOf(': ');
+    if (sep < 1) throw Error('Bad header in ' + file);
+    return [line.slice(0, sep), line.slice(sep + 2)];
+  }));
+  if (files[file] || !meta.label || !/^[a-z][a-z-]*$/.test(meta.id || '') || ids.has(meta.id))
+    throw Error('Duplicate or missing filename, id or title in ' + file);
+  ids.add(meta.id);
+  if (meta.type !== 'spine' && Number(meta.page) !== ++count)
+    throw Error('Incorrect page number in ' + file);
+  if (meta.img && (!meta.alt || !fs.existsSync(path.join(__dirname, meta.img))))
+    throw Error('Check image and alt text in ' + file);
+  if (meta.img && !meta.img.endsWith('.svg'))
+    throw Error('Use the editable SVG illustration in ' + file);
+  if ((body.match(/!\[art\]/g) || []).length !== Number(Boolean(meta.art)) || (meta.art && !meta.img))
+    throw Error('Check art placement in ' + file);
+  if (/\[TBD\]|\*\[|<br\b/i.test(body)) throw Error('Unfinished text in ' + file);
+  files[file] = { ...meta, body: body.trim() };
 }
-
-// Build output
-let output = 'const CONTENT_DATA = {\n';
-output += '  manifest: ' + JSON.stringify(manifest, null, 2).replace(/\n/g, '\n  ') + ',\n';
-output += '  files: {\n';
-
-const entries = Object.entries(files);
-entries.forEach(([filename, content], i) => {
-  const comma = i < entries.length - 1 ? ',' : '';
-  output += '    "' + filename + '": `' + content + '`' + comma + '\n';
-});
-
-output += '  },\n';
-output += '  images: {\n';
-const imgEntries = Object.entries(images);
-imgEntries.forEach(([imgPath, dataUrl], i) => {
-  const comma = i < imgEntries.length - 1 ? ',' : '';
-  output += '    "' + imgPath + '": "' + dataUrl + '"' + comma + '\n';
-});
-output += '  }\n';
-output += '};\n';
-
-fs.writeFileSync(outputPath, output, 'utf8');
-console.log('Wrote ' + outputPath + ' with ' + manifest.length + ' files from manifest.');
+for (const { id, body } of Object.values(files)) {
+  for (const [, target] of body.matchAll(/\]\(#([^)]+)\)/g)) {
+    if (!ids.has(target)) throw Error('Missing link from ' + id + ' to ' + target);
+  }
+}
+const output = '// Generated from content/ by node build-content-data.js\nconst CONTENT_DATA = ' +
+  JSON.stringify({ manifest, files }, null, 2) + ';\n';
+const target = path.join(__dirname, 'content-data.js');
+if (process.argv.includes('--check')) {
+  if (read('content-data.js') !== output) throw Error('Run node build-content-data.js and commit the updated copy');
+} else fs.writeFileSync(target, output);
+console.log(count + ' pages checked.');
